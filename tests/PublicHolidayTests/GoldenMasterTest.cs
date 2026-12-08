@@ -36,7 +36,7 @@ namespace PublicHolidayTests
             {
                 "AU", "AT", "BE", "BR", "CA", "CZ", "DK", "NL", "EE", "FI", "FR", "DE", "GR",
                 "HR", "HU", "IE", "IT", "JP", "KZ", "LT", "LV", "LU", "ME", "MX", "NZ", "NO", "PL",
-                "PT", "RO", "RS", "SK", "SI", "ZA", "ES", "SE", "CH", "TR", "GB", "US",
+                "PT", "RO", "RS", "SK", "SI", "ZA", "ES", "SE", "CH", "TR", "GB", "US", "UZ",
             })
             {
                 var calendar = PublicHolidayFactory.GetPublicHolidayForCountry(code);

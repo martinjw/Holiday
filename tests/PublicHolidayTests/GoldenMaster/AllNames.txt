@@ -1620,3 +1620,22 @@ USAPublicHoliday|en-US|NewYear|New Year|New Year
 USAPublicHoliday|en-US|PresidentsDay|President's Day|President's Day
 USAPublicHoliday|en-US|Thanksgiving|Thanksgiving|Thanksgiving
 USAPublicHoliday|en-US|VeteransDay|Veteran's Day|Veteran's Day
+UzbekistanPublicHoliday|uz-Latn-UZ|ConstitutionDayTransferredUZ|Oʻzbekiston Respublikasi Konstitutsiyasi kuni (koʻchirilgan dam olish kuni)|Constitution Day (transferred day off)
+UzbekistanPublicHoliday|uz-Latn-UZ|ConstitutionDayUZ|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|Constitution Day
+UzbekistanPublicHoliday|uz-Latn-UZ|EidAlAdhaTransferredUZ|Qurbon hayit (koʻchirilgan dam olish kuni)|Eid al-Adha (transferred day off)
+UzbekistanPublicHoliday|uz-Latn-UZ|EidAlAdha|Qurbon hayit|Eid al-Adha
+UzbekistanPublicHoliday|uz-Latn-UZ|EidAlFitrTransferredUZ|Roʻza hayit (koʻchirilgan dam olish kuni)|Eid al-Fitr (transferred day off)
+UzbekistanPublicHoliday|uz-Latn-UZ|EidAlFitr|Roʻza hayit|Eid al-Fitr
+UzbekistanPublicHoliday|uz-Latn-UZ|IndependenceDayTransferredUZ|Mustaqillik kuni (koʻchirilgan dam olish kuni)|Independence Day (transferred day off)
+UzbekistanPublicHoliday|uz-Latn-UZ|IndependenceDayUZ|Mustaqillik kuni|Independence Day
+UzbekistanPublicHoliday|uz-Latn-UZ|NavruzTransferredUZ|Navroʻz bayrami (koʻchirilgan dam olish kuni)|Navruz (transferred day off)
+UzbekistanPublicHoliday|uz-Latn-UZ|NavruzUZ|Navroʻz bayrami|Navruz
+UzbekistanPublicHoliday|uz-Latn-UZ|NewYearTransferredUZ|Yangi yil (koʻchirilgan dam olish kuni)|New Year (transferred day off)
+UzbekistanPublicHoliday|uz-Latn-UZ|NewYear|Yangi yil|New Year
+UzbekistanPublicHoliday|uz-Latn-UZ|RemembranceDayTransferredUZ|Xotira va qadrlash kuni (koʻchirilgan dam olish kuni)|Day of Remembrance and Honour (transferred day off)
+UzbekistanPublicHoliday|uz-Latn-UZ|RemembranceDayUZ|Xotira va qadrlash kuni|Day of Remembrance and Honour
+UzbekistanPublicHoliday|uz-Latn-UZ|TeachersDayTransferredUZ|Oʻqituvchi va murabbiylar kuni (koʻchirilgan dam olish kuni)|Teachers' and Mentors' Day (transferred day off)
+UzbekistanPublicHoliday|uz-Latn-UZ|TeachersDayUZ|Oʻqituvchi va murabbiylar kuni|Teachers' and Mentors' Day
+UzbekistanPublicHoliday|uz-Latn-UZ|VictoryDayUZ|Gʻalaba kuni|Victory Day
+UzbekistanPublicHoliday|uz-Latn-UZ|WomensDayTransferredUZ|Xotin-qizlar kuni (koʻchirilgan dam olish kuni)|International Women's Day (transferred day off)
+UzbekistanPublicHoliday|uz-Latn-UZ|WomensDay|Xotin-qizlar kuni|International Women's Day

@@ -52,6 +52,7 @@ namespace PublicHolidayTests
                 PublicHolidayFactory.GetPublicHolidayForCountry("TR"),
                 PublicHolidayFactory.GetPublicHolidayForCountry("GB"),
                 PublicHolidayFactory.GetPublicHolidayForCountry("US"),
+                PublicHolidayFactory.GetPublicHolidayForCountry("UZ"),
                 //not actually countries but special rules
                 new CanadaQuebecGovClosingDay(),
                 new EcbTargetClosingDay(),
@@ -133,6 +134,7 @@ namespace PublicHolidayTests
                 { "SK", typeof(SlovakiaPublicHoliday) },
                 { "TR", typeof(TurkeyPublicHoliday) },
                 { "US", typeof(USAPublicHoliday) },
+                { "UZ", typeof(UzbekistanPublicHoliday) },
                 { "ZA", typeof(SouthAfricaPublicHoliday) },
             };
 

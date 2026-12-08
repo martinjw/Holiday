@@ -85,5 +85,7 @@
         Us,
         /// <summary>Poland</summary> 
         Pl,
+        /// <summary>Uzbekistan</summary> 
+        Uz,
     }
 }
