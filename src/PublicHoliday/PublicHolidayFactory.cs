@@ -70,6 +70,7 @@ namespace PublicHoliday
                 case "TR": return new TurkeyPublicHoliday();
                 case "GB": return new UKBankHoliday();
                 case "US": return new USAPublicHoliday();
+                case "UZ": return new UzbekistanPublicHoliday();
                 default:
                     throw new ArgumentOutOfRangeException(nameof(name), name, null);
             }

@@ -65,6 +65,7 @@ There are libraries for:
 - E. Europe/Asia
   - Kazakhstan : KazakhstanPublicHoliday
   - Turkey : TurkeyPublicHoliday
+  - Uzbekistan : UzbekistanPublicHoliday
 - N America
   - Canada : CanadaPublicHoliday (set Province in constructor for regional holidays)
   - Canada : CanadaQuebecGovClosingDay (Government province of Quebec closing day)
@@ -298,6 +299,15 @@ var holidays = new LatviaPublicHoliday().PublicHolidaysInformation(2024);
 // 2024-05-04  Latvijas Republikas Neatkarības atjaunošanas diena
 // 2024-05-06  Latvijas Republikas Neatkarības atjaunošanas diena (pārceltā brīvdiena)
 var dayOff = holidays.Single(h => h.HolidayKey == HolidayKeys.RestorationOfIndependenceDayTransferredLV);
+```
+
+**Uzbekistan** does the same for every holiday since 30 April 2023 (Article 208 of the Labour Code): the day off moves to the next working day after the holiday, skipping other holidays and days off moved earlier:
+```C#
+// 8 March 2026 was a Sunday, so Monday 9 March was a day off as well
+var holidays = new UzbekistanPublicHoliday().PublicHolidaysInformation(2026);
+// 2026-03-08  Xotin-qizlar kuni
+// 2026-03-09  Xotin-qizlar kuni (koʻchirilgan dam olish kuni)
+var dayOff = holidays.Single(h => h.HolidayKey == HolidayKeys.WomensDayTransferredUZ);
 ```
 
 ## Variations by states and province 

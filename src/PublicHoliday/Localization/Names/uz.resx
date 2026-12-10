@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="ConstitutionDayTransferredUZ" xml:space="preserve"><value>Oʻzbekiston Respublikasi Konstitutsiyasi kuni (koʻchirilgan dam olish kuni)</value></data>
+  <data name="ConstitutionDayUZ" xml:space="preserve"><value>Oʻzbekiston Respublikasi Konstitutsiyasi kuni</value></data>
+  <data name="EidAlAdha" xml:space="preserve"><value>Qurbon hayit</value></data>
+  <data name="EidAlAdhaTransferredUZ" xml:space="preserve"><value>Qurbon hayit (koʻchirilgan dam olish kuni)</value></data>
+  <data name="EidAlFitr" xml:space="preserve"><value>Roʻza hayit</value></data>
+  <data name="EidAlFitrTransferredUZ" xml:space="preserve"><value>Roʻza hayit (koʻchirilgan dam olish kuni)</value></data>
+  <data name="IndependenceDayTransferredUZ" xml:space="preserve"><value>Mustaqillik kuni (koʻchirilgan dam olish kuni)</value></data>
+  <data name="IndependenceDayUZ" xml:space="preserve"><value>Mustaqillik kuni</value></data>
+  <data name="NavruzTransferredUZ" xml:space="preserve"><value>Navroʻz bayrami (koʻchirilgan dam olish kuni)</value></data>
+  <data name="NavruzUZ" xml:space="preserve"><value>Navroʻz bayrami</value></data>
+  <data name="NewYear" xml:space="preserve"><value>Yangi yil</value></data>
+  <data name="NewYearTransferredUZ" xml:space="preserve"><value>Yangi yil (koʻchirilgan dam olish kuni)</value></data>
+  <data name="RemembranceDayTransferredUZ" xml:space="preserve"><value>Xotira va qadrlash kuni (koʻchirilgan dam olish kuni)</value></data>
+  <data name="RemembranceDayUZ" xml:space="preserve"><value>Xotira va qadrlash kuni</value></data>
+  <data name="TeachersDayTransferredUZ" xml:space="preserve"><value>Oʻqituvchi va murabbiylar kuni (koʻchirilgan dam olish kuni)</value></data>
+  <data name="TeachersDayUZ" xml:space="preserve"><value>Oʻqituvchi va murabbiylar kuni</value></data>
+  <data name="VictoryDayUZ" xml:space="preserve"><value>Gʻalaba kuni</value></data>
+  <data name="WomensDay" xml:space="preserve"><value>Xotin-qizlar kuni</value></data>
+  <data name="WomensDayTransferredUZ" xml:space="preserve"><value>Xotin-qizlar kuni (koʻchirilgan dam olish kuni)</value></data>
+</root>

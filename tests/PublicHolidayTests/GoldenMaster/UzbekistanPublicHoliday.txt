@@ -1,0 +1,596 @@
+1990|1990-01-01T00:00:00|1990-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+1990|1990-03-08T00:00:00|1990-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+1990|1990-05-09T00:00:00|1990-05-09T00:00:00|Victory Day|Gʻalaba kuni|VictoryDayUZ|True|
+1991|1991-01-01T00:00:00|1991-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+1991|1991-03-08T00:00:00|1991-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+1991|1991-03-21T00:00:00|1991-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+1991|1991-05-09T00:00:00|1991-05-09T00:00:00|Victory Day|Gʻalaba kuni|VictoryDayUZ|True|
+1991|1991-06-22T00:00:00|1991-06-22T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+1992|1992-01-01T00:00:00|1992-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+1992|1992-03-08T00:00:00|1992-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+1992|1992-03-21T00:00:00|1992-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+1992|1992-04-04T00:00:00|1992-04-04T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+1992|1992-05-09T00:00:00|1992-05-09T00:00:00|Victory Day|Gʻalaba kuni|VictoryDayUZ|True|
+1992|1992-06-11T00:00:00|1992-06-11T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+1992|1992-09-01T00:00:00|1992-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+1993|1993-01-01T00:00:00|1993-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+1993|1993-03-08T00:00:00|1993-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+1993|1993-03-21T00:00:00|1993-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+1993|1993-03-24T00:00:00|1993-03-24T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+1993|1993-05-09T00:00:00|1993-05-09T00:00:00|Victory Day|Gʻalaba kuni|VictoryDayUZ|True|
+1993|1993-05-31T00:00:00|1993-05-31T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+1993|1993-09-01T00:00:00|1993-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+1993|1993-12-08T00:00:00|1993-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+1994|1994-01-01T00:00:00|1994-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+1994|1994-03-08T00:00:00|1994-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+1994|1994-03-13T00:00:00|1994-03-13T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+1994|1994-03-21T00:00:00|1994-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+1994|1994-05-09T00:00:00|1994-05-09T00:00:00|Victory Day|Gʻalaba kuni|VictoryDayUZ|True|
+1994|1994-05-20T00:00:00|1994-05-20T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+1994|1994-09-01T00:00:00|1994-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+1994|1994-12-08T00:00:00|1994-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+1995|1995-01-01T00:00:00|1995-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+1995|1995-03-02T00:00:00|1995-03-02T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+1995|1995-03-08T00:00:00|1995-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+1995|1995-03-21T00:00:00|1995-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+1995|1995-05-09T00:00:00|1995-05-09T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+1995|1995-05-09T00:00:00|1995-05-09T00:00:00|Victory Day|Gʻalaba kuni|VictoryDayUZ|True|
+1995|1995-09-01T00:00:00|1995-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+1995|1995-12-08T00:00:00|1995-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+1996|1996-01-01T00:00:00|1996-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+1996|1996-02-19T00:00:00|1996-02-19T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+1996|1996-03-08T00:00:00|1996-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+1996|1996-03-21T00:00:00|1996-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+1996|1996-04-27T00:00:00|1996-04-27T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+1996|1996-05-09T00:00:00|1996-05-09T00:00:00|Victory Day|Gʻalaba kuni|VictoryDayUZ|True|
+1996|1996-09-01T00:00:00|1996-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+1996|1996-12-08T00:00:00|1996-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+1997|1997-01-01T00:00:00|1997-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+1997|1997-02-08T00:00:00|1997-02-08T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+1997|1997-03-08T00:00:00|1997-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+1997|1997-03-21T00:00:00|1997-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+1997|1997-04-17T00:00:00|1997-04-17T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+1997|1997-05-09T00:00:00|1997-05-09T00:00:00|Victory Day|Gʻalaba kuni|VictoryDayUZ|True|
+1997|1997-09-01T00:00:00|1997-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+1997|1997-10-01T00:00:00|1997-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+1997|1997-12-08T00:00:00|1997-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+1998|1998-01-01T00:00:00|1998-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+1998|1998-01-29T00:00:00|1998-01-29T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+1998|1998-03-08T00:00:00|1998-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+1998|1998-03-21T00:00:00|1998-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+1998|1998-04-07T00:00:00|1998-04-07T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+1998|1998-05-09T00:00:00|1998-05-09T00:00:00|Victory Day|Gʻalaba kuni|VictoryDayUZ|True|
+1998|1998-09-01T00:00:00|1998-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+1998|1998-10-01T00:00:00|1998-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+1998|1998-12-08T00:00:00|1998-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+1999|1999-01-01T00:00:00|1999-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+1999|1999-01-18T00:00:00|1999-01-18T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+1999|1999-03-08T00:00:00|1999-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+1999|1999-03-21T00:00:00|1999-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+1999|1999-03-27T00:00:00|1999-03-27T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+1999|1999-05-09T00:00:00|1999-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+1999|1999-09-01T00:00:00|1999-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+1999|1999-10-01T00:00:00|1999-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+1999|1999-12-08T00:00:00|1999-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2000|2000-01-01T00:00:00|2000-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2000|2000-01-08T00:00:00|2000-01-08T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2000|2000-03-08T00:00:00|2000-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2000|2000-03-16T00:00:00|2000-03-16T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2000|2000-03-21T00:00:00|2000-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2000|2000-05-09T00:00:00|2000-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2000|2000-09-01T00:00:00|2000-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2000|2000-10-01T00:00:00|2000-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2000|2000-12-08T00:00:00|2000-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2000|2000-12-27T00:00:00|2000-12-27T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2001|2001-01-01T00:00:00|2001-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2001|2001-03-05T00:00:00|2001-03-05T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2001|2001-03-08T00:00:00|2001-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2001|2001-03-21T00:00:00|2001-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2001|2001-05-09T00:00:00|2001-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2001|2001-09-01T00:00:00|2001-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2001|2001-10-01T00:00:00|2001-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2001|2001-12-08T00:00:00|2001-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2001|2001-12-16T00:00:00|2001-12-16T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2002|2002-01-01T00:00:00|2002-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2002|2002-02-22T00:00:00|2002-02-22T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2002|2002-03-08T00:00:00|2002-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2002|2002-03-21T00:00:00|2002-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2002|2002-05-09T00:00:00|2002-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2002|2002-09-01T00:00:00|2002-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2002|2002-10-01T00:00:00|2002-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2002|2002-12-05T00:00:00|2002-12-05T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2002|2002-12-08T00:00:00|2002-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2003|2003-01-01T00:00:00|2003-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2003|2003-02-11T00:00:00|2003-02-11T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2003|2003-03-08T00:00:00|2003-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2003|2003-03-21T00:00:00|2003-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2003|2003-05-09T00:00:00|2003-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2003|2003-09-01T00:00:00|2003-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2003|2003-10-01T00:00:00|2003-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2003|2003-11-25T00:00:00|2003-11-25T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2003|2003-12-08T00:00:00|2003-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2004|2004-01-01T00:00:00|2004-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2004|2004-02-01T00:00:00|2004-02-01T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2004|2004-03-08T00:00:00|2004-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2004|2004-03-21T00:00:00|2004-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2004|2004-05-09T00:00:00|2004-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2004|2004-09-01T00:00:00|2004-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2004|2004-10-01T00:00:00|2004-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2004|2004-11-14T00:00:00|2004-11-14T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2004|2004-12-08T00:00:00|2004-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2005|2005-01-01T00:00:00|2005-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2005|2005-01-21T00:00:00|2005-01-21T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2005|2005-03-08T00:00:00|2005-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2005|2005-03-21T00:00:00|2005-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2005|2005-05-09T00:00:00|2005-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2005|2005-09-01T00:00:00|2005-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2005|2005-10-01T00:00:00|2005-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2005|2005-11-03T00:00:00|2005-11-03T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2005|2005-12-08T00:00:00|2005-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2006|2006-01-01T00:00:00|2006-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2006|2006-01-10T00:00:00|2006-01-10T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2006|2006-03-08T00:00:00|2006-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2006|2006-03-21T00:00:00|2006-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2006|2006-05-09T00:00:00|2006-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2006|2006-09-01T00:00:00|2006-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2006|2006-10-01T00:00:00|2006-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2006|2006-10-23T00:00:00|2006-10-23T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2006|2006-12-08T00:00:00|2006-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2006|2006-12-30T00:00:00|2006-12-30T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2007|2007-01-01T00:00:00|2007-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2007|2007-03-08T00:00:00|2007-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2007|2007-03-21T00:00:00|2007-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2007|2007-05-09T00:00:00|2007-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2007|2007-09-01T00:00:00|2007-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2007|2007-10-01T00:00:00|2007-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2007|2007-10-13T00:00:00|2007-10-13T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2007|2007-12-08T00:00:00|2007-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2007|2007-12-19T00:00:00|2007-12-19T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2008|2008-01-01T00:00:00|2008-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2008|2008-03-08T00:00:00|2008-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2008|2008-03-21T00:00:00|2008-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2008|2008-05-09T00:00:00|2008-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2008|2008-09-01T00:00:00|2008-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2008|2008-10-01T00:00:00|2008-10-01T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2008|2008-10-01T00:00:00|2008-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2008|2008-12-08T00:00:00|2008-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2008|2008-12-08T00:00:00|2008-12-08T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2009|2009-01-01T00:00:00|2009-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2009|2009-03-08T00:00:00|2009-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2009|2009-03-21T00:00:00|2009-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2009|2009-05-09T00:00:00|2009-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2009|2009-09-01T00:00:00|2009-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2009|2009-09-21T00:00:00|2009-09-21T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2009|2009-10-01T00:00:00|2009-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2009|2009-11-27T00:00:00|2009-11-27T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2009|2009-12-08T00:00:00|2009-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2010|2010-01-01T00:00:00|2010-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2010|2010-03-08T00:00:00|2010-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2010|2010-03-21T00:00:00|2010-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2010|2010-05-09T00:00:00|2010-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2010|2010-09-01T00:00:00|2010-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2010|2010-09-10T00:00:00|2010-09-10T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2010|2010-10-01T00:00:00|2010-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2010|2010-11-16T00:00:00|2010-11-16T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2010|2010-12-08T00:00:00|2010-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2011|2011-01-01T00:00:00|2011-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2011|2011-03-08T00:00:00|2011-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2011|2011-03-21T00:00:00|2011-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2011|2011-05-09T00:00:00|2011-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2011|2011-08-31T00:00:00|2011-08-31T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2011|2011-09-01T00:00:00|2011-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2011|2011-10-01T00:00:00|2011-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2011|2011-11-06T00:00:00|2011-11-06T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2011|2011-12-08T00:00:00|2011-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2012|2012-01-01T00:00:00|2012-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2012|2012-03-08T00:00:00|2012-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2012|2012-03-21T00:00:00|2012-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2012|2012-05-09T00:00:00|2012-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2012|2012-08-19T00:00:00|2012-08-19T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2012|2012-09-01T00:00:00|2012-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2012|2012-10-01T00:00:00|2012-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2012|2012-10-26T00:00:00|2012-10-26T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2012|2012-12-08T00:00:00|2012-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2013|2013-01-01T00:00:00|2013-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2013|2013-03-08T00:00:00|2013-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2013|2013-03-21T00:00:00|2013-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2013|2013-05-09T00:00:00|2013-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2013|2013-08-09T00:00:00|2013-08-09T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2013|2013-09-01T00:00:00|2013-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2013|2013-10-01T00:00:00|2013-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2013|2013-10-15T00:00:00|2013-10-15T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2013|2013-12-08T00:00:00|2013-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2014|2014-01-01T00:00:00|2014-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2014|2014-03-08T00:00:00|2014-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2014|2014-03-21T00:00:00|2014-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2014|2014-05-09T00:00:00|2014-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2014|2014-07-28T00:00:00|2014-07-28T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2014|2014-09-01T00:00:00|2014-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2014|2014-10-01T00:00:00|2014-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2014|2014-10-04T00:00:00|2014-10-04T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2014|2014-12-08T00:00:00|2014-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2015|2015-01-01T00:00:00|2015-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2015|2015-03-08T00:00:00|2015-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2015|2015-03-21T00:00:00|2015-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2015|2015-05-09T00:00:00|2015-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2015|2015-07-18T00:00:00|2015-07-18T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2015|2015-09-01T00:00:00|2015-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2015|2015-09-24T00:00:00|2015-09-24T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2015|2015-10-01T00:00:00|2015-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2015|2015-12-08T00:00:00|2015-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2016|2016-01-01T00:00:00|2016-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2016|2016-03-08T00:00:00|2016-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2016|2016-03-21T00:00:00|2016-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2016|2016-05-09T00:00:00|2016-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2016|2016-07-06T00:00:00|2016-07-06T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2016|2016-09-01T00:00:00|2016-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2016|2016-09-12T00:00:00|2016-09-12T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2016|2016-10-01T00:00:00|2016-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2016|2016-12-08T00:00:00|2016-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2017|2017-01-01T00:00:00|2017-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2017|2017-03-08T00:00:00|2017-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2017|2017-03-21T00:00:00|2017-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2017|2017-05-09T00:00:00|2017-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2017|2017-06-26T00:00:00|2017-06-26T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2017|2017-09-01T00:00:00|2017-09-01T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2017|2017-09-01T00:00:00|2017-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2017|2017-10-01T00:00:00|2017-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2017|2017-12-08T00:00:00|2017-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2018|2018-01-01T00:00:00|2018-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2018|2018-03-08T00:00:00|2018-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2018|2018-03-21T00:00:00|2018-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2018|2018-05-09T00:00:00|2018-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2018|2018-06-15T00:00:00|2018-06-15T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2018|2018-08-21T00:00:00|2018-08-21T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2018|2018-09-01T00:00:00|2018-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2018|2018-10-01T00:00:00|2018-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2018|2018-12-08T00:00:00|2018-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2019|2019-01-01T00:00:00|2019-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2019|2019-03-08T00:00:00|2019-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2019|2019-03-21T00:00:00|2019-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2019|2019-05-09T00:00:00|2019-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2019|2019-06-05T00:00:00|2019-06-05T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2019|2019-08-11T00:00:00|2019-08-11T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2019|2019-09-01T00:00:00|2019-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2019|2019-10-01T00:00:00|2019-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2019|2019-12-08T00:00:00|2019-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2020|2020-01-01T00:00:00|2020-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2020|2020-03-08T00:00:00|2020-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2020|2020-03-21T00:00:00|2020-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2020|2020-05-09T00:00:00|2020-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2020|2020-05-24T00:00:00|2020-05-24T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2020|2020-07-31T00:00:00|2020-07-31T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2020|2020-09-01T00:00:00|2020-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2020|2020-10-01T00:00:00|2020-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2020|2020-12-08T00:00:00|2020-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2021|2021-01-01T00:00:00|2021-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2021|2021-03-08T00:00:00|2021-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2021|2021-03-21T00:00:00|2021-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2021|2021-05-09T00:00:00|2021-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2021|2021-05-13T00:00:00|2021-05-13T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2021|2021-07-20T00:00:00|2021-07-20T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2021|2021-09-01T00:00:00|2021-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2021|2021-10-01T00:00:00|2021-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2021|2021-12-08T00:00:00|2021-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2022|2022-01-01T00:00:00|2022-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2022|2022-03-08T00:00:00|2022-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2022|2022-03-21T00:00:00|2022-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2022|2022-05-02T00:00:00|2022-05-02T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2022|2022-05-09T00:00:00|2022-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2022|2022-07-09T00:00:00|2022-07-09T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2022|2022-09-01T00:00:00|2022-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2022|2022-10-01T00:00:00|2022-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2022|2022-12-08T00:00:00|2022-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2023|2023-01-01T00:00:00|2023-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2023|2023-03-08T00:00:00|2023-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2023|2023-03-21T00:00:00|2023-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2023|2023-04-21T00:00:00|2023-04-21T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2023|2023-05-09T00:00:00|2023-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2023|2023-06-28T00:00:00|2023-06-28T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2023|2023-09-01T00:00:00|2023-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2023|2023-10-01T00:00:00|2023-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2023|2023-10-02T00:00:00|2023-10-02T00:00:00|Teachers' and Mentors' Day (transferred day off)|Oʻqituvchi va murabbiylar kuni (koʻchirilgan dam olish kuni)|TeachersDayTransferredUZ|True|
+2023|2023-12-08T00:00:00|2023-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2024|2024-01-01T00:00:00|2024-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2024|2024-03-08T00:00:00|2024-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2024|2024-03-21T00:00:00|2024-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2024|2024-04-10T00:00:00|2024-04-10T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2024|2024-05-09T00:00:00|2024-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2024|2024-06-16T00:00:00|2024-06-16T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2024|2024-06-17T00:00:00|2024-06-17T00:00:00|Eid al-Adha (transferred day off)|Qurbon hayit (koʻchirilgan dam olish kuni)|EidAlAdhaTransferredUZ|True|
+2024|2024-09-01T00:00:00|2024-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2024|2024-09-02T00:00:00|2024-09-02T00:00:00|Independence Day (transferred day off)|Mustaqillik kuni (koʻchirilgan dam olish kuni)|IndependenceDayTransferredUZ|True|
+2024|2024-10-01T00:00:00|2024-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2024|2024-12-08T00:00:00|2024-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2024|2024-12-09T00:00:00|2024-12-09T00:00:00|Constitution Day (transferred day off)|Oʻzbekiston Respublikasi Konstitutsiyasi kuni (koʻchirilgan dam olish kuni)|ConstitutionDayTransferredUZ|True|
+2025|2025-01-01T00:00:00|2025-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2025|2025-03-08T00:00:00|2025-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2025|2025-03-10T00:00:00|2025-03-10T00:00:00|International Women's Day (transferred day off)|Xotin-qizlar kuni (koʻchirilgan dam olish kuni)|WomensDayTransferredUZ|True|
+2025|2025-03-21T00:00:00|2025-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2025|2025-03-30T00:00:00|2025-03-30T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2025|2025-03-31T00:00:00|2025-03-31T00:00:00|Eid al-Fitr (transferred day off)|Roʻza hayit (koʻchirilgan dam olish kuni)|EidAlFitrTransferredUZ|True|
+2025|2025-05-09T00:00:00|2025-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2025|2025-06-06T00:00:00|2025-06-06T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2025|2025-09-01T00:00:00|2025-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2025|2025-10-01T00:00:00|2025-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2025|2025-12-08T00:00:00|2025-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2026|2026-01-01T00:00:00|2026-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2026|2026-03-08T00:00:00|2026-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2026|2026-03-09T00:00:00|2026-03-09T00:00:00|International Women's Day (transferred day off)|Xotin-qizlar kuni (koʻchirilgan dam olish kuni)|WomensDayTransferredUZ|True|
+2026|2026-03-20T00:00:00|2026-03-20T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2026|2026-03-21T00:00:00|2026-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2026|2026-03-23T00:00:00|2026-03-23T00:00:00|Navruz (transferred day off)|Navroʻz bayrami (koʻchirilgan dam olish kuni)|NavruzTransferredUZ|True|
+2026|2026-05-09T00:00:00|2026-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2026|2026-05-11T00:00:00|2026-05-11T00:00:00|Day of Remembrance and Honour (transferred day off)|Xotira va qadrlash kuni (koʻchirilgan dam olish kuni)|RemembranceDayTransferredUZ|True|
+2026|2026-05-27T00:00:00|2026-05-27T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2026|2026-09-01T00:00:00|2026-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2026|2026-10-01T00:00:00|2026-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2026|2026-12-08T00:00:00|2026-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2027|2027-01-01T00:00:00|2027-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2027|2027-03-08T00:00:00|2027-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2027|2027-03-09T00:00:00|2027-03-09T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2027|2027-03-21T00:00:00|2027-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2027|2027-03-22T00:00:00|2027-03-22T00:00:00|Navruz (transferred day off)|Navroʻz bayrami (koʻchirilgan dam olish kuni)|NavruzTransferredUZ|True|
+2027|2027-05-09T00:00:00|2027-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2027|2027-05-10T00:00:00|2027-05-10T00:00:00|Day of Remembrance and Honour (transferred day off)|Xotira va qadrlash kuni (koʻchirilgan dam olish kuni)|RemembranceDayTransferredUZ|True|
+2027|2027-05-16T00:00:00|2027-05-16T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2027|2027-05-17T00:00:00|2027-05-17T00:00:00|Eid al-Adha (transferred day off)|Qurbon hayit (koʻchirilgan dam olish kuni)|EidAlAdhaTransferredUZ|True|
+2027|2027-09-01T00:00:00|2027-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2027|2027-10-01T00:00:00|2027-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2027|2027-12-08T00:00:00|2027-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2028|2028-01-01T00:00:00|2028-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2028|2028-01-03T00:00:00|2028-01-03T00:00:00|New Year (transferred day off)|Yangi yil (koʻchirilgan dam olish kuni)|NewYearTransferredUZ|True|
+2028|2028-02-26T00:00:00|2028-02-26T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2028|2028-02-28T00:00:00|2028-02-28T00:00:00|Eid al-Fitr (transferred day off)|Roʻza hayit (koʻchirilgan dam olish kuni)|EidAlFitrTransferredUZ|True|
+2028|2028-03-08T00:00:00|2028-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2028|2028-03-21T00:00:00|2028-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2028|2028-05-05T00:00:00|2028-05-05T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2028|2028-05-09T00:00:00|2028-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2028|2028-09-01T00:00:00|2028-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2028|2028-10-01T00:00:00|2028-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2028|2028-10-02T00:00:00|2028-10-02T00:00:00|Teachers' and Mentors' Day (transferred day off)|Oʻqituvchi va murabbiylar kuni (koʻchirilgan dam olish kuni)|TeachersDayTransferredUZ|True|
+2028|2028-12-08T00:00:00|2028-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2029|2029-01-01T00:00:00|2029-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2029|2029-02-14T00:00:00|2029-02-14T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2029|2029-03-08T00:00:00|2029-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2029|2029-03-21T00:00:00|2029-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2029|2029-04-24T00:00:00|2029-04-24T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2029|2029-05-09T00:00:00|2029-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2029|2029-09-01T00:00:00|2029-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2029|2029-09-03T00:00:00|2029-09-03T00:00:00|Independence Day (transferred day off)|Mustaqillik kuni (koʻchirilgan dam olish kuni)|IndependenceDayTransferredUZ|True|
+2029|2029-10-01T00:00:00|2029-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2029|2029-12-08T00:00:00|2029-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2029|2029-12-10T00:00:00|2029-12-10T00:00:00|Constitution Day (transferred day off)|Oʻzbekiston Respublikasi Konstitutsiyasi kuni (koʻchirilgan dam olish kuni)|ConstitutionDayTransferredUZ|True|
+2030|2030-01-01T00:00:00|2030-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2030|2030-02-04T00:00:00|2030-02-04T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2030|2030-03-08T00:00:00|2030-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2030|2030-03-21T00:00:00|2030-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2030|2030-04-13T00:00:00|2030-04-13T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2030|2030-04-15T00:00:00|2030-04-15T00:00:00|Eid al-Adha (transferred day off)|Qurbon hayit (koʻchirilgan dam olish kuni)|EidAlAdhaTransferredUZ|True|
+2030|2030-05-09T00:00:00|2030-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2030|2030-09-01T00:00:00|2030-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2030|2030-09-02T00:00:00|2030-09-02T00:00:00|Independence Day (transferred day off)|Mustaqillik kuni (koʻchirilgan dam olish kuni)|IndependenceDayTransferredUZ|True|
+2030|2030-10-01T00:00:00|2030-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2030|2030-12-08T00:00:00|2030-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2030|2030-12-09T00:00:00|2030-12-09T00:00:00|Constitution Day (transferred day off)|Oʻzbekiston Respublikasi Konstitutsiyasi kuni (koʻchirilgan dam olish kuni)|ConstitutionDayTransferredUZ|True|
+2031|2031-01-01T00:00:00|2031-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2031|2031-01-24T00:00:00|2031-01-24T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2031|2031-03-08T00:00:00|2031-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2031|2031-03-10T00:00:00|2031-03-10T00:00:00|International Women's Day (transferred day off)|Xotin-qizlar kuni (koʻchirilgan dam olish kuni)|WomensDayTransferredUZ|True|
+2031|2031-03-21T00:00:00|2031-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2031|2031-04-02T00:00:00|2031-04-02T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2031|2031-05-09T00:00:00|2031-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2031|2031-09-01T00:00:00|2031-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2031|2031-10-01T00:00:00|2031-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2031|2031-12-08T00:00:00|2031-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2032|2032-01-01T00:00:00|2032-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2032|2032-01-14T00:00:00|2032-01-14T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2032|2032-03-08T00:00:00|2032-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2032|2032-03-21T00:00:00|2032-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2032|2032-03-22T00:00:00|2032-03-22T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2032|2032-03-23T00:00:00|2032-03-23T00:00:00|Navruz (transferred day off)|Navroʻz bayrami (koʻchirilgan dam olish kuni)|NavruzTransferredUZ|True|
+2032|2032-05-09T00:00:00|2032-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2032|2032-05-10T00:00:00|2032-05-10T00:00:00|Day of Remembrance and Honour (transferred day off)|Xotira va qadrlash kuni (koʻchirilgan dam olish kuni)|RemembranceDayTransferredUZ|True|
+2032|2032-09-01T00:00:00|2032-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2032|2032-10-01T00:00:00|2032-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2032|2032-12-08T00:00:00|2032-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2033|2033-01-01T00:00:00|2033-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2033|2033-01-02T00:00:00|2033-01-02T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2033|2033-01-03T00:00:00|2033-01-03T00:00:00|New Year (transferred day off)|Yangi yil (koʻchirilgan dam olish kuni)|NewYearTransferredUZ|True|
+2033|2033-01-04T00:00:00|2033-01-04T00:00:00|Eid al-Fitr (transferred day off)|Roʻza hayit (koʻchirilgan dam olish kuni)|EidAlFitrTransferredUZ|True|
+2033|2033-03-08T00:00:00|2033-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2033|2033-03-11T00:00:00|2033-03-11T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2033|2033-03-21T00:00:00|2033-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2033|2033-05-09T00:00:00|2033-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2033|2033-09-01T00:00:00|2033-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2033|2033-10-01T00:00:00|2033-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2033|2033-10-03T00:00:00|2033-10-03T00:00:00|Teachers' and Mentors' Day (transferred day off)|Oʻqituvchi va murabbiylar kuni (koʻchirilgan dam olish kuni)|TeachersDayTransferredUZ|True|
+2033|2033-12-08T00:00:00|2033-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2033|2033-12-23T00:00:00|2033-12-23T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2034|2034-01-01T00:00:00|2034-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2034|2034-01-02T00:00:00|2034-01-02T00:00:00|New Year (transferred day off)|Yangi yil (koʻchirilgan dam olish kuni)|NewYearTransferredUZ|True|
+2034|2034-03-01T00:00:00|2034-03-01T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2034|2034-03-08T00:00:00|2034-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2034|2034-03-21T00:00:00|2034-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2034|2034-05-09T00:00:00|2034-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2034|2034-09-01T00:00:00|2034-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2034|2034-10-01T00:00:00|2034-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2034|2034-10-02T00:00:00|2034-10-02T00:00:00|Teachers' and Mentors' Day (transferred day off)|Oʻqituvchi va murabbiylar kuni (koʻchirilgan dam olish kuni)|TeachersDayTransferredUZ|True|
+2034|2034-12-08T00:00:00|2034-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2034|2034-12-12T00:00:00|2034-12-12T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2035|2035-01-01T00:00:00|2035-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2035|2035-02-18T00:00:00|2035-02-18T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2035|2035-02-19T00:00:00|2035-02-19T00:00:00|Eid al-Adha (transferred day off)|Qurbon hayit (koʻchirilgan dam olish kuni)|EidAlAdhaTransferredUZ|True|
+2035|2035-03-08T00:00:00|2035-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2035|2035-03-21T00:00:00|2035-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2035|2035-05-09T00:00:00|2035-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2035|2035-09-01T00:00:00|2035-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2035|2035-09-03T00:00:00|2035-09-03T00:00:00|Independence Day (transferred day off)|Mustaqillik kuni (koʻchirilgan dam olish kuni)|IndependenceDayTransferredUZ|True|
+2035|2035-10-01T00:00:00|2035-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2035|2035-12-01T00:00:00|2035-12-01T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2035|2035-12-03T00:00:00|2035-12-03T00:00:00|Eid al-Fitr (transferred day off)|Roʻza hayit (koʻchirilgan dam olish kuni)|EidAlFitrTransferredUZ|True|
+2035|2035-12-08T00:00:00|2035-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2035|2035-12-10T00:00:00|2035-12-10T00:00:00|Constitution Day (transferred day off)|Oʻzbekiston Respublikasi Konstitutsiyasi kuni (koʻchirilgan dam olish kuni)|ConstitutionDayTransferredUZ|True|
+2036|2036-01-01T00:00:00|2036-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2036|2036-02-07T00:00:00|2036-02-07T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2036|2036-03-08T00:00:00|2036-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2036|2036-03-10T00:00:00|2036-03-10T00:00:00|International Women's Day (transferred day off)|Xotin-qizlar kuni (koʻchirilgan dam olish kuni)|WomensDayTransferredUZ|True|
+2036|2036-03-21T00:00:00|2036-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2036|2036-05-09T00:00:00|2036-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2036|2036-09-01T00:00:00|2036-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2036|2036-10-01T00:00:00|2036-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2036|2036-11-19T00:00:00|2036-11-19T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2036|2036-12-08T00:00:00|2036-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2037|2037-01-01T00:00:00|2037-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2037|2037-01-26T00:00:00|2037-01-26T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2037|2037-03-08T00:00:00|2037-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2037|2037-03-09T00:00:00|2037-03-09T00:00:00|International Women's Day (transferred day off)|Xotin-qizlar kuni (koʻchirilgan dam olish kuni)|WomensDayTransferredUZ|True|
+2037|2037-03-21T00:00:00|2037-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2037|2037-03-23T00:00:00|2037-03-23T00:00:00|Navruz (transferred day off)|Navroʻz bayrami (koʻchirilgan dam olish kuni)|NavruzTransferredUZ|True|
+2037|2037-05-09T00:00:00|2037-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2037|2037-05-11T00:00:00|2037-05-11T00:00:00|Day of Remembrance and Honour (transferred day off)|Xotira va qadrlash kuni (koʻchirilgan dam olish kuni)|RemembranceDayTransferredUZ|True|
+2037|2037-09-01T00:00:00|2037-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2037|2037-10-01T00:00:00|2037-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2037|2037-11-08T00:00:00|2037-11-08T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2037|2037-11-09T00:00:00|2037-11-09T00:00:00|Eid al-Fitr (transferred day off)|Roʻza hayit (koʻchirilgan dam olish kuni)|EidAlFitrTransferredUZ|True|
+2037|2037-12-08T00:00:00|2037-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2038|2038-01-01T00:00:00|2038-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2038|2038-01-16T00:00:00|2038-01-16T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2038|2038-01-18T00:00:00|2038-01-18T00:00:00|Eid al-Adha (transferred day off)|Qurbon hayit (koʻchirilgan dam olish kuni)|EidAlAdhaTransferredUZ|True|
+2038|2038-03-08T00:00:00|2038-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2038|2038-03-21T00:00:00|2038-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2038|2038-03-22T00:00:00|2038-03-22T00:00:00|Navruz (transferred day off)|Navroʻz bayrami (koʻchirilgan dam olish kuni)|NavruzTransferredUZ|True|
+2038|2038-05-09T00:00:00|2038-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2038|2038-05-10T00:00:00|2038-05-10T00:00:00|Day of Remembrance and Honour (transferred day off)|Xotira va qadrlash kuni (koʻchirilgan dam olish kuni)|RemembranceDayTransferredUZ|True|
+2038|2038-09-01T00:00:00|2038-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2038|2038-10-01T00:00:00|2038-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2038|2038-10-29T00:00:00|2038-10-29T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2038|2038-12-08T00:00:00|2038-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2039|2039-01-01T00:00:00|2039-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2039|2039-01-03T00:00:00|2039-01-03T00:00:00|New Year (transferred day off)|Yangi yil (koʻchirilgan dam olish kuni)|NewYearTransferredUZ|True|
+2039|2039-01-05T00:00:00|2039-01-05T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2039|2039-03-08T00:00:00|2039-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2039|2039-03-21T00:00:00|2039-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2039|2039-05-09T00:00:00|2039-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2039|2039-09-01T00:00:00|2039-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2039|2039-10-01T00:00:00|2039-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2039|2039-10-03T00:00:00|2039-10-03T00:00:00|Teachers' and Mentors' Day (transferred day off)|Oʻqituvchi va murabbiylar kuni (koʻchirilgan dam olish kuni)|TeachersDayTransferredUZ|True|
+2039|2039-10-19T00:00:00|2039-10-19T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2039|2039-12-08T00:00:00|2039-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2039|2039-12-26T00:00:00|2039-12-26T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2040|2040-01-01T00:00:00|2040-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2040|2040-01-02T00:00:00|2040-01-02T00:00:00|New Year (transferred day off)|Yangi yil (koʻchirilgan dam olish kuni)|NewYearTransferredUZ|True|
+2040|2040-03-08T00:00:00|2040-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2040|2040-03-21T00:00:00|2040-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2040|2040-05-09T00:00:00|2040-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2040|2040-09-01T00:00:00|2040-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2040|2040-09-03T00:00:00|2040-09-03T00:00:00|Independence Day (transferred day off)|Mustaqillik kuni (koʻchirilgan dam olish kuni)|IndependenceDayTransferredUZ|True|
+2040|2040-10-01T00:00:00|2040-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2040|2040-10-07T00:00:00|2040-10-07T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2040|2040-10-08T00:00:00|2040-10-08T00:00:00|Eid al-Fitr (transferred day off)|Roʻza hayit (koʻchirilgan dam olish kuni)|EidAlFitrTransferredUZ|True|
+2040|2040-12-08T00:00:00|2040-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2040|2040-12-10T00:00:00|2040-12-10T00:00:00|Constitution Day (transferred day off)|Oʻzbekiston Respublikasi Konstitutsiyasi kuni (koʻchirilgan dam olish kuni)|ConstitutionDayTransferredUZ|True|
+2040|2040-12-14T00:00:00|2040-12-14T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2041|2041-01-01T00:00:00|2041-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2041|2041-03-08T00:00:00|2041-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2041|2041-03-21T00:00:00|2041-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2041|2041-05-09T00:00:00|2041-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2041|2041-09-01T00:00:00|2041-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2041|2041-09-02T00:00:00|2041-09-02T00:00:00|Independence Day (transferred day off)|Mustaqillik kuni (koʻchirilgan dam olish kuni)|IndependenceDayTransferredUZ|True|
+2041|2041-09-26T00:00:00|2041-09-26T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2041|2041-10-01T00:00:00|2041-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2041|2041-12-04T00:00:00|2041-12-04T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2041|2041-12-08T00:00:00|2041-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2041|2041-12-09T00:00:00|2041-12-09T00:00:00|Constitution Day (transferred day off)|Oʻzbekiston Respublikasi Konstitutsiyasi kuni (koʻchirilgan dam olish kuni)|ConstitutionDayTransferredUZ|True|
+2042|2042-01-01T00:00:00|2042-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2042|2042-03-08T00:00:00|2042-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2042|2042-03-10T00:00:00|2042-03-10T00:00:00|International Women's Day (transferred day off)|Xotin-qizlar kuni (koʻchirilgan dam olish kuni)|WomensDayTransferredUZ|True|
+2042|2042-03-21T00:00:00|2042-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2042|2042-05-09T00:00:00|2042-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2042|2042-09-01T00:00:00|2042-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2042|2042-09-15T00:00:00|2042-09-15T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2042|2042-10-01T00:00:00|2042-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2042|2042-11-23T00:00:00|2042-11-23T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2042|2042-11-24T00:00:00|2042-11-24T00:00:00|Eid al-Adha (transferred day off)|Qurbon hayit (koʻchirilgan dam olish kuni)|EidAlAdhaTransferredUZ|True|
+2042|2042-12-08T00:00:00|2042-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2043|2043-01-01T00:00:00|2043-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2043|2043-03-08T00:00:00|2043-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2043|2043-03-09T00:00:00|2043-03-09T00:00:00|International Women's Day (transferred day off)|Xotin-qizlar kuni (koʻchirilgan dam olish kuni)|WomensDayTransferredUZ|True|
+2043|2043-03-21T00:00:00|2043-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2043|2043-03-23T00:00:00|2043-03-23T00:00:00|Navruz (transferred day off)|Navroʻz bayrami (koʻchirilgan dam olish kuni)|NavruzTransferredUZ|True|
+2043|2043-05-09T00:00:00|2043-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2043|2043-05-11T00:00:00|2043-05-11T00:00:00|Day of Remembrance and Honour (transferred day off)|Xotira va qadrlash kuni (koʻchirilgan dam olish kuni)|RemembranceDayTransferredUZ|True|
+2043|2043-09-01T00:00:00|2043-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2043|2043-09-04T00:00:00|2043-09-04T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2043|2043-10-01T00:00:00|2043-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2043|2043-11-12T00:00:00|2043-11-12T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2043|2043-12-08T00:00:00|2043-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2044|2044-01-01T00:00:00|2044-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2044|2044-03-08T00:00:00|2044-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2044|2044-03-21T00:00:00|2044-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2044|2044-05-09T00:00:00|2044-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2044|2044-08-24T00:00:00|2044-08-24T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2044|2044-09-01T00:00:00|2044-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2044|2044-10-01T00:00:00|2044-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2044|2044-10-03T00:00:00|2044-10-03T00:00:00|Teachers' and Mentors' Day (transferred day off)|Oʻqituvchi va murabbiylar kuni (koʻchirilgan dam olish kuni)|TeachersDayTransferredUZ|True|
+2044|2044-10-31T00:00:00|2044-10-31T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2044|2044-12-08T00:00:00|2044-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2045|2045-01-01T00:00:00|2045-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2045|2045-01-02T00:00:00|2045-01-02T00:00:00|New Year (transferred day off)|Yangi yil (koʻchirilgan dam olish kuni)|NewYearTransferredUZ|True|
+2045|2045-03-08T00:00:00|2045-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2045|2045-03-21T00:00:00|2045-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2045|2045-05-09T00:00:00|2045-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2045|2045-08-14T00:00:00|2045-08-14T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2045|2045-09-01T00:00:00|2045-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2045|2045-10-01T00:00:00|2045-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2045|2045-10-02T00:00:00|2045-10-02T00:00:00|Teachers' and Mentors' Day (transferred day off)|Oʻqituvchi va murabbiylar kuni (koʻchirilgan dam olish kuni)|TeachersDayTransferredUZ|True|
+2045|2045-10-21T00:00:00|2045-10-21T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2045|2045-10-23T00:00:00|2045-10-23T00:00:00|Eid al-Adha (transferred day off)|Qurbon hayit (koʻchirilgan dam olish kuni)|EidAlAdhaTransferredUZ|True|
+2045|2045-12-08T00:00:00|2045-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2046|2046-01-01T00:00:00|2046-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2046|2046-03-08T00:00:00|2046-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2046|2046-03-21T00:00:00|2046-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2046|2046-05-09T00:00:00|2046-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2046|2046-08-03T00:00:00|2046-08-03T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2046|2046-09-01T00:00:00|2046-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2046|2046-09-03T00:00:00|2046-09-03T00:00:00|Independence Day (transferred day off)|Mustaqillik kuni (koʻchirilgan dam olish kuni)|IndependenceDayTransferredUZ|True|
+2046|2046-10-01T00:00:00|2046-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2046|2046-10-10T00:00:00|2046-10-10T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2046|2046-12-08T00:00:00|2046-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2046|2046-12-10T00:00:00|2046-12-10T00:00:00|Constitution Day (transferred day off)|Oʻzbekiston Respublikasi Konstitutsiyasi kuni (koʻchirilgan dam olish kuni)|ConstitutionDayTransferredUZ|True|
+2047|2047-01-01T00:00:00|2047-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2047|2047-03-08T00:00:00|2047-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2047|2047-03-21T00:00:00|2047-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2047|2047-05-09T00:00:00|2047-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2047|2047-07-24T00:00:00|2047-07-24T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2047|2047-09-01T00:00:00|2047-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2047|2047-09-02T00:00:00|2047-09-02T00:00:00|Independence Day (transferred day off)|Mustaqillik kuni (koʻchirilgan dam olish kuni)|IndependenceDayTransferredUZ|True|
+2047|2047-09-30T00:00:00|2047-09-30T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2047|2047-10-01T00:00:00|2047-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2047|2047-12-08T00:00:00|2047-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2047|2047-12-09T00:00:00|2047-12-09T00:00:00|Constitution Day (transferred day off)|Oʻzbekiston Respublikasi Konstitutsiyasi kuni (koʻchirilgan dam olish kuni)|ConstitutionDayTransferredUZ|True|
+2048|2048-01-01T00:00:00|2048-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2048|2048-03-08T00:00:00|2048-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2048|2048-03-09T00:00:00|2048-03-09T00:00:00|International Women's Day (transferred day off)|Xotin-qizlar kuni (koʻchirilgan dam olish kuni)|WomensDayTransferredUZ|True|
+2048|2048-03-21T00:00:00|2048-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2048|2048-03-23T00:00:00|2048-03-23T00:00:00|Navruz (transferred day off)|Navroʻz bayrami (koʻchirilgan dam olish kuni)|NavruzTransferredUZ|True|
+2048|2048-05-09T00:00:00|2048-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2048|2048-05-11T00:00:00|2048-05-11T00:00:00|Day of Remembrance and Honour (transferred day off)|Xotira va qadrlash kuni (koʻchirilgan dam olish kuni)|RemembranceDayTransferredUZ|True|
+2048|2048-07-12T00:00:00|2048-07-12T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2048|2048-07-13T00:00:00|2048-07-13T00:00:00|Eid al-Fitr (transferred day off)|Roʻza hayit (koʻchirilgan dam olish kuni)|EidAlFitrTransferredUZ|True|
+2048|2048-09-01T00:00:00|2048-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2048|2048-09-19T00:00:00|2048-09-19T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2048|2048-09-21T00:00:00|2048-09-21T00:00:00|Eid al-Adha (transferred day off)|Qurbon hayit (koʻchirilgan dam olish kuni)|EidAlAdhaTransferredUZ|True|
+2048|2048-10-01T00:00:00|2048-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2048|2048-12-08T00:00:00|2048-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|
+2049|2049-01-01T00:00:00|2049-01-01T00:00:00|New Year|Yangi yil|NewYear|True|
+2049|2049-03-08T00:00:00|2049-03-08T00:00:00|International Women's Day|Xotin-qizlar kuni|WomensDay|True|
+2049|2049-03-21T00:00:00|2049-03-21T00:00:00|Navruz|Navroʻz bayrami|NavruzUZ|True|
+2049|2049-03-22T00:00:00|2049-03-22T00:00:00|Navruz (transferred day off)|Navroʻz bayrami (koʻchirilgan dam olish kuni)|NavruzTransferredUZ|True|
+2049|2049-05-09T00:00:00|2049-05-09T00:00:00|Day of Remembrance and Honour|Xotira va qadrlash kuni|RemembranceDayUZ|True|
+2049|2049-05-10T00:00:00|2049-05-10T00:00:00|Day of Remembrance and Honour (transferred day off)|Xotira va qadrlash kuni (koʻchirilgan dam olish kuni)|RemembranceDayTransferredUZ|True|
+2049|2049-07-01T00:00:00|2049-07-01T00:00:00|Eid al-Fitr|Roʻza hayit|EidAlFitr|True|
+2049|2049-09-01T00:00:00|2049-09-01T00:00:00|Independence Day|Mustaqillik kuni|IndependenceDayUZ|True|
+2049|2049-09-08T00:00:00|2049-09-08T00:00:00|Eid al-Adha|Qurbon hayit|EidAlAdha|True|
+2049|2049-10-01T00:00:00|2049-10-01T00:00:00|Teachers' and Mentors' Day|Oʻqituvchi va murabbiylar kuni|TeachersDayUZ|True|
+2049|2049-12-08T00:00:00|2049-12-08T00:00:00|Constitution Day|Oʻzbekiston Respublikasi Konstitutsiyasi kuni|ConstitutionDayUZ|True|

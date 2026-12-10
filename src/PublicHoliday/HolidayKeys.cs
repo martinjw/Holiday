@@ -694,5 +694,38 @@ namespace PublicHoliday
         /// <summary>Veteran's Day.</summary>
         public const string VeteransDay = "VeteransDay";
         #endregion
+
+        #region Uzbekistan
+        /// <summary>Constitution Day (transferred day off).</summary>
+        public const string ConstitutionDayTransferredUZ = "ConstitutionDayTransferredUZ";
+        /// <summary>Constitution Day.</summary>
+        public const string ConstitutionDayUZ = "ConstitutionDayUZ";
+        /// <summary>Eid al-Adha (transferred day off).</summary>
+        public const string EidAlAdhaTransferredUZ = "EidAlAdhaTransferredUZ";
+        /// <summary>Eid al-Fitr (transferred day off).</summary>
+        public const string EidAlFitrTransferredUZ = "EidAlFitrTransferredUZ";
+        /// <summary>Independence Day (transferred day off).</summary>
+        public const string IndependenceDayTransferredUZ = "IndependenceDayTransferredUZ";
+        /// <summary>Independence Day.</summary>
+        public const string IndependenceDayUZ = "IndependenceDayUZ";
+        /// <summary>Navruz (transferred day off).</summary>
+        public const string NavruzTransferredUZ = "NavruzTransferredUZ";
+        /// <summary>Navruz.</summary>
+        public const string NavruzUZ = "NavruzUZ";
+        /// <summary>New Year (transferred day off).</summary>
+        public const string NewYearTransferredUZ = "NewYearTransferredUZ";
+        /// <summary>Day of Remembrance and Honour (transferred day off).</summary>
+        public const string RemembranceDayTransferredUZ = "RemembranceDayTransferredUZ";
+        /// <summary>Day of Remembrance and Honour.</summary>
+        public const string RemembranceDayUZ = "RemembranceDayUZ";
+        /// <summary>Teachers' and Mentors' Day (transferred day off).</summary>
+        public const string TeachersDayTransferredUZ = "TeachersDayTransferredUZ";
+        /// <summary>Teachers' and Mentors' Day.</summary>
+        public const string TeachersDayUZ = "TeachersDayUZ";
+        /// <summary>Victory Day (until 1998).</summary>
+        public const string VictoryDayUZ = "VictoryDayUZ";
+        /// <summary>International Women's Day (transferred day off).</summary>
+        public const string WomensDayTransferredUZ = "WomensDayTransferredUZ";
+        #endregion
     }
 }
