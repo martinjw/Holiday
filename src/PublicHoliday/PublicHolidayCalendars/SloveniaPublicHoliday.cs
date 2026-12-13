@@ -153,7 +153,7 @@ namespace PublicHoliday
         private static readonly HolidayDefinition[] Definitions =
         {
             new Common.NewYear(),
-            new Common.DayAfterNewYear(),
+            new Common.DayAfterNewYear { AppliesInYear = HasDayAfterNewYear },
             new Local.PreserenDay(),
             new Christian.EasterMonday(),
             new Local.ResistanceDay(),
@@ -166,6 +166,12 @@ namespace PublicHoliday
             new Christian.ReformationDay(),
             new Christian.Christmas(),
         };
+
+        /// <summary>
+        /// 2 January was not a holiday from 2013 to 2016: ZUJF (Uradni list RS, 40/12) removed it,
+        /// and ZPDPD-D (Uradni list RS, 83/16) restored it from 2017.
+        /// </summary>
+        private static bool HasDayAfterNewYear(int year) { return year <= 2012 || year >= 2017; }
 
         /// <summary>
         /// All public holidays of the year, built from the definitions.

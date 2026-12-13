@@ -29,6 +29,18 @@ namespace PublicHolidayTests
         }
 
         [TestMethod]
+        [DataRow(2012, true)]
+        [DataRow(2013, false)]
+        [DataRow(2016, false)]
+        [DataRow(2017, true)]
+        public void TestSecondJanuaryNotAHolidayFrom2013To2016(int year, bool expected)
+        {
+            var holidayCalendar = new SloveniaPublicHoliday();
+            var actual = holidayCalendar.IsPublicHoliday(new DateTime(year, 1, 2));
+            Assert.AreEqual(expected, actual, $"2 January {year}");
+        }
+
+        [TestMethod]
         public void TestEasterMondayOnYear2022()
         {
             var holiday = new DateTime(2022, 4, 18);
