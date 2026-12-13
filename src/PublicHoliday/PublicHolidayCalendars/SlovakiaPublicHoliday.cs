@@ -270,12 +270,12 @@ namespace PublicHoliday
             new CS.SovietLiberationDay(),
             new CS.CyrilAndMethodiusDay { AppliesInYear = NotInCommunistEraFrom1990 },
             new Local.SlovakNationalUprisingDay { AppliesInYear = Since1994 },
-            new Local.SlovakConstitutionDay { AppliesInYear = Since1994 },
-            new Local.LadyOfSevenSorrowsDay { AppliesInYear = NotInCommunistEra },
+            new Local.SlovakConstitutionDay { AppliesInYear = ConstitutionDayYears },
+            new Local.LadyOfSevenSorrowsDay { AppliesInYear = LadyOfSevenSorrowsYears },
             new CS.NationalizationDay(),
             new CS.IndependentCzechoslovakStateDay { AppliesInYear = From1988Until1993 },
             new Christian.AllSaints { AppliesInYear = NotInCommunistEra },
-            new CS.FreedomAndDemocracyDay { AppliesInYear = Since2001 },
+            new CS.FreedomAndDemocracyDay { AppliesInYear = FreedomAndDemocracyDayYears },
             new Christian.ChristmasEve { AppliesInYear = Since1990 },
             new Christian.Christmas(),
             new Christian.SaintStephensDay(),
@@ -284,7 +284,6 @@ namespace PublicHoliday
         private static bool Until1993(int year) { return year < 1994; }
         private static bool Since1990(int year) { return year >= 1990; }
         private static bool Since1994(int year) { return year >= 1994; }
-        private static bool Since2001(int year) { return year >= 2001; }
 
         private static bool NotInCommunistEra(int year)
         {
@@ -300,8 +299,27 @@ namespace PublicHoliday
 
         private static bool VictoryOverFascismYears(int year)
         {
-            // 8 May from 1992 (renamed and moved from 9 May); not listed 1994-1996
-            return (year >= 1992 && year <= 1993) || year >= 1997;
+            // 8 May from 1992 (renamed and moved from 9 May); not listed 1994-1996;
+            // not a day of rest in 2026 (261/2025 Z.z., § 4b)
+            return (year >= 1992 && year <= 1993) || (year >= 1997 && year != 2026);
+        }
+
+        private static bool LadyOfSevenSorrowsYears(int year)
+        {
+            // not a day of rest in 2026 (261/2025 Z.z., § 4b)
+            return NotInCommunistEra(year) && year != 2026;
+        }
+
+        private static bool ConstitutionDayYears(int year)
+        {
+            // still a state holiday, but not a day of rest from 2024 (530/2023 Z.z.)
+            return year >= 1994 && year <= 2023;
+        }
+
+        private static bool FreedomAndDemocracyDayYears(int year)
+        {
+            // still a state holiday, but not a day of rest from 1 November 2025 (261/2025 Z.z.)
+            return year >= 2001 && year <= 2024;
         }
 
         private static bool From1988Until1993(int year)
