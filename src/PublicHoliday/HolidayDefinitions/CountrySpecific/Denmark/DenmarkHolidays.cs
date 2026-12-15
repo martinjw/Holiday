@@ -45,6 +45,21 @@ namespace PublicHoliday.HolidayDefinitions.CountrySpecific.Denmark
         public FaroeIslandsFlagDay() : base(HolidayKeys.FlagDayFaroeIslandsDK, "Flag Day", 4, 25) { }
     }
 
+    /// <summary>National Day (Ullortuneq) in Greenland - 21 June, the summer solstice. Introduced in 1983.</summary>
+    public class GreenlandNationalDay : FixedDateHoliday
+    {
+        /// <summary>Creates the definition.</summary>
+        public GreenlandNationalDay() : base(HolidayKeys.NationalDayGreenlandDK, "National Day", 6, 21)
+        {
+            AppliesInYear = From1983;
+        }
+
+        private static bool From1983(int year)
+        {
+            return year >= 1983;
+        }
+    }
+
     /// <summary>St Olaf's Eve (Ólavsøkuaftan) in the Faroe Islands - 28 July.</summary>
     public class SaintOlafsEve : FixedDateHoliday
     {

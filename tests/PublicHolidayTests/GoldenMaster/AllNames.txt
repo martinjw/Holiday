@@ -232,6 +232,22 @@ DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|SaintOlafsDayFaroeIslandsDK|Ólav
 DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|SaintOlafsEveFaroeIslandsDK|Ólavsøkuaftan|St Olaf's Eve
 DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|SaintStephensDay|Annar jóladagur|St Stephen's Day
 DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|WhitSunday|Hvítusunnudagur|Whit Sunday
+DenmarkPublicHoliday_Region_Greenland|kl-GL|Ascension|Qilaliarfik|Ascension
+DenmarkPublicHoliday_Region_Greenland|kl-GL|ChristmasEve|Juulliaraq|Christmas Eve
+DenmarkPublicHoliday_Region_Greenland|kl-GL|Christmas|Juullip ullua|Christmas
+DenmarkPublicHoliday_Region_Greenland|kl-GL|EasterMonday|Poorskip-aappaa|Easter Monday
+DenmarkPublicHoliday_Region_Greenland|kl-GL|Easter|Poorskip ullua|Easter
+DenmarkPublicHoliday_Region_Greenland|kl-GL|Epiphany|Kunngit pingasut ulluat|Epiphany
+DenmarkPublicHoliday_Region_Greenland|kl-GL|GeneralPrayerDayDK|Tussiarfissuaq|General Prayer Day
+DenmarkPublicHoliday_Region_Greenland|kl-GL|GoodFriday|Tallimanngorneq tannaartoq|Good Friday
+DenmarkPublicHoliday_Region_Greenland|kl-GL|LabourDay|Sulisartut ulluat|Labour Day
+DenmarkPublicHoliday_Region_Greenland|kl-GL|MaundyThursday|Sisamanngortoq illernartoq|Maundy Thursday
+DenmarkPublicHoliday_Region_Greenland|kl-GL|NationalDayGreenlandDK|Ullortuneq|National Day
+DenmarkPublicHoliday_Region_Greenland|kl-GL|NewYearsEve|Ukiortaami|New Year's Eve
+DenmarkPublicHoliday_Region_Greenland|kl-GL|NewYear|Ukiortaaq|New Year
+DenmarkPublicHoliday_Region_Greenland|kl-GL|PentecostMonday|Piinsip-aappaa|Whit Monday
+DenmarkPublicHoliday_Region_Greenland|kl-GL|SaintStephensDay|Juullip-aappaa|St Stephen's Day
+DenmarkPublicHoliday_Region_Greenland|kl-GL|WhitSunday|Piinsip ullua|Whit Sunday
 DutchPublicHoliday|nl-NL|Ascension|Hemelvaartsdag|Ascension
 DutchPublicHoliday|nl-NL|Christmas|Eerste Kerstdag|Christmas
 DutchPublicHoliday|nl-NL|EasterMonday|Paasmaandag|Easter Monday

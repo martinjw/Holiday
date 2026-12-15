@@ -11,29 +11,42 @@ using Local = PublicHoliday.HolidayDefinitions.CountrySpecific.Denmark;
 namespace PublicHoliday
 {
     /// <summary>
-    /// Holidays in Denmark. Set <see cref="Region"/> for the Faroe Islands.
+    /// Holidays in Denmark. Set <see cref="Region"/> for the Faroe Islands or Greenland.
     /// Sources used for the Faroe Islands:
     ///  * https://en.wikipedia.org/wiki/Public_holidays_in_the_Faroe_Islands
     ///  * https://github.com/vacanza/holidays/blob/dev/holidays/countries/faroe_islands.py
     ///  * https://lex.dk/store_bededag
+    /// Sources used for Greenland:
+    ///  * https://en.wikipedia.org/wiki/Public_holidays_in_Greenland
+    ///  * https://github.com/vacanza/holidays/blob/dev/holidays/countries/greenland.py
+    ///  * https://cirkulaere.medst.dk/media/d4qjfqnj/004-26.pdf
     /// </summary>
     /// <seealso cref="PublicHolidayBase" />
     public class DenmarkPublicHoliday : PublicHolidayBase
     {
 
         /// <summary>
-        /// Culture whose language this calendar's holiday names are in: Danish, or Faroese when
-        /// <see cref="Region"/> is the Faroe Islands.
+        /// Culture whose language this calendar's holiday names are in: Danish, or Faroese or
+        /// Greenlandic when <see cref="Region"/> is the Faroe Islands or Greenland.
         /// Used by <see cref="Holiday.GetName(CultureInfo)"/> when the requested
         /// culture has no translation.
         /// </summary>
         protected override CultureInfo CountryCulture
         {
-            get { return _region == Regions.FaroeIslands ? _faroeseCulture : _defaultCulture; }
+            get
+            {
+                switch (_region)
+                {
+                    case Regions.FaroeIslands: return _faroeseCulture;
+                    case Regions.Greenland: return _greenlandicCulture;
+                    default: return _defaultCulture;
+                }
+            }
         }
 
         private static readonly CultureInfo _defaultCulture = SafeCulture.Get("da-DK", "da");
         private static readonly CultureInfo _faroeseCulture = SafeCulture.Get("fo-FO", "fo");
+        private static readonly CultureInfo _greenlandicCulture = SafeCulture.Get("kl-GL", "kl");
 
         #region Regions
         /// <summary>
@@ -62,12 +75,19 @@ namespace PublicHoliday
             /// and day after Ascension options do not apply.
             /// </summary>
             FaroeIslands,
+
+            /// <summary>
+            /// Greenland: General Prayer Day is kept after 2023, and National Day, Christmas Eve and
+            /// New Year's Eve are always holidays. The constructor's Constitution Day, Labour Day
+            /// and day after Ascension options do not apply.
+            /// </summary>
+            Greenland,
         }
 
         /// <summary>
         /// Set this true to include the days that are days off from noon only: in the Faroe Islands
-        /// Flag Day (25 April), Constitution Day (5 June) and St Olaf's Eve (28 July).
-        /// Denmark proper has none.
+        /// Flag Day (25 April), Constitution Day (5 June) and St Olaf's Eve (28 July), in Greenland
+        /// Epiphany (6 January) and 1 May. Denmark proper has none.
         /// </summary>
         public bool IncludeHalfDays
         {
@@ -274,13 +294,15 @@ namespace PublicHoliday
         private IEnumerable<HolidayDefinition> GetDefinitions()
         {
             yield return new Common.NewYear();
+            if (_region == Regions.Greenland && _includeHalfDays)
+                yield return new Christian.Epiphany();
             yield return new Christian.MaundyThursday();
             yield return new Christian.GoodFriday();
             yield return new Christian.EasterSunday();
             yield return new Christian.EasterMonday();
             if (_region == Regions.FaroeIslands && _includeHalfDays)
                 yield return new Local.FaroeIslandsFlagDay();
-            if (_region == Regions.DenmarkProper && _includeLabourDay)
+            if (_region == Regions.DenmarkProper ? _includeLabourDay : _region == Regions.Greenland && _includeHalfDays)
                 yield return new Common.LabourDay();
             if (_region == Regions.DenmarkProper)
                 yield return new Local.GeneralPrayerDay();
@@ -291,8 +313,10 @@ namespace PublicHoliday
                 yield return new Local.DayAfterAscension();
             yield return new Christian.WhitSunday();
             yield return new Christian.WhitMonday();
-            if (_region == Regions.DenmarkProper ? _includeConstitutionDay : _includeHalfDays)
+            if (_region == Regions.DenmarkProper ? _includeConstitutionDay : _region == Regions.FaroeIslands && _includeHalfDays)
                 yield return new Local.ConstitutionDay();
+            if (_region == Regions.Greenland)
+                yield return new Local.GreenlandNationalDay();
             if (_region == Regions.FaroeIslands)
             {
                 if (_includeHalfDays)

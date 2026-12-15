@@ -238,6 +238,8 @@ namespace PublicHoliday
         public const string FlagDayFaroeIslandsDK = "FlagDayFaroeIslandsDK";
         /// <summary>General Prayer Day.</summary>
         public const string GeneralPrayerDayDK = "GeneralPrayerDayDK";
+        /// <summary>National Day - Greenland.</summary>
+        public const string NationalDayGreenlandDK = "NationalDayGreenlandDK";
         /// <summary>St Olaf's Day - Faroe Islands.</summary>
         public const string SaintOlafsDayFaroeIslandsDK = "SaintOlafsDayFaroeIslandsDK";
         /// <summary>St Olaf's Eve - Faroe Islands.</summary>

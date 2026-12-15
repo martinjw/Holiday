@@ -11,11 +11,13 @@
   <data name="DayAfterAscensionDK" xml:space="preserve"><value>Dagen efter Kristi himmelfartsdag</value></data>
   <data name="Easter" xml:space="preserve"><value>Påskedag</value></data>
   <data name="EasterMonday" xml:space="preserve"><value>Anden påskedag</value></data>
+  <data name="Epiphany" xml:space="preserve"><value>Helligtrekongersdag</value></data>
   <data name="FlagDayFaroeIslandsDK" xml:space="preserve"><value>Flagdag</value></data>
   <data name="GeneralPrayerDayDK" xml:space="preserve"><value>Store bededag</value></data>
   <data name="GoodFriday" xml:space="preserve"><value>Langfredag</value></data>
   <data name="LabourDay" xml:space="preserve"><value>Første maj</value></data>
   <data name="MaundyThursday" xml:space="preserve"><value>Skærtorsdag</value></data>
+  <data name="NationalDayGreenlandDK" xml:space="preserve"><value>Grønlands nationaldag</value></data>
   <data name="NewYear" xml:space="preserve"><value>Nytårsdag</value></data>
   <data name="NewYearsEve" xml:space="preserve"><value>Nytårsaftensdag</value></data>
   <data name="PentecostMonday" xml:space="preserve"><value>Anden pinsedag</value></data>
