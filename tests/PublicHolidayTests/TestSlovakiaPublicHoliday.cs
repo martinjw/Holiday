@@ -747,5 +747,27 @@ namespace PublicHolidayTests
             actual = new SlovakiaPublicHoliday().PreviousWorkingDay(new DateTime(2016, 1, 3, 11, 31, 0, 0)); //Sun with date
             Assert.AreEqual(new DateTime(2015, 12, 31), actual);
         }
+
+        /// <summary>
+        /// Days that stay state holidays but are no longer days of rest:
+        /// 1 September from 2024 (530/2023 Z.z.), 17 November from 2025 (261/2025 Z.z.),
+        /// and 8 May and 15 September in 2026 only (261/2025 Z.z., § 4b)
+        /// </summary>
+        [TestMethod]
+        [DataRow(2023, 9, 1, true)]
+        [DataRow(2024, 9, 1, false)]
+        [DataRow(2024, 11, 17, true)]
+        [DataRow(2025, 11, 17, false)]
+        [DataRow(2025, 5, 8, true)]
+        [DataRow(2026, 5, 8, false)]
+        [DataRow(2027, 5, 8, true)]
+        [DataRow(2025, 9, 15, true)]
+        [DataRow(2026, 9, 15, false)]
+        [DataRow(2027, 9, 15, true)]
+        public void TestSkConsolidationRestDays(int year, int month, int day, bool expected)
+        {
+            var actual = new SlovakiaPublicHoliday().IsPublicHoliday(new DateTime(year, month, day));
+            Assert.AreEqual(expected, actual, $"{year}-{month:00}-{day:00}");
+        }
     }
 }
