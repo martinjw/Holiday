@@ -258,6 +258,8 @@ namespace PublicHoliday
         #endregion
 
         #region Finland
+        /// <summary>Åland's Autonomy Day.</summary>
+        public const string AutonomyDayAlandFI = "AutonomyDayAlandFI";
         /// <summary>Independence Day.</summary>
         public const string IndependenceDayFI = "IndependenceDayFI";
         /// <summary>Midsummer Day.</summary>

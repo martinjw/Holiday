@@ -39,7 +39,7 @@ There are libraries for:
   - ECB : EcbTargetClosingDay (European Central Bank SEPA Target Closing days - no exchange rates and no SEPA transactions)
   - Denmark : DenmarkPublicHoliday (set Region property for the Faroe Islands/Greenland)
   - Estonia : EstoniaPublicHoliday
-  - Finland: FinlandPublicHoliday
+  - Finland: FinlandPublicHoliday (set Region property for Åland)
   - France : FrancePublicHoliday
   - Germany : GermanPublicHoliday (set State property for regional holidays)
   - Greece : GreecePublicHoliday
@@ -330,6 +330,13 @@ calendar.IncludeHalfDays = true;
 //Calendar for Greenland
 var greenland = new DenmarkPublicHoliday { Region = DenmarkPublicHoliday.Regions.Greenland };
 //contains 21 June, National Day (Ullortuneq); IncludeHalfDays adds Epiphany and 1 May
+```
+
+In **Finland** mainland Finland is default. Specify Åland using an enum; names are then in Swedish
+```C#
+var calendar = new FinlandPublicHoliday { Region = FinlandPublicHoliday.Regions.Aland };
+IList<DateTime> result = calendar.PublicHolidays(2025);
+//result contains 9 June 2025, Åland's Autonomy Day (Ålands självstyrelsedag)
 ```
 
 In **France** the calendar comes with holidays valid in all the country. 

@@ -64,6 +64,21 @@ namespace PublicHoliday.HolidayDefinitions.CountrySpecific.Finland
         }
     }
 
+    /// <summary>Åland's Autonomy Day (Ålands självstyrelsedag) - 9 June, by the provincial act of 1976.</summary>
+    public class AlandAutonomyDay : FixedDateHoliday
+    {
+        /// <summary>Creates the definition.</summary>
+        public AlandAutonomyDay() : base(HolidayKeys.AutonomyDayAlandFI, "Åland's Autonomy Day", 6, 9)
+        {
+            AppliesInYear = From1976;
+        }
+
+        private static bool From1976(int year)
+        {
+            return year >= 1976;
+        }
+    }
+
     /// <summary>Independence Day - 6 December, public holiday since 1919.</summary>
     public class IndependenceDay : FixedDateHoliday
     {

@@ -6,6 +6,7 @@
   <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
   <data name="AllSaints" xml:space="preserve"><value>Pyhäinpäivä</value></data>
   <data name="Ascension" xml:space="preserve"><value>Helatorstai</value></data>
+  <data name="AutonomyDayAlandFI" xml:space="preserve"><value>Ahvenanmaan itsehallintopäivä</value></data>
   <data name="Christmas" xml:space="preserve"><value>Joulupäivä</value></data>
   <data name="ChristmasEve" xml:space="preserve"><value>Jouluaatto</value></data>
   <data name="Easter" xml:space="preserve"><value>Pääsiäispäivä</value></data>

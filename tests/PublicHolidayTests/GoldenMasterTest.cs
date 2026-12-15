@@ -73,6 +73,7 @@ namespace PublicHolidayTests
             variants.Add("DenmarkPublicHoliday_FaroeIslands_HalfDays", new DenmarkPublicHoliday { Region = DenmarkPublicHoliday.Regions.FaroeIslands, IncludeHalfDays = true });
             variants.Add("DenmarkPublicHoliday_Greenland", new DenmarkPublicHoliday { Region = DenmarkPublicHoliday.Regions.Greenland });
             variants.Add("DenmarkPublicHoliday_Greenland_HalfDays", new DenmarkPublicHoliday { Region = DenmarkPublicHoliday.Regions.Greenland, IncludeHalfDays = true });
+            variants.Add("FinlandPublicHoliday_Aland", new FinlandPublicHoliday { Region = FinlandPublicHoliday.Regions.Aland });
             variants.Add("DutchPublicHoliday_EasterSunday", new DutchPublicHoliday { IncludeEasterSunday = true });
 
             return variants;

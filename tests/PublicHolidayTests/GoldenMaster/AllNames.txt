@@ -275,21 +275,37 @@ EstoniaPublicHoliday|et-EE|RestorationOfIndependenceDayEE|Taasiseseisvumispäev|
 EstoniaPublicHoliday|et-EE|SaintStephensDay|Teine jõulupüha|St Stephen's Day
 EstoniaPublicHoliday|et-EE|VictoryDayEE|Võidupüha|Victory Day
 EstoniaPublicHoliday|et-EE|WhitSunday|Nelipühade 1. püha|Whit Sunday
-FinlandPublicHoliday|fi-FI|AllSaints|Pyhäinpäivä|All Saints' Day
-FinlandPublicHoliday|fi-FI|Ascension|Helatorstai|Ascension
-FinlandPublicHoliday|fi-FI|ChristmasEve|Jouluaatto|Christmas Eve
-FinlandPublicHoliday|fi-FI|Christmas|Joulupäivä|Christmas
-FinlandPublicHoliday|fi-FI|EasterMonday|2. pääsiäispäivä|Easter Monday
-FinlandPublicHoliday|fi-FI|Easter|Pääsiäispäivä|Easter
-FinlandPublicHoliday|fi-FI|Epiphany|Loppiainen|Epiphany
-FinlandPublicHoliday|fi-FI|GoodFriday|Pitkäperjantai|Good Friday
-FinlandPublicHoliday|fi-FI|IndependenceDayFI|Itsenäisyyspäivä|Independence Day
-FinlandPublicHoliday|fi-FI|LabourDay|Vappu|Labour Day
-FinlandPublicHoliday|fi-FI|MidsummerDayFI|Juhannuspäivä|Midsummer Day
-FinlandPublicHoliday|fi-FI|MidsummerEveFI|Juhannusaatto|Midsummer Eve
-FinlandPublicHoliday|fi-FI|NewYear|Uudenvuodenpäivä|New Year
-FinlandPublicHoliday|fi-FI|SaintStephensDay|Tapaninpäivä|St Stephen's Day
-FinlandPublicHoliday|fi-FI|WhitSunday|Helluntaipäivä|Whit Sunday
+FinlandPublicHoliday_Region_Aland|sv-AX|AllSaints|Alla helgons dag|All Saints' Day
+FinlandPublicHoliday_Region_Aland|sv-AX|Ascension|Kristi himmelfärds dag|Ascension
+FinlandPublicHoliday_Region_Aland|sv-AX|AutonomyDayAlandFI|Ålands självstyrelsedag|Åland's Autonomy Day
+FinlandPublicHoliday_Region_Aland|sv-AX|ChristmasEve|Julafton|Christmas Eve
+FinlandPublicHoliday_Region_Aland|sv-AX|Christmas|Juldagen|Christmas
+FinlandPublicHoliday_Region_Aland|sv-AX|EasterMonday|Annandag påsk|Easter Monday
+FinlandPublicHoliday_Region_Aland|sv-AX|Easter|Påskdagen|Easter
+FinlandPublicHoliday_Region_Aland|sv-AX|Epiphany|Trettondag jul|Epiphany
+FinlandPublicHoliday_Region_Aland|sv-AX|GoodFriday|Långfredag|Good Friday
+FinlandPublicHoliday_Region_Aland|sv-AX|IndependenceDayFI|Självständighetsdagen|Independence Day
+FinlandPublicHoliday_Region_Aland|sv-AX|LabourDay|Första maj|Labour Day
+FinlandPublicHoliday_Region_Aland|sv-AX|MidsummerDayFI|Midsommardagen|Midsummer Day
+FinlandPublicHoliday_Region_Aland|sv-AX|MidsummerEveFI|Midsommarafton|Midsummer Eve
+FinlandPublicHoliday_Region_Aland|sv-AX|NewYear|Nyårsdagen|New Year
+FinlandPublicHoliday_Region_Aland|sv-AX|SaintStephensDay|Annandag jul|St Stephen's Day
+FinlandPublicHoliday_Region_Aland|sv-AX|WhitSunday|Pingstdagen|Whit Sunday
+FinlandPublicHoliday_Region_MainlandFinland|fi-FI|AllSaints|Pyhäinpäivä|All Saints' Day
+FinlandPublicHoliday_Region_MainlandFinland|fi-FI|Ascension|Helatorstai|Ascension
+FinlandPublicHoliday_Region_MainlandFinland|fi-FI|ChristmasEve|Jouluaatto|Christmas Eve
+FinlandPublicHoliday_Region_MainlandFinland|fi-FI|Christmas|Joulupäivä|Christmas
+FinlandPublicHoliday_Region_MainlandFinland|fi-FI|EasterMonday|2. pääsiäispäivä|Easter Monday
+FinlandPublicHoliday_Region_MainlandFinland|fi-FI|Easter|Pääsiäispäivä|Easter
+FinlandPublicHoliday_Region_MainlandFinland|fi-FI|Epiphany|Loppiainen|Epiphany
+FinlandPublicHoliday_Region_MainlandFinland|fi-FI|GoodFriday|Pitkäperjantai|Good Friday
+FinlandPublicHoliday_Region_MainlandFinland|fi-FI|IndependenceDayFI|Itsenäisyyspäivä|Independence Day
+FinlandPublicHoliday_Region_MainlandFinland|fi-FI|LabourDay|Vappu|Labour Day
+FinlandPublicHoliday_Region_MainlandFinland|fi-FI|MidsummerDayFI|Juhannuspäivä|Midsummer Day
+FinlandPublicHoliday_Region_MainlandFinland|fi-FI|MidsummerEveFI|Juhannusaatto|Midsummer Eve
+FinlandPublicHoliday_Region_MainlandFinland|fi-FI|NewYear|Uudenvuodenpäivä|New Year
+FinlandPublicHoliday_Region_MainlandFinland|fi-FI|SaintStephensDay|Tapaninpäivä|St Stephen's Day
+FinlandPublicHoliday_Region_MainlandFinland|fi-FI|WhitSunday|Helluntaipäivä|Whit Sunday
 FrancePublicHoliday_Region_ALL|fr-FR|AbolitionSlaveryGuadeloupeFR|Abolition de l'esclavage en Guadeloupe|Abolition of slavery
 FrancePublicHoliday_Region_ALL|fr-FR|AbolitionSlaveryGuyaneFR|Abolition de l'esclavage en Guyane|Abolition of slavery
 FrancePublicHoliday_Region_ALL|fr-FR|AbolitionSlaveryLaReunionFR|Abolition de l'esclavage à La Réunion|Abolition of slavery

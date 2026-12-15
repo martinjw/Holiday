@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Linq;
 using Microsoft.VisualStudio.TestTools.UnitTesting;
 using PublicHoliday;
 // ReSharper disable StringLiteralTypo
@@ -187,6 +188,40 @@ namespace PublicHolidayTests
             Assert.AreEqual("Juhannusaatto", string.Join(", ", holidays1955[new DateTime(1955, 6, 24)]));
             Assert.AreEqual("Juhannuspäivä", string.Join(", ", holidays1955[new DateTime(1955, 6, 25)]));
             Assert.AreEqual("Pyhäinpäivä", string.Join(", ", holidays1955[new DateTime(1955, 11, 5)]));
+        }
+
+        [TestMethod]
+        public void TestAlandAddsAutonomyDay()
+        {
+            var autonomyDay = new DateTime(2025, 6, 9);
+            var aland = new FinlandPublicHoliday { Region = FinlandPublicHoliday.Regions.Aland };
+            var mainland = new FinlandPublicHoliday();
+
+            Assert.IsTrue(aland.IsPublicHoliday(autonomyDay));
+            Assert.IsFalse(mainland.IsPublicHoliday(autonomyDay));
+            Assert.AreEqual(mainland.PublicHolidays(2025).Count + 1, aland.PublicHolidays(2025).Count);
+        }
+
+        [TestMethod]
+        public void TestAlandAutonomyDayStartsIn1976()
+        {
+            var aland = new FinlandPublicHoliday { Region = FinlandPublicHoliday.Regions.Aland };
+
+            Assert.IsFalse(aland.IsPublicHoliday(new DateTime(1975, 6, 9)));
+            Assert.IsTrue(aland.IsPublicHoliday(new DateTime(1976, 6, 9)));
+        }
+
+        [TestMethod]
+        public void TestAlandNamesAreSwedish()
+        {
+            var aland = new FinlandPublicHoliday { Region = FinlandPublicHoliday.Regions.Aland };
+            var holidays = aland.PublicHolidaysInformation(2025);
+
+            var autonomyDay = holidays.Single(h => h.HolidayKey == HolidayKeys.AutonomyDayAlandFI);
+            Assert.AreEqual("Ålands självstyrelsedag", autonomyDay.Name);
+            Assert.AreEqual("Åland's Autonomy Day", autonomyDay.EnglishName);
+            Assert.AreEqual("Självständighetsdagen", holidays.Single(h => h.HolidayKey == HolidayKeys.IndependenceDayFI).Name);
+            Assert.AreEqual("Midsommardagen", holidays.Single(h => h.HolidayKey == HolidayKeys.MidsummerDayFI).Name);
         }
 
         [TestMethod]
