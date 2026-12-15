@@ -199,22 +199,55 @@ CzechRepublicPublicHoliday|cs-CZ|NewYear|Nový Rok|New Year
 CzechRepublicPublicHoliday|cs-CZ|SaintStephensDay|Druhý svátek vánoční|St Stephen's Day
 CzechRepublicPublicHoliday|cs-CZ|SovietLiberationDayCS|Výročí osvobození Československa Sovětskou armádou|Day of Liberation of Czechoslovakia by the Soviet Army
 CzechRepublicPublicHoliday|cs-CZ|VictoryInEuropeDay|Den osvobození|Victory in Europe Day
-DenmarkPublicHoliday|da-DK|Ascension|Kristi himmelfartsdag|Ascension
-DenmarkPublicHoliday|da-DK|ChristmasEve|Juleaftensdag|Christmas Eve
-DenmarkPublicHoliday|da-DK|Christmas|Første juledag|Christmas
-DenmarkPublicHoliday|da-DK|ConstitutionDayDK|Grundlovsdag|Constitution Day
-DenmarkPublicHoliday|da-DK|DayAfterAscensionDK|Dagen efter Kristi himmelfartsdag|Day after Ascension
-DenmarkPublicHoliday|da-DK|EasterMonday|Anden påskedag|Easter Monday
-DenmarkPublicHoliday|da-DK|Easter|Påskedag|Easter
-DenmarkPublicHoliday|da-DK|GeneralPrayerDayDK|Store bededag|General Prayer Day
-DenmarkPublicHoliday|da-DK|GoodFriday|Langfredag|Good Friday
-DenmarkPublicHoliday|da-DK|LabourDay|Første maj|Labour Day
-DenmarkPublicHoliday|da-DK|MaundyThursday|Skærtorsdag|Maundy Thursday
-DenmarkPublicHoliday|da-DK|NewYearsEve|Nytårsaftensdag|New Year's Eve
-DenmarkPublicHoliday|da-DK|NewYear|Nytårsdag|New Year
-DenmarkPublicHoliday|da-DK|PentecostMonday|Anden pinsedag|Whit Monday
-DenmarkPublicHoliday|da-DK|SaintStephensDay|Anden juledag|St Stephen's Day
-DenmarkPublicHoliday|da-DK|WhitSunday|Pinsedag|Whit Sunday
+DenmarkPublicHoliday_Region_DenmarkProper|da-DK|Ascension|Kristi himmelfartsdag|Ascension
+DenmarkPublicHoliday_Region_DenmarkProper|da-DK|ChristmasEve|Juleaftensdag|Christmas Eve
+DenmarkPublicHoliday_Region_DenmarkProper|da-DK|Christmas|Første juledag|Christmas
+DenmarkPublicHoliday_Region_DenmarkProper|da-DK|ConstitutionDayDK|Grundlovsdag|Constitution Day
+DenmarkPublicHoliday_Region_DenmarkProper|da-DK|DayAfterAscensionDK|Dagen efter Kristi himmelfartsdag|Day after Ascension
+DenmarkPublicHoliday_Region_DenmarkProper|da-DK|EasterMonday|Anden påskedag|Easter Monday
+DenmarkPublicHoliday_Region_DenmarkProper|da-DK|Easter|Påskedag|Easter
+DenmarkPublicHoliday_Region_DenmarkProper|da-DK|GeneralPrayerDayDK|Store bededag|General Prayer Day
+DenmarkPublicHoliday_Region_DenmarkProper|da-DK|GoodFriday|Langfredag|Good Friday
+DenmarkPublicHoliday_Region_DenmarkProper|da-DK|LabourDay|Første maj|Labour Day
+DenmarkPublicHoliday_Region_DenmarkProper|da-DK|MaundyThursday|Skærtorsdag|Maundy Thursday
+DenmarkPublicHoliday_Region_DenmarkProper|da-DK|NewYearsEve|Nytårsaftensdag|New Year's Eve
+DenmarkPublicHoliday_Region_DenmarkProper|da-DK|NewYear|Nytårsdag|New Year
+DenmarkPublicHoliday_Region_DenmarkProper|da-DK|PentecostMonday|Anden pinsedag|Whit Monday
+DenmarkPublicHoliday_Region_DenmarkProper|da-DK|SaintStephensDay|Anden juledag|St Stephen's Day
+DenmarkPublicHoliday_Region_DenmarkProper|da-DK|WhitSunday|Pinsedag|Whit Sunday
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|Ascension|Kristi himmalsferðardagur|Ascension
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|ChristmasEve|Jólaaftan|Christmas Eve
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|Christmas|Jóladagur|Christmas
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|ConstitutionDayDK|Grundlógardagur|Constitution Day
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|EasterMonday|Annar páskadagur|Easter Monday
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|Easter|Páskadagur|Easter
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|FlagDayFaroeIslandsDK|Flaggdagur|Flag Day
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|GeneralPrayerDayDK|Dýri biðidagur|General Prayer Day
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|GoodFriday|Langifríggjadagur|Good Friday
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|MaundyThursday|Skírhósdagur|Maundy Thursday
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|NewYearsEve|Nýggjársaftan|New Year's Eve
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|NewYear|Nýggjársdagur|New Year
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|PentecostMonday|Annar hvítusunnudagur|Whit Monday
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|SaintOlafsDayFaroeIslandsDK|Ólavsøkudagur|St Olaf's Day
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|SaintOlafsEveFaroeIslandsDK|Ólavsøkuaftan|St Olaf's Eve
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|SaintStephensDay|Annar jóladagur|St Stephen's Day
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|WhitSunday|Hvítusunnudagur|Whit Sunday
+DenmarkPublicHoliday_Region_Greenland|kl-GL|Ascension|Qilaliarfik|Ascension
+DenmarkPublicHoliday_Region_Greenland|kl-GL|ChristmasEve|Juulliaraq|Christmas Eve
+DenmarkPublicHoliday_Region_Greenland|kl-GL|Christmas|Juullip ullua|Christmas
+DenmarkPublicHoliday_Region_Greenland|kl-GL|EasterMonday|Poorskip-aappaa|Easter Monday
+DenmarkPublicHoliday_Region_Greenland|kl-GL|Easter|Poorskip ullua|Easter
+DenmarkPublicHoliday_Region_Greenland|kl-GL|Epiphany|Kunngit pingasut ulluat|Epiphany
+DenmarkPublicHoliday_Region_Greenland|kl-GL|GeneralPrayerDayDK|Tussiarfissuaq|General Prayer Day
+DenmarkPublicHoliday_Region_Greenland|kl-GL|GoodFriday|Tallimanngorneq tannaartoq|Good Friday
+DenmarkPublicHoliday_Region_Greenland|kl-GL|LabourDay|Sulisartut ulluat|Labour Day
+DenmarkPublicHoliday_Region_Greenland|kl-GL|MaundyThursday|Sisamanngortoq illernartoq|Maundy Thursday
+DenmarkPublicHoliday_Region_Greenland|kl-GL|NationalDayGreenlandDK|Ullortuneq|National Day
+DenmarkPublicHoliday_Region_Greenland|kl-GL|NewYearsEve|Ukiortaami|New Year's Eve
+DenmarkPublicHoliday_Region_Greenland|kl-GL|NewYear|Ukiortaaq|New Year
+DenmarkPublicHoliday_Region_Greenland|kl-GL|PentecostMonday|Piinsip-aappaa|Whit Monday
+DenmarkPublicHoliday_Region_Greenland|kl-GL|SaintStephensDay|Juullip-aappaa|St Stephen's Day
+DenmarkPublicHoliday_Region_Greenland|kl-GL|WhitSunday|Piinsip ullua|Whit Sunday
 DutchPublicHoliday|nl-NL|Ascension|Hemelvaartsdag|Ascension
 DutchPublicHoliday|nl-NL|Christmas|Eerste Kerstdag|Christmas
 DutchPublicHoliday|nl-NL|EasterMonday|Paasmaandag|Easter Monday
@@ -242,21 +275,37 @@ EstoniaPublicHoliday|et-EE|RestorationOfIndependenceDayEE|Taasiseseisvumispäev|
 EstoniaPublicHoliday|et-EE|SaintStephensDay|Teine jõulupüha|St Stephen's Day
 EstoniaPublicHoliday|et-EE|VictoryDayEE|Võidupüha|Victory Day
 EstoniaPublicHoliday|et-EE|WhitSunday|Nelipühade 1. püha|Whit Sunday
-FinlandPublicHoliday|fi-FI|AllSaints|Pyhäinpäivä|All Saints' Day
-FinlandPublicHoliday|fi-FI|Ascension|Helatorstai|Ascension
-FinlandPublicHoliday|fi-FI|ChristmasEve|Jouluaatto|Christmas Eve
-FinlandPublicHoliday|fi-FI|Christmas|Joulupäivä|Christmas
-FinlandPublicHoliday|fi-FI|EasterMonday|2. pääsiäispäivä|Easter Monday
-FinlandPublicHoliday|fi-FI|Easter|Pääsiäispäivä|Easter
-FinlandPublicHoliday|fi-FI|Epiphany|Loppiainen|Epiphany
-FinlandPublicHoliday|fi-FI|GoodFriday|Pitkäperjantai|Good Friday
-FinlandPublicHoliday|fi-FI|IndependenceDayFI|Itsenäisyyspäivä|Independence Day
-FinlandPublicHoliday|fi-FI|LabourDay|Vappu|Labour Day
-FinlandPublicHoliday|fi-FI|MidsummerDayFI|Juhannuspäivä|Midsummer Day
-FinlandPublicHoliday|fi-FI|MidsummerEveFI|Juhannusaatto|Midsummer Eve
-FinlandPublicHoliday|fi-FI|NewYear|Uudenvuodenpäivä|New Year
-FinlandPublicHoliday|fi-FI|SaintStephensDay|Tapaninpäivä|St Stephen's Day
-FinlandPublicHoliday|fi-FI|WhitSunday|Helluntaipäivä|Whit Sunday
+FinlandPublicHoliday_Region_Aland|sv-AX|AllSaints|Alla helgons dag|All Saints' Day
+FinlandPublicHoliday_Region_Aland|sv-AX|Ascension|Kristi himmelfärdsdag|Ascension
+FinlandPublicHoliday_Region_Aland|sv-AX|AutonomyDayAlandFI|Ålands självstyrelsedag|Åland's Autonomy Day
+FinlandPublicHoliday_Region_Aland|sv-AX|ChristmasEve|Julafton|Christmas Eve
+FinlandPublicHoliday_Region_Aland|sv-AX|Christmas|Juldagen|Christmas
+FinlandPublicHoliday_Region_Aland|sv-AX|EasterMonday|Annandag påsk|Easter Monday
+FinlandPublicHoliday_Region_Aland|sv-AX|Easter|Påskdagen|Easter
+FinlandPublicHoliday_Region_Aland|sv-AX|Epiphany|Trettondag jul|Epiphany
+FinlandPublicHoliday_Region_Aland|sv-AX|GoodFriday|Långfredag|Good Friday
+FinlandPublicHoliday_Region_Aland|sv-AX|IndependenceDayFI|Självständighetsdagen|Independence Day
+FinlandPublicHoliday_Region_Aland|sv-AX|LabourDay|Första maj|Labour Day
+FinlandPublicHoliday_Region_Aland|sv-AX|MidsummerDayFI|Midsommardagen|Midsummer Day
+FinlandPublicHoliday_Region_Aland|sv-AX|MidsummerEveFI|Midsommarafton|Midsummer Eve
+FinlandPublicHoliday_Region_Aland|sv-AX|NewYear|Nyårsdagen|New Year
+FinlandPublicHoliday_Region_Aland|sv-AX|SaintStephensDay|Annandag jul|St Stephen's Day
+FinlandPublicHoliday_Region_Aland|sv-AX|WhitSunday|Pingstdagen|Whit Sunday
+FinlandPublicHoliday_Region_MainlandFinland|fi-FI|AllSaints|Pyhäinpäivä|All Saints' Day
+FinlandPublicHoliday_Region_MainlandFinland|fi-FI|Ascension|Helatorstai|Ascension
+FinlandPublicHoliday_Region_MainlandFinland|fi-FI|ChristmasEve|Jouluaatto|Christmas Eve
+FinlandPublicHoliday_Region_MainlandFinland|fi-FI|Christmas|Joulupäivä|Christmas
+FinlandPublicHoliday_Region_MainlandFinland|fi-FI|EasterMonday|2. pääsiäispäivä|Easter Monday
+FinlandPublicHoliday_Region_MainlandFinland|fi-FI|Easter|Pääsiäispäivä|Easter
+FinlandPublicHoliday_Region_MainlandFinland|fi-FI|Epiphany|Loppiainen|Epiphany
+FinlandPublicHoliday_Region_MainlandFinland|fi-FI|GoodFriday|Pitkäperjantai|Good Friday
+FinlandPublicHoliday_Region_MainlandFinland|fi-FI|IndependenceDayFI|Itsenäisyyspäivä|Independence Day
+FinlandPublicHoliday_Region_MainlandFinland|fi-FI|LabourDay|Vappu|Labour Day
+FinlandPublicHoliday_Region_MainlandFinland|fi-FI|MidsummerDayFI|Juhannuspäivä|Midsummer Day
+FinlandPublicHoliday_Region_MainlandFinland|fi-FI|MidsummerEveFI|Juhannusaatto|Midsummer Eve
+FinlandPublicHoliday_Region_MainlandFinland|fi-FI|NewYear|Uudenvuodenpäivä|New Year
+FinlandPublicHoliday_Region_MainlandFinland|fi-FI|SaintStephensDay|Tapaninpäivä|St Stephen's Day
+FinlandPublicHoliday_Region_MainlandFinland|fi-FI|WhitSunday|Helluntaipäivä|Whit Sunday
 FrancePublicHoliday_Region_ALL|fr-FR|AbolitionSlaveryGuadeloupeFR|Abolition de l'esclavage en Guadeloupe|Abolition of slavery
 FrancePublicHoliday_Region_ALL|fr-FR|AbolitionSlaveryGuyaneFR|Abolition de l'esclavage en Guyane|Abolition of slavery
 FrancePublicHoliday_Region_ALL|fr-FR|AbolitionSlaveryLaReunionFR|Abolition de l'esclavage à La Réunion|Abolition of slavery
@@ -1142,7 +1191,7 @@ SpainPublicHoliday|es-ES|LabourDay|Día del Trabajador|Labour Day
 SpainPublicHoliday|es-ES|NationalDayES|Fiesta Nacional de España|National Day
 SpainPublicHoliday|es-ES|NewYear|Año Nuevo|New Year
 SwedenPublicHoliday|sv-SE|AllSaints|Alla helgons dag|All Saints' Day
-SwedenPublicHoliday|sv-SE|Ascension|Kristi himmelfärds dag|Ascension
+SwedenPublicHoliday|sv-SE|Ascension|Kristi himmelfärdsdag|Ascension
 SwedenPublicHoliday|sv-SE|ChristmasEve|Julafton|Christmas Eve
 SwedenPublicHoliday|sv-SE|Christmas|Juldagen|Christmas
 SwedenPublicHoliday|sv-SE|EasterMonday|Annandag påsk|Easter Monday

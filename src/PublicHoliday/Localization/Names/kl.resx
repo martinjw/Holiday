@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Ascension" xml:space="preserve"><value>Qilaliarfik</value></data>
+  <data name="Christmas" xml:space="preserve"><value>Juullip ullua</value></data>
+  <data name="ChristmasEve" xml:space="preserve"><value>Juulliaraq</value></data>
+  <data name="Easter" xml:space="preserve"><value>Poorskip ullua</value></data>
+  <data name="EasterMonday" xml:space="preserve"><value>Poorskip-aappaa</value></data>
+  <data name="Epiphany" xml:space="preserve"><value>Kunngit pingasut ulluat</value></data>
+  <data name="GeneralPrayerDayDK" xml:space="preserve"><value>Tussiarfissuaq</value></data>
+  <data name="GoodFriday" xml:space="preserve"><value>Tallimanngorneq tannaartoq</value></data>
+  <data name="LabourDay" xml:space="preserve"><value>Sulisartut ulluat</value></data>
+  <data name="MaundyThursday" xml:space="preserve"><value>Sisamanngortoq illernartoq</value></data>
+  <data name="NationalDayGreenlandDK" xml:space="preserve"><value>Ullortuneq</value></data>
+  <data name="NewYear" xml:space="preserve"><value>Ukiortaaq</value></data>
+  <data name="NewYearsEve" xml:space="preserve"><value>Ukiortaami</value></data>
+  <data name="PentecostMonday" xml:space="preserve"><value>Piinsip-aappaa</value></data>
+  <data name="SaintStephensDay" xml:space="preserve"><value>Juullip-aappaa</value></data>
+  <data name="WhitSunday" xml:space="preserve"><value>Piinsip ullua</value></data>
+</root>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Ascension" xml:space="preserve"><value>Kristi himmalsferðardagur</value></data>
+  <data name="Christmas" xml:space="preserve"><value>Jóladagur</value></data>
+  <data name="ChristmasEve" xml:space="preserve"><value>Jólaaftan</value></data>
+  <data name="ConstitutionDayDK" xml:space="preserve"><value>Grundlógardagur</value></data>
+  <data name="Easter" xml:space="preserve"><value>Páskadagur</value></data>
+  <data name="EasterMonday" xml:space="preserve"><value>Annar páskadagur</value></data>
+  <data name="FlagDayFaroeIslandsDK" xml:space="preserve"><value>Flaggdagur</value></data>
+  <data name="GeneralPrayerDayDK" xml:space="preserve"><value>Dýri biðidagur</value></data>
+  <data name="GoodFriday" xml:space="preserve"><value>Langifríggjadagur</value></data>
+  <data name="MaundyThursday" xml:space="preserve"><value>Skírhósdagur</value></data>
+  <data name="NewYear" xml:space="preserve"><value>Nýggjársdagur</value></data>
+  <data name="NewYearsEve" xml:space="preserve"><value>Nýggjársaftan</value></data>
+  <data name="PentecostMonday" xml:space="preserve"><value>Annar hvítusunnudagur</value></data>
+  <data name="SaintOlafsDayFaroeIslandsDK" xml:space="preserve"><value>Ólavsøkudagur</value></data>
+  <data name="SaintOlafsEveFaroeIslandsDK" xml:space="preserve"><value>Ólavsøkuaftan</value></data>
+  <data name="SaintStephensDay" xml:space="preserve"><value>Annar jóladagur</value></data>
+  <data name="WhitSunday" xml:space="preserve"><value>Hvítusunnudagur</value></data>
+</root>
