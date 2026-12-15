@@ -37,7 +37,7 @@ There are libraries for:
   - Croatia : CroatiaPublicHoliday
   - Czech Republic : CzechRepublicPublicHoliday
   - ECB : EcbTargetClosingDay (European Central Bank SEPA Target Closing days - no exchange rates and no SEPA transactions)
-  - Denmark : DenmarkPublicHoliday
+  - Denmark : DenmarkPublicHoliday (set Region property for the Faroe Islands)
   - Estonia : EstoniaPublicHoliday
   - Finland: FinlandPublicHoliday
   - France : FrancePublicHoliday
@@ -316,6 +316,16 @@ In **Canada** there are some provincial holidays that vary by region. You can ac
 ```C#
 //Retrieve a list of holidays in Saskatchewan for 2016
 IList<DateTime> result = new CanadaPublicHoliday("SK").PublicHolidays(2016);
+```
+
+In **Denmark** Denmark proper is default. Specify the Faroe Islands using an enum; names are then in Faroese
+```C#
+var calendar = new DenmarkPublicHoliday { Region = DenmarkPublicHoliday.Regions.FaroeIslands };
+IList<DateTime> result = calendar.PublicHolidays(2025);
+//result contains 29 July 2025, St Olaf's Day (Ólavsøkudagur), and 16 May 2025, General Prayer Day
+
+//Flag Day, Constitution Day and St Olaf's Eve are days off from noon only, so they are opt-in
+calendar.IncludeHalfDays = true;
 ```
 
 In **France** the calendar comes with holidays valid in all the country. 

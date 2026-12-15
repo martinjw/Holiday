@@ -11,6 +11,7 @@
   <data name="DayAfterAscensionDK" xml:space="preserve"><value>Dagen efter Kristi himmelfartsdag</value></data>
   <data name="Easter" xml:space="preserve"><value>Påskedag</value></data>
   <data name="EasterMonday" xml:space="preserve"><value>Anden påskedag</value></data>
+  <data name="FlagDayFaroeIslandsDK" xml:space="preserve"><value>Flagdag</value></data>
   <data name="GeneralPrayerDayDK" xml:space="preserve"><value>Store bededag</value></data>
   <data name="GoodFriday" xml:space="preserve"><value>Langfredag</value></data>
   <data name="LabourDay" xml:space="preserve"><value>Første maj</value></data>
@@ -18,6 +19,8 @@
   <data name="NewYear" xml:space="preserve"><value>Nytårsdag</value></data>
   <data name="NewYearsEve" xml:space="preserve"><value>Nytårsaftensdag</value></data>
   <data name="PentecostMonday" xml:space="preserve"><value>Anden pinsedag</value></data>
+  <data name="SaintOlafsDayFaroeIslandsDK" xml:space="preserve"><value>Olavsdag</value></data>
+  <data name="SaintOlafsEveFaroeIslandsDK" xml:space="preserve"><value>Olavsaften</value></data>
   <data name="SaintStephensDay" xml:space="preserve"><value>Anden juledag</value></data>
   <data name="WhitSunday" xml:space="preserve"><value>Pinsedag</value></data>
 </root>

@@ -11,20 +11,72 @@ using Local = PublicHoliday.HolidayDefinitions.CountrySpecific.Denmark;
 namespace PublicHoliday
 {
     /// <summary>
-    /// Holidays in Denmark
+    /// Holidays in Denmark. Set <see cref="Region"/> for the Faroe Islands.
+    /// Sources used for the Faroe Islands:
+    ///  * https://en.wikipedia.org/wiki/Public_holidays_in_the_Faroe_Islands
+    ///  * https://github.com/vacanza/holidays/blob/dev/holidays/countries/faroe_islands.py
+    ///  * https://lex.dk/store_bededag
     /// </summary>
     /// <seealso cref="PublicHolidayBase" />
     public class DenmarkPublicHoliday : PublicHolidayBase
     {
 
         /// <summary>
-        /// Culture whose language this calendar's holiday names are in: Danish.
+        /// Culture whose language this calendar's holiday names are in: Danish, or Faroese when
+        /// <see cref="Region"/> is the Faroe Islands.
         /// Used by <see cref="Holiday.GetName(CultureInfo)"/> when the requested
         /// culture has no translation.
         /// </summary>
-        protected override CultureInfo CountryCulture => _defaultCulture;
+        protected override CultureInfo CountryCulture
+        {
+            get { return _region == Regions.FaroeIslands ? _faroeseCulture : _defaultCulture; }
+        }
 
         private static readonly CultureInfo _defaultCulture = SafeCulture.Get("da-DK", "da");
+        private static readonly CultureInfo _faroeseCulture = SafeCulture.Get("fo-FO", "fo");
+
+        #region Regions
+        /// <summary>
+        /// Gets or sets the part of the Kingdom of Denmark the calendar is for.
+        /// </summary>
+        public Regions Region
+        {
+            get { return _region; }
+            set { _region = value; ClearHolidayCache(); }
+        }
+        private Regions _region;
+
+        /// <summary>
+        /// Denmark proper and the self-governing parts of the Kingdom of Denmark, which set their own holidays.
+        /// </summary>
+        public enum Regions
+        {
+            /// <summary>
+            /// Denmark proper
+            /// </summary>
+            DenmarkProper = 0,
+
+            /// <summary>
+            /// The Faroe Islands: General Prayer Day is kept after 2023, and St Olaf's Day, Christmas Eve
+            /// and New Year's Eve are always holidays. The constructor's Constitution Day, Labour Day
+            /// and day after Ascension options do not apply.
+            /// </summary>
+            FaroeIslands,
+        }
+
+        /// <summary>
+        /// Set this true to include the days that are days off from noon only: in the Faroe Islands
+        /// Flag Day (25 April), Constitution Day (5 June) and St Olaf's Eve (28 July).
+        /// Denmark proper has none.
+        /// </summary>
+        public bool IncludeHalfDays
+        {
+            get { return _includeHalfDays; }
+            set { _includeHalfDays = value; ClearHolidayCache(); }
+        }
+        private bool _includeHalfDays;
+        #endregion
+
         private readonly bool _includeConstitutionDay = true;
         private readonly bool _includeLabourDay = true;
         private readonly bool _includeDayAfterAscension = false;
@@ -226,26 +278,37 @@ namespace PublicHoliday
             yield return new Christian.GoodFriday();
             yield return new Christian.EasterSunday();
             yield return new Christian.EasterMonday();
-            if (_includeLabourDay)
+            if (_region == Regions.FaroeIslands && _includeHalfDays)
+                yield return new Local.FaroeIslandsFlagDay();
+            if (_region == Regions.DenmarkProper && _includeLabourDay)
                 yield return new Common.LabourDay();
-            yield return new Local.GeneralPrayerDay();
+            if (_region == Regions.DenmarkProper)
+                yield return new Local.GeneralPrayerDay();
+            else
+                yield return new Local.GeneralPrayerDay { AppliesInYear = null };
             yield return new Christian.Ascension();
-            if (_includeDayAfterAscension)
+            if (_includeDayAfterAscension && _region == Regions.DenmarkProper)
                 yield return new Local.DayAfterAscension();
             yield return new Christian.WhitSunday();
             yield return new Christian.WhitMonday();
-            if (_includeConstitutionDay)
+            if (_region == Regions.DenmarkProper ? _includeConstitutionDay : _includeHalfDays)
                 yield return new Local.ConstitutionDay();
-            if (_includeChristmasEve)
+            if (_region == Regions.FaroeIslands)
+            {
+                if (_includeHalfDays)
+                    yield return new Local.SaintOlafsEve();
+                yield return new Local.SaintOlafsDay();
+            }
+            if (_includeChristmasEve || _region != Regions.DenmarkProper)
                 yield return new Christian.ChristmasEve();
             yield return new Christian.Christmas();
             yield return new Christian.SaintStephensDay();
-            if (_includeNewYearsEve)
+            if (_includeNewYearsEve || _region != Regions.DenmarkProper)
                 yield return new Common.NewYearsEve();
         }
 
         /// <summary>
-        /// All Danish public holidays for the year (names in Danish). Where two holidays fall on
+        /// All public holidays of the <see cref="Region"/> for the year (names in its language). Where two holidays fall on
         /// the same day (e.g. Whit Sunday and Constitution Day) both remain distinct entries and
         /// the names dictionary shows them comma-separated.
         /// </summary>

@@ -234,8 +234,14 @@ namespace PublicHoliday
         public const string ConstitutionDayDK = "ConstitutionDayDK";
         /// <summary>Day after Ascension.</summary>
         public const string DayAfterAscensionDK = "DayAfterAscensionDK";
+        /// <summary>Flag Day - Faroe Islands.</summary>
+        public const string FlagDayFaroeIslandsDK = "FlagDayFaroeIslandsDK";
         /// <summary>General Prayer Day.</summary>
         public const string GeneralPrayerDayDK = "GeneralPrayerDayDK";
+        /// <summary>St Olaf's Day - Faroe Islands.</summary>
+        public const string SaintOlafsDayFaroeIslandsDK = "SaintOlafsDayFaroeIslandsDK";
+        /// <summary>St Olaf's Eve - Faroe Islands.</summary>
+        public const string SaintOlafsEveFaroeIslandsDK = "SaintOlafsEveFaroeIslandsDK";
         #endregion
 
         #region Estonia

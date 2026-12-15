@@ -37,4 +37,25 @@ namespace PublicHoliday.HolidayDefinitions.CountrySpecific.Denmark
         /// <summary>Creates the definition.</summary>
         public DayAfterAscension() : base(HolidayKeys.DayAfterAscensionDK, "Day after Ascension", 40) { }
     }
+
+    /// <summary>Flag Day (Flaggdagur) in the Faroe Islands - 25 April.</summary>
+    public class FaroeIslandsFlagDay : FixedDateHoliday
+    {
+        /// <summary>Creates the definition.</summary>
+        public FaroeIslandsFlagDay() : base(HolidayKeys.FlagDayFaroeIslandsDK, "Flag Day", 4, 25) { }
+    }
+
+    /// <summary>St Olaf's Eve (Ólavsøkuaftan) in the Faroe Islands - 28 July.</summary>
+    public class SaintOlafsEve : FixedDateHoliday
+    {
+        /// <summary>Creates the definition.</summary>
+        public SaintOlafsEve() : base(HolidayKeys.SaintOlafsEveFaroeIslandsDK, "St Olaf's Eve", 7, 28) { }
+    }
+
+    /// <summary>St Olaf's Day (Ólavsøkudagur), the Faroese national day - 29 July.</summary>
+    public class SaintOlafsDay : FixedDateHoliday
+    {
+        /// <summary>Creates the definition.</summary>
+        public SaintOlafsDay() : base(HolidayKeys.SaintOlafsDayFaroeIslandsDK, "St Olaf's Day", 7, 29) { }
+    }
 }

@@ -199,22 +199,39 @@ CzechRepublicPublicHoliday|cs-CZ|NewYear|Nový Rok|New Year
 CzechRepublicPublicHoliday|cs-CZ|SaintStephensDay|Druhý svátek vánoční|St Stephen's Day
 CzechRepublicPublicHoliday|cs-CZ|SovietLiberationDayCS|Výročí osvobození Československa Sovětskou armádou|Day of Liberation of Czechoslovakia by the Soviet Army
 CzechRepublicPublicHoliday|cs-CZ|VictoryInEuropeDay|Den osvobození|Victory in Europe Day
-DenmarkPublicHoliday|da-DK|Ascension|Kristi himmelfartsdag|Ascension
-DenmarkPublicHoliday|da-DK|ChristmasEve|Juleaftensdag|Christmas Eve
-DenmarkPublicHoliday|da-DK|Christmas|Første juledag|Christmas
-DenmarkPublicHoliday|da-DK|ConstitutionDayDK|Grundlovsdag|Constitution Day
-DenmarkPublicHoliday|da-DK|DayAfterAscensionDK|Dagen efter Kristi himmelfartsdag|Day after Ascension
-DenmarkPublicHoliday|da-DK|EasterMonday|Anden påskedag|Easter Monday
-DenmarkPublicHoliday|da-DK|Easter|Påskedag|Easter
-DenmarkPublicHoliday|da-DK|GeneralPrayerDayDK|Store bededag|General Prayer Day
-DenmarkPublicHoliday|da-DK|GoodFriday|Langfredag|Good Friday
-DenmarkPublicHoliday|da-DK|LabourDay|Første maj|Labour Day
-DenmarkPublicHoliday|da-DK|MaundyThursday|Skærtorsdag|Maundy Thursday
-DenmarkPublicHoliday|da-DK|NewYearsEve|Nytårsaftensdag|New Year's Eve
-DenmarkPublicHoliday|da-DK|NewYear|Nytårsdag|New Year
-DenmarkPublicHoliday|da-DK|PentecostMonday|Anden pinsedag|Whit Monday
-DenmarkPublicHoliday|da-DK|SaintStephensDay|Anden juledag|St Stephen's Day
-DenmarkPublicHoliday|da-DK|WhitSunday|Pinsedag|Whit Sunday
+DenmarkPublicHoliday_Region_DenmarkProper|da-DK|Ascension|Kristi himmelfartsdag|Ascension
+DenmarkPublicHoliday_Region_DenmarkProper|da-DK|ChristmasEve|Juleaftensdag|Christmas Eve
+DenmarkPublicHoliday_Region_DenmarkProper|da-DK|Christmas|Første juledag|Christmas
+DenmarkPublicHoliday_Region_DenmarkProper|da-DK|ConstitutionDayDK|Grundlovsdag|Constitution Day
+DenmarkPublicHoliday_Region_DenmarkProper|da-DK|DayAfterAscensionDK|Dagen efter Kristi himmelfartsdag|Day after Ascension
+DenmarkPublicHoliday_Region_DenmarkProper|da-DK|EasterMonday|Anden påskedag|Easter Monday
+DenmarkPublicHoliday_Region_DenmarkProper|da-DK|Easter|Påskedag|Easter
+DenmarkPublicHoliday_Region_DenmarkProper|da-DK|GeneralPrayerDayDK|Store bededag|General Prayer Day
+DenmarkPublicHoliday_Region_DenmarkProper|da-DK|GoodFriday|Langfredag|Good Friday
+DenmarkPublicHoliday_Region_DenmarkProper|da-DK|LabourDay|Første maj|Labour Day
+DenmarkPublicHoliday_Region_DenmarkProper|da-DK|MaundyThursday|Skærtorsdag|Maundy Thursday
+DenmarkPublicHoliday_Region_DenmarkProper|da-DK|NewYearsEve|Nytårsaftensdag|New Year's Eve
+DenmarkPublicHoliday_Region_DenmarkProper|da-DK|NewYear|Nytårsdag|New Year
+DenmarkPublicHoliday_Region_DenmarkProper|da-DK|PentecostMonday|Anden pinsedag|Whit Monday
+DenmarkPublicHoliday_Region_DenmarkProper|da-DK|SaintStephensDay|Anden juledag|St Stephen's Day
+DenmarkPublicHoliday_Region_DenmarkProper|da-DK|WhitSunday|Pinsedag|Whit Sunday
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|Ascension|Kristi himmalsferðardagur|Ascension
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|ChristmasEve|Jólaaftan|Christmas Eve
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|Christmas|Jóladagur|Christmas
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|ConstitutionDayDK|Grundlógardagur|Constitution Day
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|EasterMonday|Annar páskadagur|Easter Monday
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|Easter|Páskadagur|Easter
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|FlagDayFaroeIslandsDK|Flaggdagur|Flag Day
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|GeneralPrayerDayDK|Dýri biðidagur|General Prayer Day
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|GoodFriday|Langifríggjadagur|Good Friday
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|MaundyThursday|Skírhósdagur|Maundy Thursday
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|NewYearsEve|Nýggjársaftan|New Year's Eve
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|NewYear|Nýggjársdagur|New Year
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|PentecostMonday|Annar hvítusunnudagur|Whit Monday
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|SaintOlafsDayFaroeIslandsDK|Ólavsøkudagur|St Olaf's Day
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|SaintOlafsEveFaroeIslandsDK|Ólavsøkuaftan|St Olaf's Eve
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|SaintStephensDay|Annar jóladagur|St Stephen's Day
+DenmarkPublicHoliday_Region_FaroeIslands|fo-FO|WhitSunday|Hvítusunnudagur|Whit Sunday
 DutchPublicHoliday|nl-NL|Ascension|Hemelvaartsdag|Ascension
 DutchPublicHoliday|nl-NL|Christmas|Eerste Kerstdag|Christmas
 DutchPublicHoliday|nl-NL|EasterMonday|Paasmaandag|Easter Monday
