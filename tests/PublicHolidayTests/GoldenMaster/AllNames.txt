@@ -276,7 +276,7 @@ EstoniaPublicHoliday|et-EE|SaintStephensDay|Teine jõulupüha|St Stephen's Day
 EstoniaPublicHoliday|et-EE|VictoryDayEE|Võidupüha|Victory Day
 EstoniaPublicHoliday|et-EE|WhitSunday|Nelipühade 1. püha|Whit Sunday
 FinlandPublicHoliday_Region_Aland|sv-AX|AllSaints|Alla helgons dag|All Saints' Day
-FinlandPublicHoliday_Region_Aland|sv-AX|Ascension|Kristi himmelfärds dag|Ascension
+FinlandPublicHoliday_Region_Aland|sv-AX|Ascension|Kristi himmelfärdsdag|Ascension
 FinlandPublicHoliday_Region_Aland|sv-AX|AutonomyDayAlandFI|Ålands självstyrelsedag|Åland's Autonomy Day
 FinlandPublicHoliday_Region_Aland|sv-AX|ChristmasEve|Julafton|Christmas Eve
 FinlandPublicHoliday_Region_Aland|sv-AX|Christmas|Juldagen|Christmas
@@ -1191,7 +1191,7 @@ SpainPublicHoliday|es-ES|LabourDay|Día del Trabajador|Labour Day
 SpainPublicHoliday|es-ES|NationalDayES|Fiesta Nacional de España|National Day
 SpainPublicHoliday|es-ES|NewYear|Año Nuevo|New Year
 SwedenPublicHoliday|sv-SE|AllSaints|Alla helgons dag|All Saints' Day
-SwedenPublicHoliday|sv-SE|Ascension|Kristi himmelfärds dag|Ascension
+SwedenPublicHoliday|sv-SE|Ascension|Kristi himmelfärdsdag|Ascension
 SwedenPublicHoliday|sv-SE|ChristmasEve|Julafton|Christmas Eve
 SwedenPublicHoliday|sv-SE|Christmas|Juldagen|Christmas
 SwedenPublicHoliday|sv-SE|EasterMonday|Annandag påsk|Easter Monday
