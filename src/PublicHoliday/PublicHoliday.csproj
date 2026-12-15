@@ -78,6 +78,7 @@
       4.0.1: #178 Fix Orthodox Easter outside 1900-2099 (thanks @bardrop)
       4.0.2: #180 Fix Epiphany in Poland before 2011 (thanks @bardrop)
       4.1.0: #181 Add Uzbekistan (UzbekistanPublicHoliday, "UZ") (thanks @morgunovtech)
+      4.2.0: #182+#183 Slovenia holidays (thanks @codemaster844), #184 Support holidays for: Åland, Greenland and Faroe Island (thanks @ fredrikcarlbom)
     </PackageReleaseNotes>
     <PackageProjectUrl>https://github.com/martinjw/Holiday</PackageProjectUrl>
     <PackageLicenseUrl></PackageLicenseUrl>
@@ -92,7 +93,7 @@
     <GenerateAssemblyCopyrightAttribute>false</GenerateAssemblyCopyrightAttribute>
     <GenerateAssemblyVersionAttribute>false</GenerateAssemblyVersionAttribute>
     <GenerateAssemblyFileVersionAttribute>false</GenerateAssemblyFileVersionAttribute>
-    <Version>4.1.0</Version>
+    <Version>4.2.0</Version>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
   </PropertyGroup>
