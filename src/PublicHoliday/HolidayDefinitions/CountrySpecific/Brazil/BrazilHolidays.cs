@@ -52,4 +52,11 @@ namespace PublicHoliday.HolidayDefinitions.CountrySpecific.Brazil
         /// <summary>Creates the definition.</summary>
         public RepublicDay() : base(HolidayKeys.RepublicDayBR, "Republic Day", 11, 15) { }
     }
+
+    /// <summary>National Day of Zumbi and Black Consciousness - 20 November.</summary>
+    public class BlackConsciousnessDay : FixedDateHoliday
+    {
+        /// <summary>Creates the definition.</summary>
+        public BlackConsciousnessDay() : base(HolidayKeys.BlackConsciousnessDayBR, "National Day of Zumbi and Black Consciousness", 11, 20) { }
+    }
 }

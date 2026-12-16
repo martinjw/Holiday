@@ -141,6 +141,8 @@ namespace PublicHoliday
         #endregion
 
         #region Brazil
+        /// <summary>National Day of Zumbi and Black Consciousness.</summary>
+        public const string BlackConsciousnessDayBR = "BlackConsciousnessDayBR";
         /// <summary>Carnival Monday.</summary>
         public const string CarnivalBR1 = "CarnivalBR1";
         /// <summary>Carnival Tuesday.</summary>

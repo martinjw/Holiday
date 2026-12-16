@@ -103,6 +103,14 @@ namespace PublicHoliday
             return new DateTime(year, 11, 15);
         }
         /// <summary>
+        /// National Day of Zumbi and Black Consciousness (Dia Nacional de Zumbi e da Consciência Negra) - November 20th.
+        /// A national holiday from 2024 (Lei nº 14.759, de 21 de dezembro de 2023).
+        /// </summary>
+        public static DateTime ConscienciaNegra(int year)
+        {
+            return new DateTime(year, 11, 20);
+        }
+        /// <summary>
         /// Christmas Day(Natal) - December 25th
         /// </summary>
         public static DateTime Natal(int year)
@@ -127,8 +135,14 @@ namespace PublicHoliday
             new Local.OurLadyAparecida(),
             new Local.AllSoulsDay(),
             new Local.RepublicDay(),
+            new Local.BlackConsciousnessDay { AppliesInYear = HasBlackConsciousnessDay },
             new Christian.Christmas(),
         };
+
+        /// <summary>
+        /// 20 November is a national holiday from 2024: Lei nº 14.759, de 21 de dezembro de 2023.
+        /// </summary>
+        private static bool HasBlackConsciousnessDay(int year) { return year >= 2024; }
 
         /// <summary>
         /// All Brazilian public holidays for the year (names in Portuguese).
