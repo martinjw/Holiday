@@ -410,9 +410,9 @@
 2024|2024-01-06T00:00:00|2024-01-06T00:00:00|Epiphany|Θεοφάνεια|Epiphany|True|
 2024|2024-03-18T00:00:00|2024-03-18T00:00:00|Clean Monday|Καθαρά Δευτέρα|CleanMonday|True|
 2024|2024-03-25T00:00:00|2024-03-25T00:00:00|Independence Day|Εικοστή Πέμπτη Μαρτίου|GreekIndependenceDay|True|
-2024|2024-05-01T00:00:00|2024-05-01T00:00:00|Labour Day|Εργατική Πρωτομαγιά|LabourDay|True|
 2024|2024-05-03T00:00:00|2024-05-03T00:00:00|Great Friday|Μεγάλη Παρασκευή|GoodFriday|True|
 2024|2024-05-06T00:00:00|2024-05-06T00:00:00|Easter Monday|Δευτέρα του Πάσχα|EasterMonday|True|
+2024|2024-05-07T00:00:00|2024-05-07T00:00:00|Labour Day|Εργατική Πρωτομαγιά|LabourDay|True|
 2024|2024-06-24T00:00:00|2024-06-24T00:00:00|Whit Monday|Δευτέρα Πεντηκοστής|PentecostMonday|True|
 2024|2024-08-15T00:00:00|2024-08-15T00:00:00|Dormition of the Mother of God|Κοίμηση της Θεοτόκου|Assumption|True|
 2024|2024-10-28T00:00:00|2024-10-28T00:00:00|Ochi Day|Το Όχι|OchiDayGR|True|
