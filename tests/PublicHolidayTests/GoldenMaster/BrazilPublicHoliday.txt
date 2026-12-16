@@ -417,6 +417,7 @@
 2024|2024-10-12T00:00:00|2024-10-12T00:00:00|Our Lady of Aparecida|Nossa Senhora Aparecida|OurLadyAparecidaBR|True|
 2024|2024-11-02T00:00:00|2024-11-02T00:00:00|All Souls' Day|Dia dos Finados|AllSouls|True|
 2024|2024-11-15T00:00:00|2024-11-15T00:00:00|Republic Day|Dia da República|RepublicDayBR|True|
+2024|2024-11-20T00:00:00|2024-11-20T00:00:00|National Day of Zumbi and Black Consciousness|Dia Nacional de Zumbi e da Consciência Negra|BlackConsciousnessDayBR|True|
 2024|2024-12-25T00:00:00|2024-12-25T00:00:00|Christmas|Natal|Christmas|True|
 2025|2025-01-01T00:00:00|2025-01-01T00:00:00|New Year|Ano Novo|NewYear|True|
 2025|2025-03-03T00:00:00|2025-03-03T00:00:00|Carnival Monday|Carnaval|CarnivalBR1|True|
@@ -429,6 +430,7 @@
 2025|2025-10-12T00:00:00|2025-10-12T00:00:00|Our Lady of Aparecida|Nossa Senhora Aparecida|OurLadyAparecidaBR|True|
 2025|2025-11-02T00:00:00|2025-11-02T00:00:00|All Souls' Day|Dia dos Finados|AllSouls|True|
 2025|2025-11-15T00:00:00|2025-11-15T00:00:00|Republic Day|Dia da República|RepublicDayBR|True|
+2025|2025-11-20T00:00:00|2025-11-20T00:00:00|National Day of Zumbi and Black Consciousness|Dia Nacional de Zumbi e da Consciência Negra|BlackConsciousnessDayBR|True|
 2025|2025-12-25T00:00:00|2025-12-25T00:00:00|Christmas|Natal|Christmas|True|
 2026|2026-01-01T00:00:00|2026-01-01T00:00:00|New Year|Ano Novo|NewYear|True|
 2026|2026-02-16T00:00:00|2026-02-16T00:00:00|Carnival Monday|Carnaval|CarnivalBR1|True|
@@ -441,6 +443,7 @@
 2026|2026-10-12T00:00:00|2026-10-12T00:00:00|Our Lady of Aparecida|Nossa Senhora Aparecida|OurLadyAparecidaBR|True|
 2026|2026-11-02T00:00:00|2026-11-02T00:00:00|All Souls' Day|Dia dos Finados|AllSouls|True|
 2026|2026-11-15T00:00:00|2026-11-15T00:00:00|Republic Day|Dia da República|RepublicDayBR|True|
+2026|2026-11-20T00:00:00|2026-11-20T00:00:00|National Day of Zumbi and Black Consciousness|Dia Nacional de Zumbi e da Consciência Negra|BlackConsciousnessDayBR|True|
 2026|2026-12-25T00:00:00|2026-12-25T00:00:00|Christmas|Natal|Christmas|True|
 2027|2027-01-01T00:00:00|2027-01-01T00:00:00|New Year|Ano Novo|NewYear|True|
 2027|2027-02-08T00:00:00|2027-02-08T00:00:00|Carnival Monday|Carnaval|CarnivalBR1|True|
@@ -453,6 +456,7 @@
 2027|2027-10-12T00:00:00|2027-10-12T00:00:00|Our Lady of Aparecida|Nossa Senhora Aparecida|OurLadyAparecidaBR|True|
 2027|2027-11-02T00:00:00|2027-11-02T00:00:00|All Souls' Day|Dia dos Finados|AllSouls|True|
 2027|2027-11-15T00:00:00|2027-11-15T00:00:00|Republic Day|Dia da República|RepublicDayBR|True|
+2027|2027-11-20T00:00:00|2027-11-20T00:00:00|National Day of Zumbi and Black Consciousness|Dia Nacional de Zumbi e da Consciência Negra|BlackConsciousnessDayBR|True|
 2027|2027-12-25T00:00:00|2027-12-25T00:00:00|Christmas|Natal|Christmas|True|
 2028|2028-01-01T00:00:00|2028-01-01T00:00:00|New Year|Ano Novo|NewYear|True|
 2028|2028-02-28T00:00:00|2028-02-28T00:00:00|Carnival Monday|Carnaval|CarnivalBR1|True|
@@ -465,6 +469,7 @@
 2028|2028-10-12T00:00:00|2028-10-12T00:00:00|Our Lady of Aparecida|Nossa Senhora Aparecida|OurLadyAparecidaBR|True|
 2028|2028-11-02T00:00:00|2028-11-02T00:00:00|All Souls' Day|Dia dos Finados|AllSouls|True|
 2028|2028-11-15T00:00:00|2028-11-15T00:00:00|Republic Day|Dia da República|RepublicDayBR|True|
+2028|2028-11-20T00:00:00|2028-11-20T00:00:00|National Day of Zumbi and Black Consciousness|Dia Nacional de Zumbi e da Consciência Negra|BlackConsciousnessDayBR|True|
 2028|2028-12-25T00:00:00|2028-12-25T00:00:00|Christmas|Natal|Christmas|True|
 2029|2029-01-01T00:00:00|2029-01-01T00:00:00|New Year|Ano Novo|NewYear|True|
 2029|2029-02-12T00:00:00|2029-02-12T00:00:00|Carnival Monday|Carnaval|CarnivalBR1|True|
@@ -477,6 +482,7 @@
 2029|2029-10-12T00:00:00|2029-10-12T00:00:00|Our Lady of Aparecida|Nossa Senhora Aparecida|OurLadyAparecidaBR|True|
 2029|2029-11-02T00:00:00|2029-11-02T00:00:00|All Souls' Day|Dia dos Finados|AllSouls|True|
 2029|2029-11-15T00:00:00|2029-11-15T00:00:00|Republic Day|Dia da República|RepublicDayBR|True|
+2029|2029-11-20T00:00:00|2029-11-20T00:00:00|National Day of Zumbi and Black Consciousness|Dia Nacional de Zumbi e da Consciência Negra|BlackConsciousnessDayBR|True|
 2029|2029-12-25T00:00:00|2029-12-25T00:00:00|Christmas|Natal|Christmas|True|
 2030|2030-01-01T00:00:00|2030-01-01T00:00:00|New Year|Ano Novo|NewYear|True|
 2030|2030-03-04T00:00:00|2030-03-04T00:00:00|Carnival Monday|Carnaval|CarnivalBR1|True|
@@ -489,6 +495,7 @@
 2030|2030-10-12T00:00:00|2030-10-12T00:00:00|Our Lady of Aparecida|Nossa Senhora Aparecida|OurLadyAparecidaBR|True|
 2030|2030-11-02T00:00:00|2030-11-02T00:00:00|All Souls' Day|Dia dos Finados|AllSouls|True|
 2030|2030-11-15T00:00:00|2030-11-15T00:00:00|Republic Day|Dia da República|RepublicDayBR|True|
+2030|2030-11-20T00:00:00|2030-11-20T00:00:00|National Day of Zumbi and Black Consciousness|Dia Nacional de Zumbi e da Consciência Negra|BlackConsciousnessDayBR|True|
 2030|2030-12-25T00:00:00|2030-12-25T00:00:00|Christmas|Natal|Christmas|True|
 2031|2031-01-01T00:00:00|2031-01-01T00:00:00|New Year|Ano Novo|NewYear|True|
 2031|2031-02-24T00:00:00|2031-02-24T00:00:00|Carnival Monday|Carnaval|CarnivalBR1|True|
@@ -501,6 +508,7 @@
 2031|2031-10-12T00:00:00|2031-10-12T00:00:00|Our Lady of Aparecida|Nossa Senhora Aparecida|OurLadyAparecidaBR|True|
 2031|2031-11-02T00:00:00|2031-11-02T00:00:00|All Souls' Day|Dia dos Finados|AllSouls|True|
 2031|2031-11-15T00:00:00|2031-11-15T00:00:00|Republic Day|Dia da República|RepublicDayBR|True|
+2031|2031-11-20T00:00:00|2031-11-20T00:00:00|National Day of Zumbi and Black Consciousness|Dia Nacional de Zumbi e da Consciência Negra|BlackConsciousnessDayBR|True|
 2031|2031-12-25T00:00:00|2031-12-25T00:00:00|Christmas|Natal|Christmas|True|
 2032|2032-01-01T00:00:00|2032-01-01T00:00:00|New Year|Ano Novo|NewYear|True|
 2032|2032-02-09T00:00:00|2032-02-09T00:00:00|Carnival Monday|Carnaval|CarnivalBR1|True|
@@ -513,6 +521,7 @@
 2032|2032-10-12T00:00:00|2032-10-12T00:00:00|Our Lady of Aparecida|Nossa Senhora Aparecida|OurLadyAparecidaBR|True|
 2032|2032-11-02T00:00:00|2032-11-02T00:00:00|All Souls' Day|Dia dos Finados|AllSouls|True|
 2032|2032-11-15T00:00:00|2032-11-15T00:00:00|Republic Day|Dia da República|RepublicDayBR|True|
+2032|2032-11-20T00:00:00|2032-11-20T00:00:00|National Day of Zumbi and Black Consciousness|Dia Nacional de Zumbi e da Consciência Negra|BlackConsciousnessDayBR|True|
 2032|2032-12-25T00:00:00|2032-12-25T00:00:00|Christmas|Natal|Christmas|True|
 2033|2033-01-01T00:00:00|2033-01-01T00:00:00|New Year|Ano Novo|NewYear|True|
 2033|2033-02-28T00:00:00|2033-02-28T00:00:00|Carnival Monday|Carnaval|CarnivalBR1|True|
@@ -525,6 +534,7 @@
 2033|2033-10-12T00:00:00|2033-10-12T00:00:00|Our Lady of Aparecida|Nossa Senhora Aparecida|OurLadyAparecidaBR|True|
 2033|2033-11-02T00:00:00|2033-11-02T00:00:00|All Souls' Day|Dia dos Finados|AllSouls|True|
 2033|2033-11-15T00:00:00|2033-11-15T00:00:00|Republic Day|Dia da República|RepublicDayBR|True|
+2033|2033-11-20T00:00:00|2033-11-20T00:00:00|National Day of Zumbi and Black Consciousness|Dia Nacional de Zumbi e da Consciência Negra|BlackConsciousnessDayBR|True|
 2033|2033-12-25T00:00:00|2033-12-25T00:00:00|Christmas|Natal|Christmas|True|
 2034|2034-01-01T00:00:00|2034-01-01T00:00:00|New Year|Ano Novo|NewYear|True|
 2034|2034-02-20T00:00:00|2034-02-20T00:00:00|Carnival Monday|Carnaval|CarnivalBR1|True|
@@ -537,6 +547,7 @@
 2034|2034-10-12T00:00:00|2034-10-12T00:00:00|Our Lady of Aparecida|Nossa Senhora Aparecida|OurLadyAparecidaBR|True|
 2034|2034-11-02T00:00:00|2034-11-02T00:00:00|All Souls' Day|Dia dos Finados|AllSouls|True|
 2034|2034-11-15T00:00:00|2034-11-15T00:00:00|Republic Day|Dia da República|RepublicDayBR|True|
+2034|2034-11-20T00:00:00|2034-11-20T00:00:00|National Day of Zumbi and Black Consciousness|Dia Nacional de Zumbi e da Consciência Negra|BlackConsciousnessDayBR|True|
 2034|2034-12-25T00:00:00|2034-12-25T00:00:00|Christmas|Natal|Christmas|True|
 2035|2035-01-01T00:00:00|2035-01-01T00:00:00|New Year|Ano Novo|NewYear|True|
 2035|2035-02-05T00:00:00|2035-02-05T00:00:00|Carnival Monday|Carnaval|CarnivalBR1|True|
@@ -549,6 +560,7 @@
 2035|2035-10-12T00:00:00|2035-10-12T00:00:00|Our Lady of Aparecida|Nossa Senhora Aparecida|OurLadyAparecidaBR|True|
 2035|2035-11-02T00:00:00|2035-11-02T00:00:00|All Souls' Day|Dia dos Finados|AllSouls|True|
 2035|2035-11-15T00:00:00|2035-11-15T00:00:00|Republic Day|Dia da República|RepublicDayBR|True|
+2035|2035-11-20T00:00:00|2035-11-20T00:00:00|National Day of Zumbi and Black Consciousness|Dia Nacional de Zumbi e da Consciência Negra|BlackConsciousnessDayBR|True|
 2035|2035-12-25T00:00:00|2035-12-25T00:00:00|Christmas|Natal|Christmas|True|
 2036|2036-01-01T00:00:00|2036-01-01T00:00:00|New Year|Ano Novo|NewYear|True|
 2036|2036-02-25T00:00:00|2036-02-25T00:00:00|Carnival Monday|Carnaval|CarnivalBR1|True|
@@ -561,6 +573,7 @@
 2036|2036-10-12T00:00:00|2036-10-12T00:00:00|Our Lady of Aparecida|Nossa Senhora Aparecida|OurLadyAparecidaBR|True|
 2036|2036-11-02T00:00:00|2036-11-02T00:00:00|All Souls' Day|Dia dos Finados|AllSouls|True|
 2036|2036-11-15T00:00:00|2036-11-15T00:00:00|Republic Day|Dia da República|RepublicDayBR|True|
+2036|2036-11-20T00:00:00|2036-11-20T00:00:00|National Day of Zumbi and Black Consciousness|Dia Nacional de Zumbi e da Consciência Negra|BlackConsciousnessDayBR|True|
 2036|2036-12-25T00:00:00|2036-12-25T00:00:00|Christmas|Natal|Christmas|True|
 2037|2037-01-01T00:00:00|2037-01-01T00:00:00|New Year|Ano Novo|NewYear|True|
 2037|2037-02-16T00:00:00|2037-02-16T00:00:00|Carnival Monday|Carnaval|CarnivalBR1|True|
@@ -573,6 +586,7 @@
 2037|2037-10-12T00:00:00|2037-10-12T00:00:00|Our Lady of Aparecida|Nossa Senhora Aparecida|OurLadyAparecidaBR|True|
 2037|2037-11-02T00:00:00|2037-11-02T00:00:00|All Souls' Day|Dia dos Finados|AllSouls|True|
 2037|2037-11-15T00:00:00|2037-11-15T00:00:00|Republic Day|Dia da República|RepublicDayBR|True|
+2037|2037-11-20T00:00:00|2037-11-20T00:00:00|National Day of Zumbi and Black Consciousness|Dia Nacional de Zumbi e da Consciência Negra|BlackConsciousnessDayBR|True|
 2037|2037-12-25T00:00:00|2037-12-25T00:00:00|Christmas|Natal|Christmas|True|
 2038|2038-01-01T00:00:00|2038-01-01T00:00:00|New Year|Ano Novo|NewYear|True|
 2038|2038-03-08T00:00:00|2038-03-08T00:00:00|Carnival Monday|Carnaval|CarnivalBR1|True|
@@ -585,6 +599,7 @@
 2038|2038-10-12T00:00:00|2038-10-12T00:00:00|Our Lady of Aparecida|Nossa Senhora Aparecida|OurLadyAparecidaBR|True|
 2038|2038-11-02T00:00:00|2038-11-02T00:00:00|All Souls' Day|Dia dos Finados|AllSouls|True|
 2038|2038-11-15T00:00:00|2038-11-15T00:00:00|Republic Day|Dia da República|RepublicDayBR|True|
+2038|2038-11-20T00:00:00|2038-11-20T00:00:00|National Day of Zumbi and Black Consciousness|Dia Nacional de Zumbi e da Consciência Negra|BlackConsciousnessDayBR|True|
 2038|2038-12-25T00:00:00|2038-12-25T00:00:00|Christmas|Natal|Christmas|True|
 2039|2039-01-01T00:00:00|2039-01-01T00:00:00|New Year|Ano Novo|NewYear|True|
 2039|2039-02-21T00:00:00|2039-02-21T00:00:00|Carnival Monday|Carnaval|CarnivalBR1|True|
@@ -597,6 +612,7 @@
 2039|2039-10-12T00:00:00|2039-10-12T00:00:00|Our Lady of Aparecida|Nossa Senhora Aparecida|OurLadyAparecidaBR|True|
 2039|2039-11-02T00:00:00|2039-11-02T00:00:00|All Souls' Day|Dia dos Finados|AllSouls|True|
 2039|2039-11-15T00:00:00|2039-11-15T00:00:00|Republic Day|Dia da República|RepublicDayBR|True|
+2039|2039-11-20T00:00:00|2039-11-20T00:00:00|National Day of Zumbi and Black Consciousness|Dia Nacional de Zumbi e da Consciência Negra|BlackConsciousnessDayBR|True|
 2039|2039-12-25T00:00:00|2039-12-25T00:00:00|Christmas|Natal|Christmas|True|
 2040|2040-01-01T00:00:00|2040-01-01T00:00:00|New Year|Ano Novo|NewYear|True|
 2040|2040-02-13T00:00:00|2040-02-13T00:00:00|Carnival Monday|Carnaval|CarnivalBR1|True|
@@ -609,6 +625,7 @@
 2040|2040-10-12T00:00:00|2040-10-12T00:00:00|Our Lady of Aparecida|Nossa Senhora Aparecida|OurLadyAparecidaBR|True|
 2040|2040-11-02T00:00:00|2040-11-02T00:00:00|All Souls' Day|Dia dos Finados|AllSouls|True|
 2040|2040-11-15T00:00:00|2040-11-15T00:00:00|Republic Day|Dia da República|RepublicDayBR|True|
+2040|2040-11-20T00:00:00|2040-11-20T00:00:00|National Day of Zumbi and Black Consciousness|Dia Nacional de Zumbi e da Consciência Negra|BlackConsciousnessDayBR|True|
 2040|2040-12-25T00:00:00|2040-12-25T00:00:00|Christmas|Natal|Christmas|True|
 2041|2041-01-01T00:00:00|2041-01-01T00:00:00|New Year|Ano Novo|NewYear|True|
 2041|2041-03-04T00:00:00|2041-03-04T00:00:00|Carnival Monday|Carnaval|CarnivalBR1|True|
@@ -621,6 +638,7 @@
 2041|2041-10-12T00:00:00|2041-10-12T00:00:00|Our Lady of Aparecida|Nossa Senhora Aparecida|OurLadyAparecidaBR|True|
 2041|2041-11-02T00:00:00|2041-11-02T00:00:00|All Souls' Day|Dia dos Finados|AllSouls|True|
 2041|2041-11-15T00:00:00|2041-11-15T00:00:00|Republic Day|Dia da República|RepublicDayBR|True|
+2041|2041-11-20T00:00:00|2041-11-20T00:00:00|National Day of Zumbi and Black Consciousness|Dia Nacional de Zumbi e da Consciência Negra|BlackConsciousnessDayBR|True|
 2041|2041-12-25T00:00:00|2041-12-25T00:00:00|Christmas|Natal|Christmas|True|
 2042|2042-01-01T00:00:00|2042-01-01T00:00:00|New Year|Ano Novo|NewYear|True|
 2042|2042-02-17T00:00:00|2042-02-17T00:00:00|Carnival Monday|Carnaval|CarnivalBR1|True|
@@ -633,6 +651,7 @@
 2042|2042-10-12T00:00:00|2042-10-12T00:00:00|Our Lady of Aparecida|Nossa Senhora Aparecida|OurLadyAparecidaBR|True|
 2042|2042-11-02T00:00:00|2042-11-02T00:00:00|All Souls' Day|Dia dos Finados|AllSouls|True|
 2042|2042-11-15T00:00:00|2042-11-15T00:00:00|Republic Day|Dia da República|RepublicDayBR|True|
+2042|2042-11-20T00:00:00|2042-11-20T00:00:00|National Day of Zumbi and Black Consciousness|Dia Nacional de Zumbi e da Consciência Negra|BlackConsciousnessDayBR|True|
 2042|2042-12-25T00:00:00|2042-12-25T00:00:00|Christmas|Natal|Christmas|True|
 2043|2043-01-01T00:00:00|2043-01-01T00:00:00|New Year|Ano Novo|NewYear|True|
 2043|2043-02-09T00:00:00|2043-02-09T00:00:00|Carnival Monday|Carnaval|CarnivalBR1|True|
@@ -645,6 +664,7 @@
 2043|2043-10-12T00:00:00|2043-10-12T00:00:00|Our Lady of Aparecida|Nossa Senhora Aparecida|OurLadyAparecidaBR|True|
 2043|2043-11-02T00:00:00|2043-11-02T00:00:00|All Souls' Day|Dia dos Finados|AllSouls|True|
 2043|2043-11-15T00:00:00|2043-11-15T00:00:00|Republic Day|Dia da República|RepublicDayBR|True|
+2043|2043-11-20T00:00:00|2043-11-20T00:00:00|National Day of Zumbi and Black Consciousness|Dia Nacional de Zumbi e da Consciência Negra|BlackConsciousnessDayBR|True|
 2043|2043-12-25T00:00:00|2043-12-25T00:00:00|Christmas|Natal|Christmas|True|
 2044|2044-01-01T00:00:00|2044-01-01T00:00:00|New Year|Ano Novo|NewYear|True|
 2044|2044-02-29T00:00:00|2044-02-29T00:00:00|Carnival Monday|Carnaval|CarnivalBR1|True|
@@ -657,6 +677,7 @@
 2044|2044-10-12T00:00:00|2044-10-12T00:00:00|Our Lady of Aparecida|Nossa Senhora Aparecida|OurLadyAparecidaBR|True|
 2044|2044-11-02T00:00:00|2044-11-02T00:00:00|All Souls' Day|Dia dos Finados|AllSouls|True|
 2044|2044-11-15T00:00:00|2044-11-15T00:00:00|Republic Day|Dia da República|RepublicDayBR|True|
+2044|2044-11-20T00:00:00|2044-11-20T00:00:00|National Day of Zumbi and Black Consciousness|Dia Nacional de Zumbi e da Consciência Negra|BlackConsciousnessDayBR|True|
 2044|2044-12-25T00:00:00|2044-12-25T00:00:00|Christmas|Natal|Christmas|True|
 2045|2045-01-01T00:00:00|2045-01-01T00:00:00|New Year|Ano Novo|NewYear|True|
 2045|2045-02-20T00:00:00|2045-02-20T00:00:00|Carnival Monday|Carnaval|CarnivalBR1|True|
@@ -669,6 +690,7 @@
 2045|2045-10-12T00:00:00|2045-10-12T00:00:00|Our Lady of Aparecida|Nossa Senhora Aparecida|OurLadyAparecidaBR|True|
 2045|2045-11-02T00:00:00|2045-11-02T00:00:00|All Souls' Day|Dia dos Finados|AllSouls|True|
 2045|2045-11-15T00:00:00|2045-11-15T00:00:00|Republic Day|Dia da República|RepublicDayBR|True|
+2045|2045-11-20T00:00:00|2045-11-20T00:00:00|National Day of Zumbi and Black Consciousness|Dia Nacional de Zumbi e da Consciência Negra|BlackConsciousnessDayBR|True|
 2045|2045-12-25T00:00:00|2045-12-25T00:00:00|Christmas|Natal|Christmas|True|
 2046|2046-01-01T00:00:00|2046-01-01T00:00:00|New Year|Ano Novo|NewYear|True|
 2046|2046-02-05T00:00:00|2046-02-05T00:00:00|Carnival Monday|Carnaval|CarnivalBR1|True|
@@ -681,6 +703,7 @@
 2046|2046-10-12T00:00:00|2046-10-12T00:00:00|Our Lady of Aparecida|Nossa Senhora Aparecida|OurLadyAparecidaBR|True|
 2046|2046-11-02T00:00:00|2046-11-02T00:00:00|All Souls' Day|Dia dos Finados|AllSouls|True|
 2046|2046-11-15T00:00:00|2046-11-15T00:00:00|Republic Day|Dia da República|RepublicDayBR|True|
+2046|2046-11-20T00:00:00|2046-11-20T00:00:00|National Day of Zumbi and Black Consciousness|Dia Nacional de Zumbi e da Consciência Negra|BlackConsciousnessDayBR|True|
 2046|2046-12-25T00:00:00|2046-12-25T00:00:00|Christmas|Natal|Christmas|True|
 2047|2047-01-01T00:00:00|2047-01-01T00:00:00|New Year|Ano Novo|NewYear|True|
 2047|2047-02-25T00:00:00|2047-02-25T00:00:00|Carnival Monday|Carnaval|CarnivalBR1|True|
@@ -693,6 +716,7 @@
 2047|2047-10-12T00:00:00|2047-10-12T00:00:00|Our Lady of Aparecida|Nossa Senhora Aparecida|OurLadyAparecidaBR|True|
 2047|2047-11-02T00:00:00|2047-11-02T00:00:00|All Souls' Day|Dia dos Finados|AllSouls|True|
 2047|2047-11-15T00:00:00|2047-11-15T00:00:00|Republic Day|Dia da República|RepublicDayBR|True|
+2047|2047-11-20T00:00:00|2047-11-20T00:00:00|National Day of Zumbi and Black Consciousness|Dia Nacional de Zumbi e da Consciência Negra|BlackConsciousnessDayBR|True|
 2047|2047-12-25T00:00:00|2047-12-25T00:00:00|Christmas|Natal|Christmas|True|
 2048|2048-01-01T00:00:00|2048-01-01T00:00:00|New Year|Ano Novo|NewYear|True|
 2048|2048-02-17T00:00:00|2048-02-17T00:00:00|Carnival Monday|Carnaval|CarnivalBR1|True|
@@ -705,6 +729,7 @@
 2048|2048-10-12T00:00:00|2048-10-12T00:00:00|Our Lady of Aparecida|Nossa Senhora Aparecida|OurLadyAparecidaBR|True|
 2048|2048-11-02T00:00:00|2048-11-02T00:00:00|All Souls' Day|Dia dos Finados|AllSouls|True|
 2048|2048-11-15T00:00:00|2048-11-15T00:00:00|Republic Day|Dia da República|RepublicDayBR|True|
+2048|2048-11-20T00:00:00|2048-11-20T00:00:00|National Day of Zumbi and Black Consciousness|Dia Nacional de Zumbi e da Consciência Negra|BlackConsciousnessDayBR|True|
 2048|2048-12-25T00:00:00|2048-12-25T00:00:00|Christmas|Natal|Christmas|True|
 2049|2049-01-01T00:00:00|2049-01-01T00:00:00|New Year|Ano Novo|NewYear|True|
 2049|2049-03-01T00:00:00|2049-03-01T00:00:00|Carnival Monday|Carnaval|CarnivalBR1|True|
@@ -717,4 +742,5 @@
 2049|2049-10-12T00:00:00|2049-10-12T00:00:00|Our Lady of Aparecida|Nossa Senhora Aparecida|OurLadyAparecidaBR|True|
 2049|2049-11-02T00:00:00|2049-11-02T00:00:00|All Souls' Day|Dia dos Finados|AllSouls|True|
 2049|2049-11-15T00:00:00|2049-11-15T00:00:00|Republic Day|Dia da República|RepublicDayBR|True|
+2049|2049-11-20T00:00:00|2049-11-20T00:00:00|National Day of Zumbi and Black Consciousness|Dia Nacional de Zumbi e da Consciência Negra|BlackConsciousnessDayBR|True|
 2049|2049-12-25T00:00:00|2049-12-25T00:00:00|Christmas|Natal|Christmas|True|

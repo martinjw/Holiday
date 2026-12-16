@@ -5,6 +5,7 @@
   <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
   <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
   <data name="AllSouls" xml:space="preserve"><value>Dia dos Finados</value></data>
+  <data name="BlackConsciousnessDayBR" xml:space="preserve"><value>Dia Nacional de Zumbi e da Consciência Negra</value></data>
   <data name="CarnivalBR1" xml:space="preserve"><value>Carnaval</value></data>
   <data name="CarnivalBR2" xml:space="preserve"><value>Carnaval Terça-Feira Gorda</value></data>
   <data name="Christmas" xml:space="preserve"><value>Natal</value></data>

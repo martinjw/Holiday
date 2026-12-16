@@ -125,6 +125,7 @@ BelgiumPublicHoliday|nl-BE|LabourDay|Dag van de arbeid|Labour Day
 BelgiumPublicHoliday|nl-BE|NewYear|Nieuwjaar|New Year
 BelgiumPublicHoliday|nl-BE|PentecostMonday|Pinkstermaandag|Whit Monday
 BrazilPublicHoliday|pt-BR|AllSouls|Dia dos Finados|All Souls' Day
+BrazilPublicHoliday|pt-BR|BlackConsciousnessDayBR|Dia Nacional de Zumbi e da Consciência Negra|National Day of Zumbi and Black Consciousness
 BrazilPublicHoliday|pt-BR|CarnivalBR1|Carnaval|Carnival Monday
 BrazilPublicHoliday|pt-BR|CarnivalBR2|Carnaval Terça-Feira Gorda|Carnival Tuesday
 BrazilPublicHoliday|pt-BR|Christmas|Natal|Christmas
