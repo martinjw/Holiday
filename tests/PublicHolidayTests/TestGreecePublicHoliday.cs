@@ -48,5 +48,15 @@ namespace PublicHolidayTests
 
             Assert.IsTrue(holidayCalendar.IsPublicHoliday(testDate), $"{name} should be holiday");
         }
+
+        [TestMethod]
+        public void TestLabourDay2024MovedToMay7()
+        {
+            //1 May 2024 fell in Holy Week: moved to Tuesday 7 May (decision 15102/2024, Government Gazette B' 1406/04.03.2024)
+            var holidayCalendar = new GreecePublicHoliday();
+            Assert.IsTrue(holidayCalendar.IsPublicHoliday(new DateTime(2024, 5, 7)));
+            Assert.IsFalse(holidayCalendar.IsPublicHoliday(new DateTime(2024, 5, 1)));
+            Assert.IsTrue(holidayCalendar.IsPublicHoliday(new DateTime(2025, 5, 1)));
+        }
     }
 }

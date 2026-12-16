@@ -78,7 +78,7 @@ namespace PublicHoliday
             new Local.GreekIndependenceDay(),
             new Christian.GoodFriday { EnglishName = "Great Friday", Orthodox = true },
             new Christian.EasterMonday { Orthodox = true },
-            new Common.LabourDay(),
+            new Local.GreekLabourDay(),
             new Christian.WhitMonday { Orthodox = true },
             new Christian.Assumption { EnglishName = "Dormition of the Mother of God" },
             new Local.OchiDay(),
