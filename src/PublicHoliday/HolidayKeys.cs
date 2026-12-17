@@ -201,6 +201,8 @@ namespace PublicHoliday
         #region Croatia
         /// <summary>Anti-Fascist Struggle Day.</summary>
         public const string AntiFascistStruggleDayHR = "AntiFascistStruggleDayHR";
+        /// <summary>Independence Day, 2002-2019.</summary>
+        public const string IndependenceDayHR = "IndependenceDayHR";
         /// <summary>National Day.</summary>
         public const string NationalDayHR = "NationalDayHR";
         /// <summary>Remembrance Day.</summary>

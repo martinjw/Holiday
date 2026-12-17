@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Globalization;
+using System.Linq;
 using PublicHoliday.HolidayDefinitions.Base;
 using PublicHoliday.HolidayDefinitions.Christian;
 using PublicHoliday.Localization;
@@ -78,7 +79,8 @@ namespace PublicHoliday
         /// </summary>
         public static DateTime NationalDay(int year)
         {
-            return new DateTime(year, 05, 30);
+            //30 May; 25 June from 2002 to 2019
+            return new Local.NationalDay().Build(year).First().HolidayDate;
         }
 
         /// <summary>
@@ -153,14 +155,17 @@ namespace PublicHoliday
         private static readonly HolidayDefinition[] Definitions =
         {
             new Common.NewYear(),
-            new Christian.Epiphany(),
+            // left out of the 2001 amendment (NN 96/2001) and added back in February 2002 (NN 13/2002)
+            new Christian.Epiphany { AppliesInYear = year => year != 2002 },
             new Christian.EasterMonday(),
-            new Christian.CorpusChristi(),
+            // added by NN 96/2001
+            new Christian.CorpusChristi { AppliesInYear = year => year >= 2002 },
             new Common.LabourDay(),
             new Local.NationalDay(),
             new Local.AntiFascistStruggleDay(),
             new Local.VictoryDay(),
             new Christian.Assumption(),
+            new Local.IndependenceDay(),
             new Christian.AllSaints(),
             new Local.RemembranceDay(),
             new Christian.Christmas(),

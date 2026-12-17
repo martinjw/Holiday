@@ -179,6 +179,7 @@ CroatiaPublicHoliday|hr-HR|Christmas|Božić|Christmas
 CroatiaPublicHoliday|hr-HR|CorpusChristi|Tijelovo|Corpus Christi
 CroatiaPublicHoliday|hr-HR|EasterMonday|Uskrsni ponedjeljak|Easter Monday
 CroatiaPublicHoliday|hr-HR|Epiphany|Bogojavljenje ili Sveta tri kralja|Epiphany
+CroatiaPublicHoliday|hr-HR|IndependenceDayHR|Independence Day|Independence Day
 CroatiaPublicHoliday|hr-HR|LabourDay|Praznik rada|Labour Day
 CroatiaPublicHoliday|hr-HR|NationalDayHR|Dan državnosti|National Day
 CroatiaPublicHoliday|hr-HR|NewYear|Nova godina|New Year
