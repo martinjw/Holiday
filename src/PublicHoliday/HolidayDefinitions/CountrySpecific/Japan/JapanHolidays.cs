@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using PublicHoliday.HolidayDefinitions.Base;
 
 namespace PublicHoliday.HolidayDefinitions.CountrySpecific.Japan
@@ -136,14 +137,29 @@ namespace PublicHoliday.HolidayDefinitions.CountrySpecific.Japan
         }
     }
 
-    /// <summary>Marine Day (海の日 Umi no Hi) - third Monday of July.</summary>
+    /// <summary>
+    /// Marine Day (海の日 Umi no Hi) - third Monday of July. Moved for the Tokyo Olympics to
+    /// 23 July 2020 and 22 July 2021 (Act on Special Measures for the Tokyo Olympic and
+    /// Paralympic Games, article 32).
+    /// </summary>
     public class MarineDay : NthWeekdayHoliday
     {
         /// <summary>Creates the definition.</summary>
         public MarineDay() : base(HolidayKeys.MarineDayJP, "Marine Day", 7, DayOfWeek.Monday, 3) { }
+
+        /// <inheritdoc />
+        protected override IEnumerable<DateTime> GetDates(int year)
+        {
+            if (year == 2020) return new[] { new DateTime(2020, 7, 23) };
+            if (year == 2021) return new[] { new DateTime(2021, 7, 22) };
+            return base.GetDates(year);
+        }
     }
 
-    /// <summary>Mountain Day (山の日 Yama no Hi) - 11 August, from 2016 onwards.</summary>
+    /// <summary>
+    /// Mountain Day (山の日 Yama no Hi) - 11 August, from 2016 onwards. Moved for the Tokyo
+    /// Olympics to 10 August 2020 and 8 August 2021 (a Sunday, so observed on 9 August).
+    /// </summary>
     public class MountainDay : FixedDateHoliday
     {
         /// <summary>Creates the definition.</summary>
@@ -153,17 +169,37 @@ namespace PublicHoliday.HolidayDefinitions.CountrySpecific.Japan
             AppliesInYear = Since2016;
         }
 
+        /// <inheritdoc />
+        protected override IEnumerable<DateTime> GetDates(int year)
+        {
+            if (year == 2020) return new[] { new DateTime(2020, 8, 10) };
+            if (year == 2021) return new[] { new DateTime(2021, 8, 8) };
+            return base.GetDates(year);
+        }
+
         private static bool Since2016(int year)
         {
             return year >= 2016;
         }
     }
 
-    /// <summary>Respect for the Aged Day (敬老の日 Keirō no Hi) - third Monday of September.</summary>
+    /// <summary>
+    /// Respect for the Aged Day (敬老の日 Keirō no Hi) - third Monday of September from 2003;
+    /// 15 September before that.
+    /// </summary>
     public class RespectForTheAgedDay : NthWeekdayHoliday
     {
         /// <summary>Creates the definition.</summary>
-        public RespectForTheAgedDay() : base(HolidayKeys.RespectForTheAgedDayJP, "Respect For The Aged Day", 9, DayOfWeek.Monday, 3) { }
+        public RespectForTheAgedDay() : base(HolidayKeys.RespectForTheAgedDayJP, "Respect For The Aged Day", 9, DayOfWeek.Monday, 3)
+        {
+            ObservedDateRule = JapanWeekendRule.SundayToMonday;
+        }
+
+        /// <inheritdoc />
+        protected override IEnumerable<DateTime> GetDates(int year)
+        {
+            return year < 2003 ? new[] { new DateTime(year, 9, 15) } : base.GetDates(year);
+        }
     }
 
     /// <summary>
@@ -202,11 +238,22 @@ namespace PublicHoliday.HolidayDefinitions.CountrySpecific.Japan
         }
     }
 
-    /// <summary>Health and Sports Day (体育の日 Taiiku no Hi) - second Monday of October.</summary>
+    /// <summary>
+    /// Health and Sports Day (体育の日 Taiiku no Hi; Sports Day, スポーツの日, from 2020) - second
+    /// Monday of October. Moved for the Tokyo Olympics to 24 July 2020 and 23 July 2021.
+    /// </summary>
     public class HealthAndSportsDay : NthWeekdayHoliday
     {
         /// <summary>Creates the definition.</summary>
         public HealthAndSportsDay() : base(HolidayKeys.HealthAndSportsDayJP, "Health And Sports Day", 10, DayOfWeek.Monday, 2) { }
+
+        /// <inheritdoc />
+        protected override IEnumerable<DateTime> GetDates(int year)
+        {
+            if (year == 2020) return new[] { new DateTime(2020, 7, 24) };
+            if (year == 2021) return new[] { new DateTime(2021, 7, 23) };
+            return base.GetDates(year);
+        }
     }
 
     /// <summary>Culture Day (文化の日 Bunka no Hi) - 3 November.</summary>
@@ -231,7 +278,8 @@ namespace PublicHoliday.HolidayDefinitions.CountrySpecific.Japan
 
     /// <summary>
     /// The Emperor's Birthday (天皇誕生日 Tennō Tanjōbi) - 23 February for Emperor Naruhito from
-    /// 2020; 23 December for Emperor Akihito before that.
+    /// 2020; 23 December for Emperor Akihito before that. There was none in 2019: Emperor Akihito
+    /// abdicated on 30 April 2019, before his birthday.
     /// </summary>
     public class EmperorsBirthday : HolidayDefinition
     {
@@ -244,7 +292,60 @@ namespace PublicHoliday.HolidayDefinitions.CountrySpecific.Japan
         /// <inheritdoc />
         protected override IEnumerable<DateTime> GetDates(int year)
         {
+            if (year == 2019) yield break;
             yield return year >= 2020 ? new DateTime(year, 2, 23) : new DateTime(year, 12, 23);
+        }
+    }
+
+    /// <summary>Enthronement Day (即位の日) of Emperor Naruhito - one-off, 1 May 2019 (Act No. 99 of 2018).</summary>
+    public class EnthronementDay2019 : OneOffHoliday
+    {
+        /// <summary>Creates the definition.</summary>
+        public EnthronementDay2019() : base(HolidayKeys.EnthronementDayJP2019, "Enthronement Day", new DateTime(2019, 5, 1)) { }
+    }
+
+    /// <summary>
+    /// Enthronement Ceremony Day (即位礼正殿の儀の行われる日) of Emperor Naruhito - one-off,
+    /// 22 October 2019 (Act No. 99 of 2018).
+    /// </summary>
+    public class EnthronementCeremonyDay2019 : OneOffHoliday
+    {
+        /// <summary>Creates the definition.</summary>
+        public EnthronementCeremonyDay2019() : base(HolidayKeys.EnthronementCeremonyDayJP2019, "Enthronement Ceremony Day", new DateTime(2019, 10, 22)) { }
+    }
+
+    /// <summary>
+    /// National Holiday (国民の休日 Kokumin no Kyūjitsu): a day between two national holidays
+    /// that is not a holiday itself is a holiday too (National Holidays Act, article 3(3)), such as
+    /// 22 September 2026 between Respect for the Aged Day and Autumnal Equinox Day, or 30 April
+    /// and 2 May 2019 around Enthronement Day.
+    /// </summary>
+    public class NationalHoliday : HolidayDefinition
+    {
+        private readonly HolidayDefinition[] _nationalHolidays;
+
+        /// <summary>Creates the definition.</summary>
+        /// <param name="nationalHolidays">The national holidays whose dates the day falls between.</param>
+        public NationalHoliday(params HolidayDefinition[] nationalHolidays) : base(HolidayKeys.NationalHolidayJP, "National Holiday")
+        {
+            _nationalHolidays = nationalHolidays;
+        }
+
+        /// <inheritdoc />
+        protected override IEnumerable<DateTime> GetDates(int year)
+        {
+            var holidays = _nationalHolidays.SelectMany(definition => definition.Build(year)).ToList();
+            var dates = new HashSet<DateTime>(holidays.Select(holiday => holiday.HolidayDate));
+            var daysOff = new HashSet<DateTime>(holidays.Select(holiday => holiday.ObservedDate));
+            daysOff.UnionWith(dates);
+            foreach (var date in dates.OrderBy(date => date))
+            {
+                var between = date.AddDays(1);
+                if (dates.Contains(between.AddDays(1)) && !daysOff.Contains(between))
+                {
+                    yield return between;
+                }
+            }
         }
     }
 }

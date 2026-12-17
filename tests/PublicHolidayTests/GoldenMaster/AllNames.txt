@@ -744,12 +744,15 @@ JapanPublicHoliday|ja-JP|ComingOfAgeDayJP|Coming Of Age Day|Coming Of Age Day
 JapanPublicHoliday|ja-JP|ConstitutionMemorialDayJP|Constitution Memorial Day|Constitution Memorial Day
 JapanPublicHoliday|ja-JP|CultureDayJP|Culture Day|Culture Day
 JapanPublicHoliday|ja-JP|EmperorsBirthdayJP|Emperor's Birthday|Emperor's Birthday
+JapanPublicHoliday|ja-JP|EnthronementCeremonyDayJP2019|Enthronement Ceremony Day|Enthronement Ceremony Day
+JapanPublicHoliday|ja-JP|EnthronementDayJP2019|Enthronement Day|Enthronement Day
 JapanPublicHoliday|ja-JP|FoundationDayJP|Foundation Day|Foundation Day
 JapanPublicHoliday|ja-JP|GreeneryDayJP|Greenery Day|Greenery Day
 JapanPublicHoliday|ja-JP|HealthAndSportsDayJP|Health And Sports Day|Health And Sports Day
 JapanPublicHoliday|ja-JP|LabourThanksgivingDayJP|Labour Thanksgiving Day|Labour Thanksgiving Day
 JapanPublicHoliday|ja-JP|MarineDayJP|Marine Day|Marine Day
 JapanPublicHoliday|ja-JP|MountainDayJP|Mountain Day|Mountain Day
+JapanPublicHoliday|ja-JP|NationalHolidayJP|National Holiday|National Holiday
 JapanPublicHoliday|ja-JP|NewYear|New Year|New Year
 JapanPublicHoliday|ja-JP|RespectForTheAgedDayJP|Respect For The Aged Day|Respect For The Aged Day
 JapanPublicHoliday|ja-JP|ShowaDayJP|Shōwa Day|Shōwa Day

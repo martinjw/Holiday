@@ -116,8 +116,8 @@ namespace PublicHoliday
         /// <param name="year">The year.</param>
         public static DateTime MarineDay(int year)
         {
-            //3rd Monday in July
-            return HolidayCalculator.FindFirstMonday(new DateTime(year, 7, 1)).AddDays(14);
+            //3rd Monday in July; 23 July 2020 and 22 July 2021 for the Tokyo Olympics
+            return new Local.MarineDay().Build(year).First().ObservedDate;
         }
 
         /// <summary>
@@ -127,8 +127,8 @@ namespace PublicHoliday
         public static DateTime? MountainDay(int year)
         {
             if (year < 2016) return null;
-            //11 August, from 2016 onwards
-            return Local.JapanWeekendRule.SundayToMonday(new DateTime(year, 8, 11));
+            //11 August, from 2016 onwards; 10 August 2020 and 8 (observed 9) August 2021 for the Tokyo Olympics
+            return new Local.MountainDay().Build(year).First().ObservedDate;
         }
 
         /// <summary>
@@ -137,8 +137,8 @@ namespace PublicHoliday
         /// <param name="year">The year.</param>
         public static DateTime RespectForTheAgedDay(int year)
         {
-            //Third Monday of September
-            return HolidayCalculator.FindFirstMonday(new DateTime(year, 9, 1)).AddDays(14);
+            //Third Monday of September from 2003; 15 September before that
+            return new Local.RespectForTheAgedDay().Build(year).First().ObservedDate;
         }
 
         /// <summary>
@@ -156,8 +156,8 @@ namespace PublicHoliday
         /// <param name="year">The year.</param>
         public static DateTime HealthAndSportsDay(int year)
         {
-            //Second Monday of October
-            return HolidayCalculator.FindFirstMonday(new DateTime(year, 10, 1)).AddDays(7);
+            //Second Monday of October; 24 July 2020 and 23 July 2021 for the Tokyo Olympics
+            return new Local.HealthAndSportsDay().Build(year).First().ObservedDate;
         }
 
         /// <summary>
@@ -213,7 +213,11 @@ namespace PublicHoliday
             new Local.CultureDay(),
             new Local.LabourThanksgivingDay(),
             new Local.EmperorsBirthday(),
+            new Local.EnthronementDay2019(),
+            new Local.EnthronementCeremonyDay2019(),
         };
+
+        private static readonly HolidayDefinition NationalHoliday = new Local.NationalHoliday(Definitions);
 
         /// <summary>
         /// All Japanese public holidays for the year. The definitions implement the
@@ -229,6 +233,7 @@ namespace PublicHoliday
             {
                 list.AddRange(definition.Build(year));
             }
+            list.AddRange(NationalHoliday.Build(year));
             return list;
         }
     }
