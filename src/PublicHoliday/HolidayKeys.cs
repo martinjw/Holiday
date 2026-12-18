@@ -365,6 +365,10 @@ namespace PublicHoliday
         public const string ConstitutionMemorialDayJP = "ConstitutionMemorialDayJP";
         /// <summary>Culture Day.</summary>
         public const string CultureDayJP = "CultureDayJP";
+        /// <summary>Enthronement Ceremony Day, 22 October 2019.</summary>
+        public const string EnthronementCeremonyDayJP2019 = "EnthronementCeremonyDayJP2019";
+        /// <summary>Enthronement Day, 1 May 2019.</summary>
+        public const string EnthronementDayJP2019 = "EnthronementDayJP2019";
         /// <summary>Emperor's Birthday.</summary>
         public const string EmperorsBirthdayJP = "EmperorsBirthdayJP";
         /// <summary>Foundation Day.</summary>
@@ -379,6 +383,8 @@ namespace PublicHoliday
         public const string MarineDayJP = "MarineDayJP";
         /// <summary>Mountain Day.</summary>
         public const string MountainDayJP = "MountainDayJP";
+        /// <summary>National Holiday (a day between two national holidays).</summary>
+        public const string NationalHolidayJP = "NationalHolidayJP";
         /// <summary>Respect For The Aged Day.</summary>
         public const string RespectForTheAgedDayJP = "RespectForTheAgedDayJP";
         /// <summary>Shōwa Day.</summary>

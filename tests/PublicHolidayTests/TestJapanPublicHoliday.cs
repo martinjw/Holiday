@@ -59,6 +59,43 @@ namespace PublicHolidayTests
         }
 
         [TestMethod]
+        [DataRow(2019, 4, 30, "National Holiday, between Shōwa Day and Enthronement Day")]
+        [DataRow(2019, 5, 1, "Enthronement Day")]
+        [DataRow(2019, 5, 2, "National Holiday, between Enthronement Day and Constitution Memorial Day")]
+        [DataRow(2019, 10, 22, "Enthronement Ceremony Day")]
+        [DataRow(2020, 7, 23, "Marine Day, moved for the Tokyo Olympics")]
+        [DataRow(2020, 7, 24, "Sports Day, moved for the Tokyo Olympics")]
+        [DataRow(2020, 8, 10, "Mountain Day, moved for the Tokyo Olympics")]
+        [DataRow(2021, 7, 22, "Marine Day, moved for the Tokyo Olympics")]
+        [DataRow(2021, 7, 23, "Sports Day, moved for the Tokyo Olympics")]
+        [DataRow(2021, 8, 9, "Mountain Day, moved to Sunday 8 August for the Tokyo Olympics")]
+        [DataRow(2009, 9, 22, "National Holiday, between Respect for the Aged Day and Autumnal Equinox Day")]
+        [DataRow(2015, 9, 22, "National Holiday, between Respect for the Aged Day and Autumnal Equinox Day")]
+        [DataRow(2026, 9, 22, "National Holiday, between Respect for the Aged Day and Autumnal Equinox Day")]
+        [DataRow(1998, 9, 15, "Respect for the Aged Day, 15 September before 2003")]
+        public void TestSpecialHolidays(int year, int month, int day, string name)
+        {
+            var holiday = new DateTime(year, month, day);
+            Assert.IsTrue(new JapanPublicHoliday().IsPublicHoliday(holiday), $"{holiday:D} is not a holiday - {name}");
+        }
+
+        [TestMethod]
+        [DataRow(2019, 12, 23, "No Emperor's Birthday in 2019: Emperor Akihito abdicated on 30 April")]
+        [DataRow(1998, 9, 21, "Respect for the Aged Day was 15 September before 2003")]
+        [DataRow(1998, 9, 22, "No National Holiday: Respect for the Aged Day was 15 September")]
+        [DataRow(2020, 7, 20, "Marine Day moved to 23 July")]
+        [DataRow(2020, 8, 11, "Mountain Day moved to 10 August")]
+        [DataRow(2020, 10, 12, "Sports Day moved to 24 July")]
+        [DataRow(2021, 7, 19, "Marine Day moved to 22 July")]
+        [DataRow(2021, 8, 11, "Mountain Day moved to 8 August")]
+        [DataRow(2021, 10, 11, "Sports Day moved to 23 July")]
+        public void TestNotHolidays(int year, int month, int day, string reason)
+        {
+            var date = new DateTime(year, month, day);
+            Assert.IsFalse(new JapanPublicHoliday().IsPublicHoliday(date), $"{date:D} is a holiday - {reason}");
+        }
+
+        [TestMethod]
         public void TestVernalEquinoxDay()
         {
             Assert.AreEqual(new DateTime(1980, 3, 20), JapanPublicHoliday.VernalEquinoxDay(1980));
@@ -119,7 +156,11 @@ namespace PublicHolidayTests
                 var holidayCalendar = new JapanPublicHoliday();
                 var hols = holidayCalendar.PublicHolidays(year);
                 var holNames = holidayCalendar.PublicHolidayNames(year);
-                Assert.IsTrue(16 == hols.Count, $"Should be 16 holidays in {year}");
+                // 2019: no Emperor's Birthday, but Enthronement Day, Enthronement Ceremony Day and
+                // the National Holidays on either side of Enthronement Day; 2026 and 2032: a
+                // National Holiday between Respect for the Aged Day and Autumnal Equinox Day
+                var expected = year == 2019 ? 19 : year == 2026 || year == 2032 ? 17 : 16;
+                Assert.IsTrue(expected == hols.Count, $"Should be {expected} holidays in {year}");
                 Assert.IsTrue(holNames.Count == hols.Count, "Names and holiday list are same");
             }
         }
