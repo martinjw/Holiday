@@ -64,6 +64,7 @@ There are libraries for:
   - UK : UKBankHoliday (set UkCountry property for Scotland/Northern Ireland variations)
 - E. Europe/Asia
   - Kazakhstan : KazakhstanPublicHoliday
+  - Pakistan : PakistanPublicHoliday
   - Turkey : TurkeyPublicHoliday
   - Uzbekistan : UzbekistanPublicHoliday
 - N America

@@ -1050,6 +1050,17 @@ NorwayPublicHoliday|nb-NO|NewYear|Første nyttårsdag|New Year
 NorwayPublicHoliday|nb-NO|PentecostMonday|Andre pinsedag|Whit Monday
 NorwayPublicHoliday|nb-NO|SaintStephensDay|Andre juledag|St Stephen's Day
 NorwayPublicHoliday|nb-NO|WhitSunday|Første pinsedag|Whit Sunday
+PakistanPublicHoliday|en-PK|AshuraPK|Ashura|Ashura
+PakistanPublicHoliday|en-PK|EidAlAdha|Eid al-Adha|Eid al-Adha
+PakistanPublicHoliday|en-PK|EidAlFitr|Eid al-Fitr|Eid al-Fitr
+PakistanPublicHoliday|en-PK|EidMiladUnNabiPK|Eid Milad-un-Nabi|Eid Milad-un-Nabi
+PakistanPublicHoliday|en-PK|IndependenceDayPK|Independence Day|Independence Day
+PakistanPublicHoliday|en-PK|IqbalDayPK|Iqbal Day|Iqbal Day
+PakistanPublicHoliday|en-PK|KashmirSolidarityDayPK|Kashmir Solidarity Day|Kashmir Solidarity Day
+PakistanPublicHoliday|en-PK|LabourDay|Labour Day|Labour Day
+PakistanPublicHoliday|en-PK|PakistanDayPK|Pakistan Day|Pakistan Day
+PakistanPublicHoliday|en-PK|QuaidEAzamDayPK|Quaid-e-Azam Day|Quaid-e-Azam Day
+PakistanPublicHoliday|en-PK|YoumETakbeerPK|Youm-e-Takbeer|Youm-e-Takbeer
 PolandPublicHoliday|pl-PL|AllSaints|All Saints|All Saints
 PolandPublicHoliday|pl-PL|Assumption|Assumption|Assumption
 PolandPublicHoliday|pl-PL|ChristmasEve|Christmas Eve|Christmas Eve
