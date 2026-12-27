@@ -11,4 +11,5 @@
   <data name="LabourDay" xml:space="preserve"><value>Festa del Lavoro</value></data>
   <data name="LiberationDayIT" xml:space="preserve"><value>Festa della Liberazione</value></data>
   <data name="RepublicDayIT" xml:space="preserve"><value>Festa della Repubblica</value></data>
+  <data name="SaintFrancisOfAssisiIT" xml:space="preserve"><value>San Francesco d'Assisi</value></data>
 </root>

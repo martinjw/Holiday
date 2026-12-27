@@ -104,6 +104,14 @@ namespace PublicHoliday
             return new DateTime(year, 8, 15);
         }
 
+        /// <summary>
+        /// San Francesco d'Assisi - Saint Francis of Assisi, a public holiday since 2026
+        /// (law 151 of 8 October 2025). Null in earlier years.
+        /// </summary>
+        public static DateTime? SaintFrancisOfAssisi(int year)
+        {
+            return Since2026(year) ? new DateTime(year, 10, 4) : (DateTime?)null;
+        }
 
         /// <summary>
         /// Tutti i santi - All Saints
@@ -152,11 +160,14 @@ namespace PublicHoliday
             new Common.LabourDay(),
             new Local.RepublicDay(),
             new Christian.Assumption(),
+            new Local.SaintFrancisOfAssisi { AppliesInYear = Since2026 },
             new Christian.AllSaints(),
             new Christian.ImmaculateConception(),
             new Christian.Christmas(),
             new Christian.SaintStephensDay(),
         };
+
+        private static bool Since2026(int year) { return year >= 2026; }
 
         /// <summary>
         /// All Italian public holidays for the year (names in Italian).

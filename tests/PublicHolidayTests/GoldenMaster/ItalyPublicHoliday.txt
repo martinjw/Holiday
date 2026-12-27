@@ -438,6 +438,7 @@
 2026|2026-05-01T00:00:00|2026-05-01T00:00:00|Labour Day|Festa del Lavoro|LabourDay|True|
 2026|2026-06-02T00:00:00|2026-06-02T00:00:00|Republic Day|Festa della Repubblica|RepublicDayIT|True|
 2026|2026-08-15T00:00:00|2026-08-15T00:00:00|Assumption|Ferragosto|Assumption|True|
+2026|2026-10-04T00:00:00|2026-10-04T00:00:00|Saint Francis of Assisi|San Francesco d'Assisi|SaintFrancisOfAssisiIT|True|
 2026|2026-11-01T00:00:00|2026-11-01T00:00:00|All Saints|Tutti i santi|AllSaints|True|
 2026|2026-12-08T00:00:00|2026-12-08T00:00:00|Immaculate Conception|Immacolata Concezione|ImmaculateConception|True|
 2026|2026-12-25T00:00:00|2026-12-25T00:00:00|Christmas|Natale|Christmas|True|
@@ -450,6 +451,7 @@
 2027|2027-05-01T00:00:00|2027-05-01T00:00:00|Labour Day|Festa del Lavoro|LabourDay|True|
 2027|2027-06-02T00:00:00|2027-06-02T00:00:00|Republic Day|Festa della Repubblica|RepublicDayIT|True|
 2027|2027-08-15T00:00:00|2027-08-15T00:00:00|Assumption|Ferragosto|Assumption|True|
+2027|2027-10-04T00:00:00|2027-10-04T00:00:00|Saint Francis of Assisi|San Francesco d'Assisi|SaintFrancisOfAssisiIT|True|
 2027|2027-11-01T00:00:00|2027-11-01T00:00:00|All Saints|Tutti i santi|AllSaints|True|
 2027|2027-12-08T00:00:00|2027-12-08T00:00:00|Immaculate Conception|Immacolata Concezione|ImmaculateConception|True|
 2027|2027-12-25T00:00:00|2027-12-25T00:00:00|Christmas|Natale|Christmas|True|
@@ -462,6 +464,7 @@
 2028|2028-05-01T00:00:00|2028-05-01T00:00:00|Labour Day|Festa del Lavoro|LabourDay|True|
 2028|2028-06-02T00:00:00|2028-06-02T00:00:00|Republic Day|Festa della Repubblica|RepublicDayIT|True|
 2028|2028-08-15T00:00:00|2028-08-15T00:00:00|Assumption|Ferragosto|Assumption|True|
+2028|2028-10-04T00:00:00|2028-10-04T00:00:00|Saint Francis of Assisi|San Francesco d'Assisi|SaintFrancisOfAssisiIT|True|
 2028|2028-11-01T00:00:00|2028-11-01T00:00:00|All Saints|Tutti i santi|AllSaints|True|
 2028|2028-12-08T00:00:00|2028-12-08T00:00:00|Immaculate Conception|Immacolata Concezione|ImmaculateConception|True|
 2028|2028-12-25T00:00:00|2028-12-25T00:00:00|Christmas|Natale|Christmas|True|
@@ -474,6 +477,7 @@
 2029|2029-05-01T00:00:00|2029-05-01T00:00:00|Labour Day|Festa del Lavoro|LabourDay|True|
 2029|2029-06-02T00:00:00|2029-06-02T00:00:00|Republic Day|Festa della Repubblica|RepublicDayIT|True|
 2029|2029-08-15T00:00:00|2029-08-15T00:00:00|Assumption|Ferragosto|Assumption|True|
+2029|2029-10-04T00:00:00|2029-10-04T00:00:00|Saint Francis of Assisi|San Francesco d'Assisi|SaintFrancisOfAssisiIT|True|
 2029|2029-11-01T00:00:00|2029-11-01T00:00:00|All Saints|Tutti i santi|AllSaints|True|
 2029|2029-12-08T00:00:00|2029-12-08T00:00:00|Immaculate Conception|Immacolata Concezione|ImmaculateConception|True|
 2029|2029-12-25T00:00:00|2029-12-25T00:00:00|Christmas|Natale|Christmas|True|
@@ -486,6 +490,7 @@
 2030|2030-05-01T00:00:00|2030-05-01T00:00:00|Labour Day|Festa del Lavoro|LabourDay|True|
 2030|2030-06-02T00:00:00|2030-06-02T00:00:00|Republic Day|Festa della Repubblica|RepublicDayIT|True|
 2030|2030-08-15T00:00:00|2030-08-15T00:00:00|Assumption|Ferragosto|Assumption|True|
+2030|2030-10-04T00:00:00|2030-10-04T00:00:00|Saint Francis of Assisi|San Francesco d'Assisi|SaintFrancisOfAssisiIT|True|
 2030|2030-11-01T00:00:00|2030-11-01T00:00:00|All Saints|Tutti i santi|AllSaints|True|
 2030|2030-12-08T00:00:00|2030-12-08T00:00:00|Immaculate Conception|Immacolata Concezione|ImmaculateConception|True|
 2030|2030-12-25T00:00:00|2030-12-25T00:00:00|Christmas|Natale|Christmas|True|
@@ -498,6 +503,7 @@
 2031|2031-05-01T00:00:00|2031-05-01T00:00:00|Labour Day|Festa del Lavoro|LabourDay|True|
 2031|2031-06-02T00:00:00|2031-06-02T00:00:00|Republic Day|Festa della Repubblica|RepublicDayIT|True|
 2031|2031-08-15T00:00:00|2031-08-15T00:00:00|Assumption|Ferragosto|Assumption|True|
+2031|2031-10-04T00:00:00|2031-10-04T00:00:00|Saint Francis of Assisi|San Francesco d'Assisi|SaintFrancisOfAssisiIT|True|
 2031|2031-11-01T00:00:00|2031-11-01T00:00:00|All Saints|Tutti i santi|AllSaints|True|
 2031|2031-12-08T00:00:00|2031-12-08T00:00:00|Immaculate Conception|Immacolata Concezione|ImmaculateConception|True|
 2031|2031-12-25T00:00:00|2031-12-25T00:00:00|Christmas|Natale|Christmas|True|
@@ -510,6 +516,7 @@
 2032|2032-05-01T00:00:00|2032-05-01T00:00:00|Labour Day|Festa del Lavoro|LabourDay|True|
 2032|2032-06-02T00:00:00|2032-06-02T00:00:00|Republic Day|Festa della Repubblica|RepublicDayIT|True|
 2032|2032-08-15T00:00:00|2032-08-15T00:00:00|Assumption|Ferragosto|Assumption|True|
+2032|2032-10-04T00:00:00|2032-10-04T00:00:00|Saint Francis of Assisi|San Francesco d'Assisi|SaintFrancisOfAssisiIT|True|
 2032|2032-11-01T00:00:00|2032-11-01T00:00:00|All Saints|Tutti i santi|AllSaints|True|
 2032|2032-12-08T00:00:00|2032-12-08T00:00:00|Immaculate Conception|Immacolata Concezione|ImmaculateConception|True|
 2032|2032-12-25T00:00:00|2032-12-25T00:00:00|Christmas|Natale|Christmas|True|
@@ -522,6 +529,7 @@
 2033|2033-05-01T00:00:00|2033-05-01T00:00:00|Labour Day|Festa del Lavoro|LabourDay|True|
 2033|2033-06-02T00:00:00|2033-06-02T00:00:00|Republic Day|Festa della Repubblica|RepublicDayIT|True|
 2033|2033-08-15T00:00:00|2033-08-15T00:00:00|Assumption|Ferragosto|Assumption|True|
+2033|2033-10-04T00:00:00|2033-10-04T00:00:00|Saint Francis of Assisi|San Francesco d'Assisi|SaintFrancisOfAssisiIT|True|
 2033|2033-11-01T00:00:00|2033-11-01T00:00:00|All Saints|Tutti i santi|AllSaints|True|
 2033|2033-12-08T00:00:00|2033-12-08T00:00:00|Immaculate Conception|Immacolata Concezione|ImmaculateConception|True|
 2033|2033-12-25T00:00:00|2033-12-25T00:00:00|Christmas|Natale|Christmas|True|
@@ -534,6 +542,7 @@
 2034|2034-05-01T00:00:00|2034-05-01T00:00:00|Labour Day|Festa del Lavoro|LabourDay|True|
 2034|2034-06-02T00:00:00|2034-06-02T00:00:00|Republic Day|Festa della Repubblica|RepublicDayIT|True|
 2034|2034-08-15T00:00:00|2034-08-15T00:00:00|Assumption|Ferragosto|Assumption|True|
+2034|2034-10-04T00:00:00|2034-10-04T00:00:00|Saint Francis of Assisi|San Francesco d'Assisi|SaintFrancisOfAssisiIT|True|
 2034|2034-11-01T00:00:00|2034-11-01T00:00:00|All Saints|Tutti i santi|AllSaints|True|
 2034|2034-12-08T00:00:00|2034-12-08T00:00:00|Immaculate Conception|Immacolata Concezione|ImmaculateConception|True|
 2034|2034-12-25T00:00:00|2034-12-25T00:00:00|Christmas|Natale|Christmas|True|
@@ -546,6 +555,7 @@
 2035|2035-05-01T00:00:00|2035-05-01T00:00:00|Labour Day|Festa del Lavoro|LabourDay|True|
 2035|2035-06-02T00:00:00|2035-06-02T00:00:00|Republic Day|Festa della Repubblica|RepublicDayIT|True|
 2035|2035-08-15T00:00:00|2035-08-15T00:00:00|Assumption|Ferragosto|Assumption|True|
+2035|2035-10-04T00:00:00|2035-10-04T00:00:00|Saint Francis of Assisi|San Francesco d'Assisi|SaintFrancisOfAssisiIT|True|
 2035|2035-11-01T00:00:00|2035-11-01T00:00:00|All Saints|Tutti i santi|AllSaints|True|
 2035|2035-12-08T00:00:00|2035-12-08T00:00:00|Immaculate Conception|Immacolata Concezione|ImmaculateConception|True|
 2035|2035-12-25T00:00:00|2035-12-25T00:00:00|Christmas|Natale|Christmas|True|
@@ -558,6 +568,7 @@
 2036|2036-05-01T00:00:00|2036-05-01T00:00:00|Labour Day|Festa del Lavoro|LabourDay|True|
 2036|2036-06-02T00:00:00|2036-06-02T00:00:00|Republic Day|Festa della Repubblica|RepublicDayIT|True|
 2036|2036-08-15T00:00:00|2036-08-15T00:00:00|Assumption|Ferragosto|Assumption|True|
+2036|2036-10-04T00:00:00|2036-10-04T00:00:00|Saint Francis of Assisi|San Francesco d'Assisi|SaintFrancisOfAssisiIT|True|
 2036|2036-11-01T00:00:00|2036-11-01T00:00:00|All Saints|Tutti i santi|AllSaints|True|
 2036|2036-12-08T00:00:00|2036-12-08T00:00:00|Immaculate Conception|Immacolata Concezione|ImmaculateConception|True|
 2036|2036-12-25T00:00:00|2036-12-25T00:00:00|Christmas|Natale|Christmas|True|
@@ -570,6 +581,7 @@
 2037|2037-05-01T00:00:00|2037-05-01T00:00:00|Labour Day|Festa del Lavoro|LabourDay|True|
 2037|2037-06-02T00:00:00|2037-06-02T00:00:00|Republic Day|Festa della Repubblica|RepublicDayIT|True|
 2037|2037-08-15T00:00:00|2037-08-15T00:00:00|Assumption|Ferragosto|Assumption|True|
+2037|2037-10-04T00:00:00|2037-10-04T00:00:00|Saint Francis of Assisi|San Francesco d'Assisi|SaintFrancisOfAssisiIT|True|
 2037|2037-11-01T00:00:00|2037-11-01T00:00:00|All Saints|Tutti i santi|AllSaints|True|
 2037|2037-12-08T00:00:00|2037-12-08T00:00:00|Immaculate Conception|Immacolata Concezione|ImmaculateConception|True|
 2037|2037-12-25T00:00:00|2037-12-25T00:00:00|Christmas|Natale|Christmas|True|
@@ -582,6 +594,7 @@
 2038|2038-05-01T00:00:00|2038-05-01T00:00:00|Labour Day|Festa del Lavoro|LabourDay|True|
 2038|2038-06-02T00:00:00|2038-06-02T00:00:00|Republic Day|Festa della Repubblica|RepublicDayIT|True|
 2038|2038-08-15T00:00:00|2038-08-15T00:00:00|Assumption|Ferragosto|Assumption|True|
+2038|2038-10-04T00:00:00|2038-10-04T00:00:00|Saint Francis of Assisi|San Francesco d'Assisi|SaintFrancisOfAssisiIT|True|
 2038|2038-11-01T00:00:00|2038-11-01T00:00:00|All Saints|Tutti i santi|AllSaints|True|
 2038|2038-12-08T00:00:00|2038-12-08T00:00:00|Immaculate Conception|Immacolata Concezione|ImmaculateConception|True|
 2038|2038-12-25T00:00:00|2038-12-25T00:00:00|Christmas|Natale|Christmas|True|
@@ -594,6 +607,7 @@
 2039|2039-05-01T00:00:00|2039-05-01T00:00:00|Labour Day|Festa del Lavoro|LabourDay|True|
 2039|2039-06-02T00:00:00|2039-06-02T00:00:00|Republic Day|Festa della Repubblica|RepublicDayIT|True|
 2039|2039-08-15T00:00:00|2039-08-15T00:00:00|Assumption|Ferragosto|Assumption|True|
+2039|2039-10-04T00:00:00|2039-10-04T00:00:00|Saint Francis of Assisi|San Francesco d'Assisi|SaintFrancisOfAssisiIT|True|
 2039|2039-11-01T00:00:00|2039-11-01T00:00:00|All Saints|Tutti i santi|AllSaints|True|
 2039|2039-12-08T00:00:00|2039-12-08T00:00:00|Immaculate Conception|Immacolata Concezione|ImmaculateConception|True|
 2039|2039-12-25T00:00:00|2039-12-25T00:00:00|Christmas|Natale|Christmas|True|
@@ -606,6 +620,7 @@
 2040|2040-05-01T00:00:00|2040-05-01T00:00:00|Labour Day|Festa del Lavoro|LabourDay|True|
 2040|2040-06-02T00:00:00|2040-06-02T00:00:00|Republic Day|Festa della Repubblica|RepublicDayIT|True|
 2040|2040-08-15T00:00:00|2040-08-15T00:00:00|Assumption|Ferragosto|Assumption|True|
+2040|2040-10-04T00:00:00|2040-10-04T00:00:00|Saint Francis of Assisi|San Francesco d'Assisi|SaintFrancisOfAssisiIT|True|
 2040|2040-11-01T00:00:00|2040-11-01T00:00:00|All Saints|Tutti i santi|AllSaints|True|
 2040|2040-12-08T00:00:00|2040-12-08T00:00:00|Immaculate Conception|Immacolata Concezione|ImmaculateConception|True|
 2040|2040-12-25T00:00:00|2040-12-25T00:00:00|Christmas|Natale|Christmas|True|
@@ -618,6 +633,7 @@
 2041|2041-05-01T00:00:00|2041-05-01T00:00:00|Labour Day|Festa del Lavoro|LabourDay|True|
 2041|2041-06-02T00:00:00|2041-06-02T00:00:00|Republic Day|Festa della Repubblica|RepublicDayIT|True|
 2041|2041-08-15T00:00:00|2041-08-15T00:00:00|Assumption|Ferragosto|Assumption|True|
+2041|2041-10-04T00:00:00|2041-10-04T00:00:00|Saint Francis of Assisi|San Francesco d'Assisi|SaintFrancisOfAssisiIT|True|
 2041|2041-11-01T00:00:00|2041-11-01T00:00:00|All Saints|Tutti i santi|AllSaints|True|
 2041|2041-12-08T00:00:00|2041-12-08T00:00:00|Immaculate Conception|Immacolata Concezione|ImmaculateConception|True|
 2041|2041-12-25T00:00:00|2041-12-25T00:00:00|Christmas|Natale|Christmas|True|
@@ -630,6 +646,7 @@
 2042|2042-05-01T00:00:00|2042-05-01T00:00:00|Labour Day|Festa del Lavoro|LabourDay|True|
 2042|2042-06-02T00:00:00|2042-06-02T00:00:00|Republic Day|Festa della Repubblica|RepublicDayIT|True|
 2042|2042-08-15T00:00:00|2042-08-15T00:00:00|Assumption|Ferragosto|Assumption|True|
+2042|2042-10-04T00:00:00|2042-10-04T00:00:00|Saint Francis of Assisi|San Francesco d'Assisi|SaintFrancisOfAssisiIT|True|
 2042|2042-11-01T00:00:00|2042-11-01T00:00:00|All Saints|Tutti i santi|AllSaints|True|
 2042|2042-12-08T00:00:00|2042-12-08T00:00:00|Immaculate Conception|Immacolata Concezione|ImmaculateConception|True|
 2042|2042-12-25T00:00:00|2042-12-25T00:00:00|Christmas|Natale|Christmas|True|
@@ -642,6 +659,7 @@
 2043|2043-05-01T00:00:00|2043-05-01T00:00:00|Labour Day|Festa del Lavoro|LabourDay|True|
 2043|2043-06-02T00:00:00|2043-06-02T00:00:00|Republic Day|Festa della Repubblica|RepublicDayIT|True|
 2043|2043-08-15T00:00:00|2043-08-15T00:00:00|Assumption|Ferragosto|Assumption|True|
+2043|2043-10-04T00:00:00|2043-10-04T00:00:00|Saint Francis of Assisi|San Francesco d'Assisi|SaintFrancisOfAssisiIT|True|
 2043|2043-11-01T00:00:00|2043-11-01T00:00:00|All Saints|Tutti i santi|AllSaints|True|
 2043|2043-12-08T00:00:00|2043-12-08T00:00:00|Immaculate Conception|Immacolata Concezione|ImmaculateConception|True|
 2043|2043-12-25T00:00:00|2043-12-25T00:00:00|Christmas|Natale|Christmas|True|
@@ -654,6 +672,7 @@
 2044|2044-05-01T00:00:00|2044-05-01T00:00:00|Labour Day|Festa del Lavoro|LabourDay|True|
 2044|2044-06-02T00:00:00|2044-06-02T00:00:00|Republic Day|Festa della Repubblica|RepublicDayIT|True|
 2044|2044-08-15T00:00:00|2044-08-15T00:00:00|Assumption|Ferragosto|Assumption|True|
+2044|2044-10-04T00:00:00|2044-10-04T00:00:00|Saint Francis of Assisi|San Francesco d'Assisi|SaintFrancisOfAssisiIT|True|
 2044|2044-11-01T00:00:00|2044-11-01T00:00:00|All Saints|Tutti i santi|AllSaints|True|
 2044|2044-12-08T00:00:00|2044-12-08T00:00:00|Immaculate Conception|Immacolata Concezione|ImmaculateConception|True|
 2044|2044-12-25T00:00:00|2044-12-25T00:00:00|Christmas|Natale|Christmas|True|
@@ -666,6 +685,7 @@
 2045|2045-05-01T00:00:00|2045-05-01T00:00:00|Labour Day|Festa del Lavoro|LabourDay|True|
 2045|2045-06-02T00:00:00|2045-06-02T00:00:00|Republic Day|Festa della Repubblica|RepublicDayIT|True|
 2045|2045-08-15T00:00:00|2045-08-15T00:00:00|Assumption|Ferragosto|Assumption|True|
+2045|2045-10-04T00:00:00|2045-10-04T00:00:00|Saint Francis of Assisi|San Francesco d'Assisi|SaintFrancisOfAssisiIT|True|
 2045|2045-11-01T00:00:00|2045-11-01T00:00:00|All Saints|Tutti i santi|AllSaints|True|
 2045|2045-12-08T00:00:00|2045-12-08T00:00:00|Immaculate Conception|Immacolata Concezione|ImmaculateConception|True|
 2045|2045-12-25T00:00:00|2045-12-25T00:00:00|Christmas|Natale|Christmas|True|
@@ -678,6 +698,7 @@
 2046|2046-05-01T00:00:00|2046-05-01T00:00:00|Labour Day|Festa del Lavoro|LabourDay|True|
 2046|2046-06-02T00:00:00|2046-06-02T00:00:00|Republic Day|Festa della Repubblica|RepublicDayIT|True|
 2046|2046-08-15T00:00:00|2046-08-15T00:00:00|Assumption|Ferragosto|Assumption|True|
+2046|2046-10-04T00:00:00|2046-10-04T00:00:00|Saint Francis of Assisi|San Francesco d'Assisi|SaintFrancisOfAssisiIT|True|
 2046|2046-11-01T00:00:00|2046-11-01T00:00:00|All Saints|Tutti i santi|AllSaints|True|
 2046|2046-12-08T00:00:00|2046-12-08T00:00:00|Immaculate Conception|Immacolata Concezione|ImmaculateConception|True|
 2046|2046-12-25T00:00:00|2046-12-25T00:00:00|Christmas|Natale|Christmas|True|
@@ -690,6 +711,7 @@
 2047|2047-05-01T00:00:00|2047-05-01T00:00:00|Labour Day|Festa del Lavoro|LabourDay|True|
 2047|2047-06-02T00:00:00|2047-06-02T00:00:00|Republic Day|Festa della Repubblica|RepublicDayIT|True|
 2047|2047-08-15T00:00:00|2047-08-15T00:00:00|Assumption|Ferragosto|Assumption|True|
+2047|2047-10-04T00:00:00|2047-10-04T00:00:00|Saint Francis of Assisi|San Francesco d'Assisi|SaintFrancisOfAssisiIT|True|
 2047|2047-11-01T00:00:00|2047-11-01T00:00:00|All Saints|Tutti i santi|AllSaints|True|
 2047|2047-12-08T00:00:00|2047-12-08T00:00:00|Immaculate Conception|Immacolata Concezione|ImmaculateConception|True|
 2047|2047-12-25T00:00:00|2047-12-25T00:00:00|Christmas|Natale|Christmas|True|
@@ -702,6 +724,7 @@
 2048|2048-05-01T00:00:00|2048-05-01T00:00:00|Labour Day|Festa del Lavoro|LabourDay|True|
 2048|2048-06-02T00:00:00|2048-06-02T00:00:00|Republic Day|Festa della Repubblica|RepublicDayIT|True|
 2048|2048-08-15T00:00:00|2048-08-15T00:00:00|Assumption|Ferragosto|Assumption|True|
+2048|2048-10-04T00:00:00|2048-10-04T00:00:00|Saint Francis of Assisi|San Francesco d'Assisi|SaintFrancisOfAssisiIT|True|
 2048|2048-11-01T00:00:00|2048-11-01T00:00:00|All Saints|Tutti i santi|AllSaints|True|
 2048|2048-12-08T00:00:00|2048-12-08T00:00:00|Immaculate Conception|Immacolata Concezione|ImmaculateConception|True|
 2048|2048-12-25T00:00:00|2048-12-25T00:00:00|Christmas|Natale|Christmas|True|
@@ -714,6 +737,7 @@
 2049|2049-05-01T00:00:00|2049-05-01T00:00:00|Labour Day|Festa del Lavoro|LabourDay|True|
 2049|2049-06-02T00:00:00|2049-06-02T00:00:00|Republic Day|Festa della Repubblica|RepublicDayIT|True|
 2049|2049-08-15T00:00:00|2049-08-15T00:00:00|Assumption|Ferragosto|Assumption|True|
+2049|2049-10-04T00:00:00|2049-10-04T00:00:00|Saint Francis of Assisi|San Francesco d'Assisi|SaintFrancisOfAssisiIT|True|
 2049|2049-11-01T00:00:00|2049-11-01T00:00:00|All Saints|Tutti i santi|AllSaints|True|
 2049|2049-12-08T00:00:00|2049-12-08T00:00:00|Immaculate Conception|Immacolata Concezione|ImmaculateConception|True|
 2049|2049-12-25T00:00:00|2049-12-25T00:00:00|Christmas|Natale|Christmas|True|
