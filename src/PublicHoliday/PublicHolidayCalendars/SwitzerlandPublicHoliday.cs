@@ -281,7 +281,6 @@ namespace PublicHoliday
             Cantons.FR, 
             Cantons.GL, 
             Cantons.JU, 
-            Cantons.NE, 
             Cantons.OW, 
             Cantons.SH, 
             Cantons.SO, 
@@ -291,7 +290,8 @@ namespace PublicHoliday
             Cantons.ZH };
 
         /// <summary>
-        /// Whether this cantons observes SecondJanuary
+        /// Whether this cantons observes SecondJanuary every year
+        /// (Neuchâtel only does when 1 January is a Sunday, so it is false there)
         /// </summary>
         /// <value>
         /// <c>true</c> if this canton observes SecondJanuary; otherwise, <c>false</c>.
@@ -1082,7 +1082,6 @@ namespace PublicHoliday
             Cantons.GL,
             Cantons.GR,
             Cantons.LU,
-            Cantons.NE,
             Cantons.NW,
             Cantons.OW,
             Cantons.SG,
@@ -1097,7 +1096,8 @@ namespace PublicHoliday
         };
 
         /// <summary>
-        /// Whether this canton observes St Stephen's Day
+        /// Whether this canton observes St Stephen's Day every year
+        /// (Neuchâtel only does when Christmas Day is a Sunday, so it is false there)
         /// </summary>
         /// <value>
         /// <c>true</c> if this canton observes St Stephen's Day; otherwise, <c>false</c>.
@@ -1120,11 +1120,23 @@ namespace PublicHoliday
             return names.ToArray();
         }
 
-        private IEnumerable<HolidayDefinition> GetDefinitions()
+        // Neuchâtel (RSN 941.02 art. 3): 2 January and 26 December are holidays
+        // only when 1 January, respectively Christmas Day, is a Sunday.
+        private string[] NamesOf(Cantons[] cantons, bool withNeuchatel)
         {
+            var list = new List<Cantons>(cantons);
+            if (withNeuchatel) list.Insert(list.FindIndex(c => c > Cantons.NE && c != Cantons.ALL), Cantons.NE);
+            return NamesOf(list.ToArray());
+        }
+
+        private IEnumerable<HolidayDefinition> GetDefinitions(int year)
+        {
+            var newYearOnSunday = NewYear(year).DayOfWeek == DayOfWeek.Sunday;
+            var christmasOnSunday = Christmas(year).DayOfWeek == DayOfWeek.Sunday;
+
             yield return new Common.NewYear { EnglishName = "New Year" };
-            if (_hasSecondJanuary || HasSecondJanuary)
-                yield return new Local.BerchtoldsDay { Regions = NamesOf(CantonsWithSecondJanuary) };
+            if (_hasSecondJanuary || HasSecondJanuary || (Canton == Cantons.NE && newYearOnSunday))
+                yield return new Local.BerchtoldsDay { Regions = NamesOf(CantonsWithSecondJanuary, newYearOnSunday) };
             if (HasEpiphany)
                 yield return new Christian.Epiphany { Regions = NamesOf(CantonsWithEpiphany) };
             if (HasRepublicDay)
@@ -1153,8 +1165,8 @@ namespace PublicHoliday
             if (HasImmaculateConception)
                 yield return new Christian.ImmaculateConception { Regions = NamesOf(CantonsWithImmaculateConception) };
             yield return new Christian.Christmas { EnglishName = "Christmas Day" };
-            if (HasSaintStephensDay)
-                yield return new Christian.SaintStephensDay { Regions = NamesOf(CantonsWithSaintStephensDay) };
+            if (HasSaintStephensDay || (Canton == Cantons.NE && christmasOnSunday))
+                yield return new Christian.SaintStephensDay { Regions = NamesOf(CantonsWithSaintStephensDay, christmasOnSunday) };
         }
 
         /// <summary>
@@ -1169,7 +1181,7 @@ namespace PublicHoliday
         protected override IList<Holiday> PublicHolidaysComplete(int year)
         {
             var list = new List<Holiday>();
-            foreach (var definition in GetDefinitions())
+            foreach (var definition in GetDefinitions(year))
             {
                 list.AddRange(definition.Build(year));
             }
