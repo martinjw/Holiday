@@ -56,6 +56,7 @@ namespace PublicHoliday
                 case "MX": return new MexicoPublicHoliday();
                 case "NZ": return new NewZealandPublicHoliday();
                 case "NO": return new NorwayPublicHoliday();
+                case "PK": return new PakistanPublicHoliday();
                 case "PO":
                 case "PL": return new PolandPublicHoliday();
                 case "PT": return new PortugalPublicHoliday();

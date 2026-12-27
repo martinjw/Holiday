@@ -526,6 +526,25 @@ namespace PublicHoliday
         public const string ConstitutionDayNO = "ConstitutionDayNO";
         #endregion
 
+        #region Pakistan
+        /// <summary>Ashura (9 and 10 Muharram).</summary>
+        public const string AshuraPK = "AshuraPK";
+        /// <summary>Eid Milad-un-Nabi.</summary>
+        public const string EidMiladUnNabiPK = "EidMiladUnNabiPK";
+        /// <summary>Independence Day.</summary>
+        public const string IndependenceDayPK = "IndependenceDayPK";
+        /// <summary>Iqbal Day.</summary>
+        public const string IqbalDayPK = "IqbalDayPK";
+        /// <summary>Kashmir Solidarity Day.</summary>
+        public const string KashmirSolidarityDayPK = "KashmirSolidarityDayPK";
+        /// <summary>Pakistan Day.</summary>
+        public const string PakistanDayPK = "PakistanDayPK";
+        /// <summary>Quaid-e-Azam Day.</summary>
+        public const string QuaidEAzamDayPK = "QuaidEAzamDayPK";
+        /// <summary>Youm-e-Takbeer.</summary>
+        public const string YoumETakbeerPK = "YoumETakbeerPK";
+        #endregion
+
         #region Poland
         /// <summary>Constitution Day.</summary>
         public const string ConstitutionDayPL = "ConstitutionDayPL";

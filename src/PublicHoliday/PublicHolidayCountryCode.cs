@@ -87,5 +87,7 @@
         Pl,
         /// <summary>Uzbekistan</summary> 
         Uz,
+        /// <summary>Pakistan</summary> 
+        Pk,
     }
 }
