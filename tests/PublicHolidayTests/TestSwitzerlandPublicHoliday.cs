@@ -178,7 +178,7 @@ namespace PublicHolidayTests
 
             Assert.IsTrue(hols[1].IsPublic == false, "Berchtold's Day isn't public");
             Assert.IsTrue(hols[1].HolidayDate == new DateTime(2024, 1, 2), "Berchtold's Day is on 2nd January 2024");
-            Assert.IsTrue(hols[1].Regions.Length == 13);
+            Assert.IsTrue(hols[1].Regions.Length == 12);
         }
 
         [TestMethod]
@@ -354,7 +354,7 @@ namespace PublicHolidayTests
 
             Assert.IsTrue(hols[17].IsPublic == false);
             Assert.IsTrue(hols[17].HolidayDate == new DateTime(2024, 12, 26));
-            Assert.IsTrue(hols[17].Regions.Length == 22);
+            Assert.IsTrue(hols[17].Regions.Length == 21);
         }
 
         [TestMethod]
@@ -401,6 +401,26 @@ namespace PublicHolidayTests
             Assert.AreEqual("Natale", christmas.GetName(new CultureInfo("it")));
             Assert.AreEqual("Fête de Noël", christmas.GetName(new CultureInfo("fr")));
             Assert.AreEqual("Christmas Day", christmas.GetName(new CultureInfo("en")));
+        }
+
+        [TestMethod]
+        [DataRow(2022, false, true)]  // Christmas Day is a Sunday
+        [DataRow(2023, true, false)]  // 1 January is a Sunday
+        [DataRow(2026, false, false)]
+        [DataRow(2033, false, true)]
+        public void TestNeuchatelDayAfterOnlyWhenSunday(int year, bool secondJanuary, bool stStephen)
+        {
+            var neuchatel = new SwitzerlandPublicHoliday { Canton = SwitzerlandPublicHoliday.Cantons.NE };
+
+            Assert.AreEqual(secondJanuary, neuchatel.IsPublicHoliday(new DateTime(year, 1, 2)));
+            Assert.AreEqual(stStephen, neuchatel.IsPublicHoliday(new DateTime(year, 12, 26)));
+
+            var all = new SwitzerlandPublicHoliday { Canton = SwitzerlandPublicHoliday.Cantons.ALL }
+                .PublicHolidaysInformation(year);
+            Assert.AreEqual(secondJanuary,
+                all.Single(h => h.HolidayDate == new DateTime(year, 1, 2)).Regions.Contains("Neuchâtel"));
+            Assert.AreEqual(stStephen,
+                all.Single(h => h.HolidayDate == new DateTime(year, 12, 26)).Regions.Contains("Neuchâtel"));
         }
     }
 }
