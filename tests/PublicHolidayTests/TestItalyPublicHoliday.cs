@@ -36,5 +36,27 @@ namespace PublicHolidayTests
             Assert.AreEqual(12 , hols.Count, "Should be 12 holidays in 2017 including Easter");
             Assert.AreEqual(holNames.Count, hols.Count, "Names and holiday list are same");
         }
+
+        [TestMethod]
+        [DataRow(2025, false)]
+        [DataRow(2026, true)]
+        [DataRow(2027, true)]
+        public void TestSaintFrancisOfAssisi(int year, bool expected)
+        {
+            //public holiday from 1 January 2026, law 151 of 8 October 2025
+            var saintFrancis = new DateTime(year, 10, 4);
+            var holidayCalendar = new ItalyPublicHoliday();
+            Assert.AreEqual(expected, holidayCalendar.IsPublicHoliday(saintFrancis));
+            Assert.AreEqual(expected, holidayCalendar.PublicHolidays(year).Contains(saintFrancis));
+            Assert.AreEqual(expected ? saintFrancis : (DateTime?)null, ItalyPublicHoliday.SaintFrancisOfAssisi(year));
+        }
+
+        [TestMethod]
+        public void TestNextWorkingDaySkipsSaintFrancis()
+        {
+            //4 October 2027 is a Monday
+            var actual = new ItalyPublicHoliday().NextWorkingDay(new DateTime(2027, 10, 2));
+            Assert.AreEqual(new DateTime(2027, 10, 5), actual);
+        }
     }
 }

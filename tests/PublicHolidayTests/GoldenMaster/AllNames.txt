@@ -738,6 +738,7 @@ ItalyPublicHoliday|it-IT|LabourDay|Festa del Lavoro|Labour Day
 ItalyPublicHoliday|it-IT|LiberationDayIT|Festa della Liberazione|Liberation Day
 ItalyPublicHoliday|it-IT|NewYear|Capodanno|New Year
 ItalyPublicHoliday|it-IT|RepublicDayIT|Festa della Repubblica|Republic Day
+ItalyPublicHoliday|it-IT|SaintFrancisOfAssisiIT|San Francesco d'Assisi|Saint Francis of Assisi
 ItalyPublicHoliday|it-IT|SaintStephensDay|Santo Stefano|St Stephen's Day
 JapanPublicHoliday|ja-JP|AutumnalEquinoxDayJP|Autumnal Equinox Day|Autumnal Equinox Day
 JapanPublicHoliday|ja-JP|ChildrensDayJP|Children's Day|Children's Day

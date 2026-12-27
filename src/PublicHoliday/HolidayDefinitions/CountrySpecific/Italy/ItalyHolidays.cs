@@ -16,4 +16,11 @@ namespace PublicHoliday.HolidayDefinitions.CountrySpecific.Italy
         /// <summary>Creates the definition.</summary>
         public RepublicDay() : base(HolidayKeys.RepublicDayIT, "Republic Day", 6, 2) { }
     }
+
+    /// <summary>Saint Francis of Assisi - 4 October.</summary>
+    public class SaintFrancisOfAssisi : FixedDateHoliday
+    {
+        /// <summary>Creates the definition.</summary>
+        public SaintFrancisOfAssisi() : base(HolidayKeys.SaintFrancisOfAssisiIT, "Saint Francis of Assisi", 10, 4) { }
+    }
 }

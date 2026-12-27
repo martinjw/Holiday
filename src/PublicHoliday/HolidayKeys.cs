@@ -354,6 +354,8 @@ namespace PublicHoliday
         public const string LiberationDayIT = "LiberationDayIT";
         /// <summary>Republic Day.</summary>
         public const string RepublicDayIT = "RepublicDayIT";
+        /// <summary>Saint Francis of Assisi.</summary>
+        public const string SaintFrancisOfAssisiIT = "SaintFrancisOfAssisiIT";
         #endregion
 
         #region Japan
