@@ -31,6 +31,7 @@
   <data name="RemembranceDayUZ" xml:space="preserve"><value>День памяти и почестей</value></data>
   <data name="TeachersDayTransferredUZ" xml:space="preserve"><value>День учителя и наставника (перенесённый выходной)</value></data>
   <data name="TeachersDayUZ" xml:space="preserve"><value>День учителя и наставника</value></data>
+  <data name="RepublicDayKZ" xml:space="preserve"><value>День Республики</value></data>
   <data name="VictoryDayKZ" xml:space="preserve"><value>День Победы</value></data>
   <data name="VictoryDayUZ" xml:space="preserve"><value>День Победы</value></data>
   <data name="WomensDay" xml:space="preserve"><value>Международный женский день</value></data>

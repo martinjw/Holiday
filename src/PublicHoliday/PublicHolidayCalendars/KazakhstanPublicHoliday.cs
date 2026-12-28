@@ -134,13 +134,24 @@ namespace PublicHoliday
         }
 
         /// <summary>
-        /// Constitution Day - August 30th
+        /// Constitution Day - August 30th, moved to March 15th by law 306-VIII from 1 July 2026.
+        /// In 2026 neither date was a public holiday.
         /// </summary>
         /// <param name="year">The year.</param>
         /// <returns>Date of in the given year.</returns>
         public static DateTime ConstitutionDay(int year)
         {
-            return new DateTime(year, 8, 30);
+            return year >= 2027 ? new DateTime(year, 3, 15) : new DateTime(year, 8, 30);
+        }
+
+        /// <summary>
+        /// Republic Day - October 25th, a public holiday since 2022. Null in earlier years.
+        /// </summary>
+        /// <param name="year">The year.</param>
+        /// <returns>Date of in the given year.</returns>
+        public static DateTime? RepublicDay(int year)
+        {
+            return Since2022(year) ? new DateTime(year, 10, 25) : (DateTime?)null;
         }
 
         /// <summary>
@@ -154,7 +165,7 @@ namespace PublicHoliday
         }
 
         /// <summary>
-        /// First president day - December 1th
+        /// First president day - December 1th, a public holiday until 2021
         /// </summary>
         /// <param name="year">The year.</param>
         /// <returns>Date of in the given year.</returns>
@@ -174,7 +185,7 @@ namespace PublicHoliday
         }
 
         /// <summary>
-        /// Second day of independence - December 17th
+        /// Second day of independence - December 17th, a public holiday until 2021
         /// </summary>
         /// <param name="year">The year.</param>
         /// <returns>Date of in the given year.</returns>
@@ -201,10 +212,17 @@ namespace PublicHoliday
             new Local.CapitalDay(),
             new Local.ConstitutionDay(),
             new Local.KurbanAitDay(),
-            new Local.FirstPresidentDay(),
+            new Local.RepublicDay { AppliesInYear = Since2022 },
+            new Local.FirstPresidentDay { AppliesInYear = Until2021 },
             new Local.IndependenceDay(),
-            new Local.IndependenceDaySecond(),
+            new Local.IndependenceDaySecond { AppliesInYear = Until2021 },
         };
+
+        // The law of 29 September 2022 made 25 October a national holiday and dropped
+        // 1 December and 17 December (https://adilet.zan.kz/rus/docs/Z010000267_)
+        private static bool Since2022(int year) { return year >= 2022; }
+
+        private static bool Until2021(int year) { return year <= 2021; }
 
         /// <summary>
         /// All Kazakh public holidays for the year (names in Russian).

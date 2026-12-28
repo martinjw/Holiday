@@ -420,6 +420,8 @@ namespace PublicHoliday
         public const string NauryzKZ2 = "NauryzKZ2";
         /// <summary>Nauryz Holiday.</summary>
         public const string NauryzKZ3 = "NauryzKZ3";
+        /// <summary>Republic Day.</summary>
+        public const string RepublicDayKZ = "RepublicDayKZ";
         /// <summary>Victory Day.</summary>
         public const string VictoryDayKZ = "VictoryDayKZ";
         #endregion

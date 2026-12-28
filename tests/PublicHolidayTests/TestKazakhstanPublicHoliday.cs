@@ -39,5 +39,29 @@ namespace PublicHolidayTests
             var actual = holidayCalendar.PublicHolidays(2017).Count;
             Assert.AreEqual(16, actual);
         }
+
+        [TestMethod]
+        [DataRow(2021, false)]
+        [DataRow(2022, true)]
+        [DataRow(2025, true)]
+        public void TestLawOfSeptember2022(int year, bool inForce)
+        {
+            var holidayCalendar = new KazakhstanPublicHoliday();
+            Assert.AreEqual(inForce, holidayCalendar.IsPublicHoliday(new DateTime(year, 10, 25)), "Republic Day");
+            Assert.AreEqual(!inForce, holidayCalendar.IsPublicHoliday(new DateTime(year, 12, 1)), "First President Day");
+            Assert.IsTrue(holidayCalendar.IsPublicHoliday(new DateTime(year, 12, 16)), "Independence Day");
+            Assert.AreEqual(!inForce, holidayCalendar.IsPublicHoliday(new DateTime(year, 12, 17)), "Independence Day, second day");
+        }
+
+        [TestMethod]
+        [DataRow(2025, false, true)]
+        [DataRow(2026, false, false)]
+        [DataRow(2027, true, false)]
+        public void TestConstitutionDayMovedToMarch(int year, bool march, bool august)
+        {
+            var holidayCalendar = new KazakhstanPublicHoliday();
+            Assert.AreEqual(march, holidayCalendar.IsPublicHoliday(new DateTime(year, 3, 15)), "15 March");
+            Assert.AreEqual(august, holidayCalendar.IsPublicHoliday(new DateTime(year, 8, 30)), "30 August");
+        }
     }
 }

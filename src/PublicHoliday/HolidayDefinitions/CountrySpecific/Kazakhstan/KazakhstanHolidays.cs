@@ -1,3 +1,5 @@
+using System;
+using System.Collections.Generic;
 using PublicHoliday.HolidayDefinitions;
 using PublicHoliday.HolidayDefinitions.Base;
 
@@ -52,11 +54,34 @@ namespace PublicHoliday.HolidayDefinitions.CountrySpecific.Kazakhstan
         public CapitalDay() : base(HolidayKeys.CapitalDayKZ, "Capital Day", 7, 6) { }
     }
 
-    /// <summary>Constitution Day - 30 August.</summary>
-    public class ConstitutionDay : FixedDateHoliday
+    /// <summary>
+    /// Constitution Day - 30 August until 2025, 15 March from 2027. Law 306-VIII moved it with effect
+    /// from 1 July 2026: after that year's 15 March and before its 30 August, so 2026 has none.
+    /// </summary>
+    public class ConstitutionDay : HolidayDefinition
     {
         /// <summary>Creates the definition.</summary>
-        public ConstitutionDay() : base(HolidayKeys.ConstitutionDayKZ, "Constitution Day", 8, 30) { }
+        public ConstitutionDay() : base(HolidayKeys.ConstitutionDayKZ, "Constitution Day") { }
+
+        /// <inheritdoc />
+        protected override IEnumerable<DateTime> GetDates(int year)
+        {
+            if (year <= 2025)
+            {
+                yield return new DateTime(year, 8, 30);
+            }
+            else if (year >= 2027)
+            {
+                yield return new DateTime(year, 3, 15);
+            }
+        }
+    }
+
+    /// <summary>Republic Day - 25 October.</summary>
+    public class RepublicDay : FixedDateHoliday
+    {
+        /// <summary>Creates the definition.</summary>
+        public RepublicDay() : base(HolidayKeys.RepublicDayKZ, "Republic Day", 10, 25) { }
     }
 
     /// <summary>
