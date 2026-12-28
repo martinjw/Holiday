@@ -155,13 +155,13 @@ namespace PublicHoliday
         }
 
         /// <summary>
-        /// Kurban Ait - September 1th
+        /// Kurban Ait (Eid al-Adha), first day - 10 Dhu al-Hijjah in the Islamic calendar
         /// </summary>
         /// <param name="year">The year.</param>
         /// <returns>Date of in the given year.</returns>
         public static DateTime KurbanAitDay(int year)
         {
-            return new DateTime(year, 9, 1);
+            return Local.KurbanAitDay.FirstInYear(year);
         }
 
         /// <summary>

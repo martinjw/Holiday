@@ -54,6 +54,23 @@ namespace PublicHolidayTests
         }
 
         [TestMethod]
+        [DataRow(2015, 9, 24)]
+        [DataRow(2016, 9, 12)]
+        [DataRow(2017, 9, 1)]
+        [DataRow(2023, 6, 28)]
+        [DataRow(2024, 6, 16)]
+        [DataRow(2025, 6, 6)]
+        [DataRow(2026, 5, 27)]
+        public void TestKurbanAit(int year, int month, int day)
+        {
+            var expected = new DateTime(year, month, day);
+            var holidayCalendar = new KazakhstanPublicHoliday();
+            Assert.IsTrue(holidayCalendar.IsPublicHoliday(expected), "Kurban Ait");
+            Assert.AreEqual(expected, KazakhstanPublicHoliday.KurbanAitDay(year));
+            Assert.AreEqual(year == 2017, holidayCalendar.IsPublicHoliday(new DateTime(year, 9, 1)), "1 September");
+        }
+
+        [TestMethod]
         [DataRow(2025, false, true)]
         [DataRow(2026, false, false)]
         [DataRow(2027, true, false)]
