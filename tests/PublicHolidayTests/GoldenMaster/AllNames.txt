@@ -773,6 +773,7 @@ KazakhstanPublicHoliday|ru-KZ|NauryzKZ1|Наурыз мейрамы|Nauryz
 KazakhstanPublicHoliday|ru-KZ|NauryzKZ2|Наурыз мейрамы|Nauryz Holiday
 KazakhstanPublicHoliday|ru-KZ|NauryzKZ3|Наурыз мейрамы|Nauryz Holiday
 KazakhstanPublicHoliday|ru-KZ|NewYear|Новый год|New Year
+KazakhstanPublicHoliday|ru-KZ|RepublicDayKZ|День Республики|Republic Day
 KazakhstanPublicHoliday|ru-KZ|VictoryDayKZ|День Победы|Victory Day
 KazakhstanPublicHoliday|ru-KZ|WomensDay|Международный женский день|International Women's Day
 LatviaPublicHoliday|lv-LV|BronzeMedalDayLV|Latvijas hokeja komandas 2023. gada Pasaules hokeja čempionāta bronzas medaļas ieguves diena|Day of the Bronze Medal Win

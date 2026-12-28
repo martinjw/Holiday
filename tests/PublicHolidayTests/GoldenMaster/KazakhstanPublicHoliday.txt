@@ -523,9 +523,8 @@
 2022|2022-07-06T00:00:00|2022-07-06T00:00:00|Capital Day|День столицы|CapitalDayKZ|True|
 2022|2022-08-30T00:00:00|2022-08-30T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2022|2022-09-01T00:00:00|2022-09-01T00:00:00|Kurban Ait|Курбан Айт|KurbanAitKZ|True|
-2022|2022-12-01T00:00:00|2022-12-01T00:00:00|First President Day|День Первого Президента|FirstPresidentDayKZ|True|
+2022|2022-10-25T00:00:00|2022-10-25T00:00:00|Republic Day|День Республики|RepublicDayKZ|True|
 2022|2022-12-16T00:00:00|2022-12-16T00:00:00|Independence Day|День Независимости Казахстана|IndependenceDayKZ|True|
-2022|2022-12-17T00:00:00|2022-12-17T00:00:00|Independence Day Holiday|День Независимости Казахстана|IndependenceDaySecondKZ|True|
 2023|2023-01-01T00:00:00|2023-01-01T00:00:00|New Year|Новый год|NewYear|True|
 2023|2023-01-02T00:00:00|2023-01-02T00:00:00|Day After New Year|Второй день нового года|DayAfterNewYear|True|
 2023|2023-01-07T00:00:00|2023-01-07T00:00:00|Christmas (Orthodox)|Рождество Христово|Christmas|True|
@@ -539,9 +538,8 @@
 2023|2023-07-06T00:00:00|2023-07-06T00:00:00|Capital Day|День столицы|CapitalDayKZ|True|
 2023|2023-08-30T00:00:00|2023-08-30T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2023|2023-09-01T00:00:00|2023-09-01T00:00:00|Kurban Ait|Курбан Айт|KurbanAitKZ|True|
-2023|2023-12-01T00:00:00|2023-12-01T00:00:00|First President Day|День Первого Президента|FirstPresidentDayKZ|True|
+2023|2023-10-25T00:00:00|2023-10-25T00:00:00|Republic Day|День Республики|RepublicDayKZ|True|
 2023|2023-12-16T00:00:00|2023-12-16T00:00:00|Independence Day|День Независимости Казахстана|IndependenceDayKZ|True|
-2023|2023-12-17T00:00:00|2023-12-17T00:00:00|Independence Day Holiday|День Независимости Казахстана|IndependenceDaySecondKZ|True|
 2024|2024-01-01T00:00:00|2024-01-01T00:00:00|New Year|Новый год|NewYear|True|
 2024|2024-01-02T00:00:00|2024-01-02T00:00:00|Day After New Year|Второй день нового года|DayAfterNewYear|True|
 2024|2024-01-07T00:00:00|2024-01-07T00:00:00|Christmas (Orthodox)|Рождество Христово|Christmas|True|
@@ -555,9 +553,8 @@
 2024|2024-07-06T00:00:00|2024-07-06T00:00:00|Capital Day|День столицы|CapitalDayKZ|True|
 2024|2024-08-30T00:00:00|2024-08-30T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2024|2024-09-01T00:00:00|2024-09-01T00:00:00|Kurban Ait|Курбан Айт|KurbanAitKZ|True|
-2024|2024-12-01T00:00:00|2024-12-01T00:00:00|First President Day|День Первого Президента|FirstPresidentDayKZ|True|
+2024|2024-10-25T00:00:00|2024-10-25T00:00:00|Republic Day|День Республики|RepublicDayKZ|True|
 2024|2024-12-16T00:00:00|2024-12-16T00:00:00|Independence Day|День Независимости Казахстана|IndependenceDayKZ|True|
-2024|2024-12-17T00:00:00|2024-12-17T00:00:00|Independence Day Holiday|День Независимости Казахстана|IndependenceDaySecondKZ|True|
 2025|2025-01-01T00:00:00|2025-01-01T00:00:00|New Year|Новый год|NewYear|True|
 2025|2025-01-02T00:00:00|2025-01-02T00:00:00|Day After New Year|Второй день нового года|DayAfterNewYear|True|
 2025|2025-01-07T00:00:00|2025-01-07T00:00:00|Christmas (Orthodox)|Рождество Христово|Christmas|True|
@@ -571,9 +568,8 @@
 2025|2025-07-06T00:00:00|2025-07-06T00:00:00|Capital Day|День столицы|CapitalDayKZ|True|
 2025|2025-08-30T00:00:00|2025-08-30T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2025|2025-09-01T00:00:00|2025-09-01T00:00:00|Kurban Ait|Курбан Айт|KurbanAitKZ|True|
-2025|2025-12-01T00:00:00|2025-12-01T00:00:00|First President Day|День Первого Президента|FirstPresidentDayKZ|True|
+2025|2025-10-25T00:00:00|2025-10-25T00:00:00|Republic Day|День Республики|RepublicDayKZ|True|
 2025|2025-12-16T00:00:00|2025-12-16T00:00:00|Independence Day|День Независимости Казахстана|IndependenceDayKZ|True|
-2025|2025-12-17T00:00:00|2025-12-17T00:00:00|Independence Day Holiday|День Независимости Казахстана|IndependenceDaySecondKZ|True|
 2026|2026-01-01T00:00:00|2026-01-01T00:00:00|New Year|Новый год|NewYear|True|
 2026|2026-01-02T00:00:00|2026-01-02T00:00:00|Day After New Year|Второй день нового года|DayAfterNewYear|True|
 2026|2026-01-07T00:00:00|2026-01-07T00:00:00|Christmas (Orthodox)|Рождество Христово|Christmas|True|
@@ -585,15 +581,14 @@
 2026|2026-05-07T00:00:00|2026-05-07T00:00:00|Defender of the Fatherland Day|День Защитника Отечества|DefenderDayKZ|True|
 2026|2026-05-09T00:00:00|2026-05-09T00:00:00|Victory Day|День Победы|VictoryDayKZ|True|
 2026|2026-07-06T00:00:00|2026-07-06T00:00:00|Capital Day|День столицы|CapitalDayKZ|True|
-2026|2026-08-30T00:00:00|2026-08-30T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2026|2026-09-01T00:00:00|2026-09-01T00:00:00|Kurban Ait|Курбан Айт|KurbanAitKZ|True|
-2026|2026-12-01T00:00:00|2026-12-01T00:00:00|First President Day|День Первого Президента|FirstPresidentDayKZ|True|
+2026|2026-10-25T00:00:00|2026-10-25T00:00:00|Republic Day|День Республики|RepublicDayKZ|True|
 2026|2026-12-16T00:00:00|2026-12-16T00:00:00|Independence Day|День Независимости Казахстана|IndependenceDayKZ|True|
-2026|2026-12-17T00:00:00|2026-12-17T00:00:00|Independence Day Holiday|День Независимости Казахстана|IndependenceDaySecondKZ|True|
 2027|2027-01-01T00:00:00|2027-01-01T00:00:00|New Year|Новый год|NewYear|True|
 2027|2027-01-02T00:00:00|2027-01-02T00:00:00|Day After New Year|Второй день нового года|DayAfterNewYear|True|
 2027|2027-01-07T00:00:00|2027-01-07T00:00:00|Christmas (Orthodox)|Рождество Христово|Christmas|True|
 2027|2027-03-08T00:00:00|2027-03-08T00:00:00|International Women's Day|Международный женский день|WomensDay|True|
+2027|2027-03-15T00:00:00|2027-03-15T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2027|2027-03-21T00:00:00|2027-03-21T00:00:00|Nauryz|Наурыз мейрамы|NauryzKZ1|True|
 2027|2027-03-22T00:00:00|2027-03-22T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ2|True|
 2027|2027-03-23T00:00:00|2027-03-23T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ3|True|
@@ -601,15 +596,14 @@
 2027|2027-05-07T00:00:00|2027-05-07T00:00:00|Defender of the Fatherland Day|День Защитника Отечества|DefenderDayKZ|True|
 2027|2027-05-09T00:00:00|2027-05-09T00:00:00|Victory Day|День Победы|VictoryDayKZ|True|
 2027|2027-07-06T00:00:00|2027-07-06T00:00:00|Capital Day|День столицы|CapitalDayKZ|True|
-2027|2027-08-30T00:00:00|2027-08-30T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2027|2027-09-01T00:00:00|2027-09-01T00:00:00|Kurban Ait|Курбан Айт|KurbanAitKZ|True|
-2027|2027-12-01T00:00:00|2027-12-01T00:00:00|First President Day|День Первого Президента|FirstPresidentDayKZ|True|
+2027|2027-10-25T00:00:00|2027-10-25T00:00:00|Republic Day|День Республики|RepublicDayKZ|True|
 2027|2027-12-16T00:00:00|2027-12-16T00:00:00|Independence Day|День Независимости Казахстана|IndependenceDayKZ|True|
-2027|2027-12-17T00:00:00|2027-12-17T00:00:00|Independence Day Holiday|День Независимости Казахстана|IndependenceDaySecondKZ|True|
 2028|2028-01-01T00:00:00|2028-01-01T00:00:00|New Year|Новый год|NewYear|True|
 2028|2028-01-02T00:00:00|2028-01-02T00:00:00|Day After New Year|Второй день нового года|DayAfterNewYear|True|
 2028|2028-01-07T00:00:00|2028-01-07T00:00:00|Christmas (Orthodox)|Рождество Христово|Christmas|True|
 2028|2028-03-08T00:00:00|2028-03-08T00:00:00|International Women's Day|Международный женский день|WomensDay|True|
+2028|2028-03-15T00:00:00|2028-03-15T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2028|2028-03-21T00:00:00|2028-03-21T00:00:00|Nauryz|Наурыз мейрамы|NauryzKZ1|True|
 2028|2028-03-22T00:00:00|2028-03-22T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ2|True|
 2028|2028-03-23T00:00:00|2028-03-23T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ3|True|
@@ -617,15 +611,14 @@
 2028|2028-05-07T00:00:00|2028-05-07T00:00:00|Defender of the Fatherland Day|День Защитника Отечества|DefenderDayKZ|True|
 2028|2028-05-09T00:00:00|2028-05-09T00:00:00|Victory Day|День Победы|VictoryDayKZ|True|
 2028|2028-07-06T00:00:00|2028-07-06T00:00:00|Capital Day|День столицы|CapitalDayKZ|True|
-2028|2028-08-30T00:00:00|2028-08-30T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2028|2028-09-01T00:00:00|2028-09-01T00:00:00|Kurban Ait|Курбан Айт|KurbanAitKZ|True|
-2028|2028-12-01T00:00:00|2028-12-01T00:00:00|First President Day|День Первого Президента|FirstPresidentDayKZ|True|
+2028|2028-10-25T00:00:00|2028-10-25T00:00:00|Republic Day|День Республики|RepublicDayKZ|True|
 2028|2028-12-16T00:00:00|2028-12-16T00:00:00|Independence Day|День Независимости Казахстана|IndependenceDayKZ|True|
-2028|2028-12-17T00:00:00|2028-12-17T00:00:00|Independence Day Holiday|День Независимости Казахстана|IndependenceDaySecondKZ|True|
 2029|2029-01-01T00:00:00|2029-01-01T00:00:00|New Year|Новый год|NewYear|True|
 2029|2029-01-02T00:00:00|2029-01-02T00:00:00|Day After New Year|Второй день нового года|DayAfterNewYear|True|
 2029|2029-01-07T00:00:00|2029-01-07T00:00:00|Christmas (Orthodox)|Рождество Христово|Christmas|True|
 2029|2029-03-08T00:00:00|2029-03-08T00:00:00|International Women's Day|Международный женский день|WomensDay|True|
+2029|2029-03-15T00:00:00|2029-03-15T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2029|2029-03-21T00:00:00|2029-03-21T00:00:00|Nauryz|Наурыз мейрамы|NauryzKZ1|True|
 2029|2029-03-22T00:00:00|2029-03-22T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ2|True|
 2029|2029-03-23T00:00:00|2029-03-23T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ3|True|
@@ -633,15 +626,14 @@
 2029|2029-05-07T00:00:00|2029-05-07T00:00:00|Defender of the Fatherland Day|День Защитника Отечества|DefenderDayKZ|True|
 2029|2029-05-09T00:00:00|2029-05-09T00:00:00|Victory Day|День Победы|VictoryDayKZ|True|
 2029|2029-07-06T00:00:00|2029-07-06T00:00:00|Capital Day|День столицы|CapitalDayKZ|True|
-2029|2029-08-30T00:00:00|2029-08-30T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2029|2029-09-01T00:00:00|2029-09-01T00:00:00|Kurban Ait|Курбан Айт|KurbanAitKZ|True|
-2029|2029-12-01T00:00:00|2029-12-01T00:00:00|First President Day|День Первого Президента|FirstPresidentDayKZ|True|
+2029|2029-10-25T00:00:00|2029-10-25T00:00:00|Republic Day|День Республики|RepublicDayKZ|True|
 2029|2029-12-16T00:00:00|2029-12-16T00:00:00|Independence Day|День Независимости Казахстана|IndependenceDayKZ|True|
-2029|2029-12-17T00:00:00|2029-12-17T00:00:00|Independence Day Holiday|День Независимости Казахстана|IndependenceDaySecondKZ|True|
 2030|2030-01-01T00:00:00|2030-01-01T00:00:00|New Year|Новый год|NewYear|True|
 2030|2030-01-02T00:00:00|2030-01-02T00:00:00|Day After New Year|Второй день нового года|DayAfterNewYear|True|
 2030|2030-01-07T00:00:00|2030-01-07T00:00:00|Christmas (Orthodox)|Рождество Христово|Christmas|True|
 2030|2030-03-08T00:00:00|2030-03-08T00:00:00|International Women's Day|Международный женский день|WomensDay|True|
+2030|2030-03-15T00:00:00|2030-03-15T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2030|2030-03-21T00:00:00|2030-03-21T00:00:00|Nauryz|Наурыз мейрамы|NauryzKZ1|True|
 2030|2030-03-22T00:00:00|2030-03-22T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ2|True|
 2030|2030-03-23T00:00:00|2030-03-23T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ3|True|
@@ -649,15 +641,14 @@
 2030|2030-05-07T00:00:00|2030-05-07T00:00:00|Defender of the Fatherland Day|День Защитника Отечества|DefenderDayKZ|True|
 2030|2030-05-09T00:00:00|2030-05-09T00:00:00|Victory Day|День Победы|VictoryDayKZ|True|
 2030|2030-07-06T00:00:00|2030-07-06T00:00:00|Capital Day|День столицы|CapitalDayKZ|True|
-2030|2030-08-30T00:00:00|2030-08-30T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2030|2030-09-01T00:00:00|2030-09-01T00:00:00|Kurban Ait|Курбан Айт|KurbanAitKZ|True|
-2030|2030-12-01T00:00:00|2030-12-01T00:00:00|First President Day|День Первого Президента|FirstPresidentDayKZ|True|
+2030|2030-10-25T00:00:00|2030-10-25T00:00:00|Republic Day|День Республики|RepublicDayKZ|True|
 2030|2030-12-16T00:00:00|2030-12-16T00:00:00|Independence Day|День Независимости Казахстана|IndependenceDayKZ|True|
-2030|2030-12-17T00:00:00|2030-12-17T00:00:00|Independence Day Holiday|День Независимости Казахстана|IndependenceDaySecondKZ|True|
 2031|2031-01-01T00:00:00|2031-01-01T00:00:00|New Year|Новый год|NewYear|True|
 2031|2031-01-02T00:00:00|2031-01-02T00:00:00|Day After New Year|Второй день нового года|DayAfterNewYear|True|
 2031|2031-01-07T00:00:00|2031-01-07T00:00:00|Christmas (Orthodox)|Рождество Христово|Christmas|True|
 2031|2031-03-08T00:00:00|2031-03-08T00:00:00|International Women's Day|Международный женский день|WomensDay|True|
+2031|2031-03-15T00:00:00|2031-03-15T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2031|2031-03-21T00:00:00|2031-03-21T00:00:00|Nauryz|Наурыз мейрамы|NauryzKZ1|True|
 2031|2031-03-22T00:00:00|2031-03-22T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ2|True|
 2031|2031-03-23T00:00:00|2031-03-23T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ3|True|
@@ -665,15 +656,14 @@
 2031|2031-05-07T00:00:00|2031-05-07T00:00:00|Defender of the Fatherland Day|День Защитника Отечества|DefenderDayKZ|True|
 2031|2031-05-09T00:00:00|2031-05-09T00:00:00|Victory Day|День Победы|VictoryDayKZ|True|
 2031|2031-07-06T00:00:00|2031-07-06T00:00:00|Capital Day|День столицы|CapitalDayKZ|True|
-2031|2031-08-30T00:00:00|2031-08-30T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2031|2031-09-01T00:00:00|2031-09-01T00:00:00|Kurban Ait|Курбан Айт|KurbanAitKZ|True|
-2031|2031-12-01T00:00:00|2031-12-01T00:00:00|First President Day|День Первого Президента|FirstPresidentDayKZ|True|
+2031|2031-10-25T00:00:00|2031-10-25T00:00:00|Republic Day|День Республики|RepublicDayKZ|True|
 2031|2031-12-16T00:00:00|2031-12-16T00:00:00|Independence Day|День Независимости Казахстана|IndependenceDayKZ|True|
-2031|2031-12-17T00:00:00|2031-12-17T00:00:00|Independence Day Holiday|День Независимости Казахстана|IndependenceDaySecondKZ|True|
 2032|2032-01-01T00:00:00|2032-01-01T00:00:00|New Year|Новый год|NewYear|True|
 2032|2032-01-02T00:00:00|2032-01-02T00:00:00|Day After New Year|Второй день нового года|DayAfterNewYear|True|
 2032|2032-01-07T00:00:00|2032-01-07T00:00:00|Christmas (Orthodox)|Рождество Христово|Christmas|True|
 2032|2032-03-08T00:00:00|2032-03-08T00:00:00|International Women's Day|Международный женский день|WomensDay|True|
+2032|2032-03-15T00:00:00|2032-03-15T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2032|2032-03-21T00:00:00|2032-03-21T00:00:00|Nauryz|Наурыз мейрамы|NauryzKZ1|True|
 2032|2032-03-22T00:00:00|2032-03-22T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ2|True|
 2032|2032-03-23T00:00:00|2032-03-23T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ3|True|
@@ -681,15 +671,14 @@
 2032|2032-05-07T00:00:00|2032-05-07T00:00:00|Defender of the Fatherland Day|День Защитника Отечества|DefenderDayKZ|True|
 2032|2032-05-09T00:00:00|2032-05-09T00:00:00|Victory Day|День Победы|VictoryDayKZ|True|
 2032|2032-07-06T00:00:00|2032-07-06T00:00:00|Capital Day|День столицы|CapitalDayKZ|True|
-2032|2032-08-30T00:00:00|2032-08-30T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2032|2032-09-01T00:00:00|2032-09-01T00:00:00|Kurban Ait|Курбан Айт|KurbanAitKZ|True|
-2032|2032-12-01T00:00:00|2032-12-01T00:00:00|First President Day|День Первого Президента|FirstPresidentDayKZ|True|
+2032|2032-10-25T00:00:00|2032-10-25T00:00:00|Republic Day|День Республики|RepublicDayKZ|True|
 2032|2032-12-16T00:00:00|2032-12-16T00:00:00|Independence Day|День Независимости Казахстана|IndependenceDayKZ|True|
-2032|2032-12-17T00:00:00|2032-12-17T00:00:00|Independence Day Holiday|День Независимости Казахстана|IndependenceDaySecondKZ|True|
 2033|2033-01-01T00:00:00|2033-01-01T00:00:00|New Year|Новый год|NewYear|True|
 2033|2033-01-02T00:00:00|2033-01-02T00:00:00|Day After New Year|Второй день нового года|DayAfterNewYear|True|
 2033|2033-01-07T00:00:00|2033-01-07T00:00:00|Christmas (Orthodox)|Рождество Христово|Christmas|True|
 2033|2033-03-08T00:00:00|2033-03-08T00:00:00|International Women's Day|Международный женский день|WomensDay|True|
+2033|2033-03-15T00:00:00|2033-03-15T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2033|2033-03-21T00:00:00|2033-03-21T00:00:00|Nauryz|Наурыз мейрамы|NauryzKZ1|True|
 2033|2033-03-22T00:00:00|2033-03-22T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ2|True|
 2033|2033-03-23T00:00:00|2033-03-23T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ3|True|
@@ -697,15 +686,14 @@
 2033|2033-05-07T00:00:00|2033-05-07T00:00:00|Defender of the Fatherland Day|День Защитника Отечества|DefenderDayKZ|True|
 2033|2033-05-09T00:00:00|2033-05-09T00:00:00|Victory Day|День Победы|VictoryDayKZ|True|
 2033|2033-07-06T00:00:00|2033-07-06T00:00:00|Capital Day|День столицы|CapitalDayKZ|True|
-2033|2033-08-30T00:00:00|2033-08-30T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2033|2033-09-01T00:00:00|2033-09-01T00:00:00|Kurban Ait|Курбан Айт|KurbanAitKZ|True|
-2033|2033-12-01T00:00:00|2033-12-01T00:00:00|First President Day|День Первого Президента|FirstPresidentDayKZ|True|
+2033|2033-10-25T00:00:00|2033-10-25T00:00:00|Republic Day|День Республики|RepublicDayKZ|True|
 2033|2033-12-16T00:00:00|2033-12-16T00:00:00|Independence Day|День Независимости Казахстана|IndependenceDayKZ|True|
-2033|2033-12-17T00:00:00|2033-12-17T00:00:00|Independence Day Holiday|День Независимости Казахстана|IndependenceDaySecondKZ|True|
 2034|2034-01-01T00:00:00|2034-01-01T00:00:00|New Year|Новый год|NewYear|True|
 2034|2034-01-02T00:00:00|2034-01-02T00:00:00|Day After New Year|Второй день нового года|DayAfterNewYear|True|
 2034|2034-01-07T00:00:00|2034-01-07T00:00:00|Christmas (Orthodox)|Рождество Христово|Christmas|True|
 2034|2034-03-08T00:00:00|2034-03-08T00:00:00|International Women's Day|Международный женский день|WomensDay|True|
+2034|2034-03-15T00:00:00|2034-03-15T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2034|2034-03-21T00:00:00|2034-03-21T00:00:00|Nauryz|Наурыз мейрамы|NauryzKZ1|True|
 2034|2034-03-22T00:00:00|2034-03-22T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ2|True|
 2034|2034-03-23T00:00:00|2034-03-23T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ3|True|
@@ -713,15 +701,14 @@
 2034|2034-05-07T00:00:00|2034-05-07T00:00:00|Defender of the Fatherland Day|День Защитника Отечества|DefenderDayKZ|True|
 2034|2034-05-09T00:00:00|2034-05-09T00:00:00|Victory Day|День Победы|VictoryDayKZ|True|
 2034|2034-07-06T00:00:00|2034-07-06T00:00:00|Capital Day|День столицы|CapitalDayKZ|True|
-2034|2034-08-30T00:00:00|2034-08-30T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2034|2034-09-01T00:00:00|2034-09-01T00:00:00|Kurban Ait|Курбан Айт|KurbanAitKZ|True|
-2034|2034-12-01T00:00:00|2034-12-01T00:00:00|First President Day|День Первого Президента|FirstPresidentDayKZ|True|
+2034|2034-10-25T00:00:00|2034-10-25T00:00:00|Republic Day|День Республики|RepublicDayKZ|True|
 2034|2034-12-16T00:00:00|2034-12-16T00:00:00|Independence Day|День Независимости Казахстана|IndependenceDayKZ|True|
-2034|2034-12-17T00:00:00|2034-12-17T00:00:00|Independence Day Holiday|День Независимости Казахстана|IndependenceDaySecondKZ|True|
 2035|2035-01-01T00:00:00|2035-01-01T00:00:00|New Year|Новый год|NewYear|True|
 2035|2035-01-02T00:00:00|2035-01-02T00:00:00|Day After New Year|Второй день нового года|DayAfterNewYear|True|
 2035|2035-01-07T00:00:00|2035-01-07T00:00:00|Christmas (Orthodox)|Рождество Христово|Christmas|True|
 2035|2035-03-08T00:00:00|2035-03-08T00:00:00|International Women's Day|Международный женский день|WomensDay|True|
+2035|2035-03-15T00:00:00|2035-03-15T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2035|2035-03-21T00:00:00|2035-03-21T00:00:00|Nauryz|Наурыз мейрамы|NauryzKZ1|True|
 2035|2035-03-22T00:00:00|2035-03-22T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ2|True|
 2035|2035-03-23T00:00:00|2035-03-23T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ3|True|
@@ -729,15 +716,14 @@
 2035|2035-05-07T00:00:00|2035-05-07T00:00:00|Defender of the Fatherland Day|День Защитника Отечества|DefenderDayKZ|True|
 2035|2035-05-09T00:00:00|2035-05-09T00:00:00|Victory Day|День Победы|VictoryDayKZ|True|
 2035|2035-07-06T00:00:00|2035-07-06T00:00:00|Capital Day|День столицы|CapitalDayKZ|True|
-2035|2035-08-30T00:00:00|2035-08-30T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2035|2035-09-01T00:00:00|2035-09-01T00:00:00|Kurban Ait|Курбан Айт|KurbanAitKZ|True|
-2035|2035-12-01T00:00:00|2035-12-01T00:00:00|First President Day|День Первого Президента|FirstPresidentDayKZ|True|
+2035|2035-10-25T00:00:00|2035-10-25T00:00:00|Republic Day|День Республики|RepublicDayKZ|True|
 2035|2035-12-16T00:00:00|2035-12-16T00:00:00|Independence Day|День Независимости Казахстана|IndependenceDayKZ|True|
-2035|2035-12-17T00:00:00|2035-12-17T00:00:00|Independence Day Holiday|День Независимости Казахстана|IndependenceDaySecondKZ|True|
 2036|2036-01-01T00:00:00|2036-01-01T00:00:00|New Year|Новый год|NewYear|True|
 2036|2036-01-02T00:00:00|2036-01-02T00:00:00|Day After New Year|Второй день нового года|DayAfterNewYear|True|
 2036|2036-01-07T00:00:00|2036-01-07T00:00:00|Christmas (Orthodox)|Рождество Христово|Christmas|True|
 2036|2036-03-08T00:00:00|2036-03-08T00:00:00|International Women's Day|Международный женский день|WomensDay|True|
+2036|2036-03-15T00:00:00|2036-03-15T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2036|2036-03-21T00:00:00|2036-03-21T00:00:00|Nauryz|Наурыз мейрамы|NauryzKZ1|True|
 2036|2036-03-22T00:00:00|2036-03-22T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ2|True|
 2036|2036-03-23T00:00:00|2036-03-23T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ3|True|
@@ -745,15 +731,14 @@
 2036|2036-05-07T00:00:00|2036-05-07T00:00:00|Defender of the Fatherland Day|День Защитника Отечества|DefenderDayKZ|True|
 2036|2036-05-09T00:00:00|2036-05-09T00:00:00|Victory Day|День Победы|VictoryDayKZ|True|
 2036|2036-07-06T00:00:00|2036-07-06T00:00:00|Capital Day|День столицы|CapitalDayKZ|True|
-2036|2036-08-30T00:00:00|2036-08-30T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2036|2036-09-01T00:00:00|2036-09-01T00:00:00|Kurban Ait|Курбан Айт|KurbanAitKZ|True|
-2036|2036-12-01T00:00:00|2036-12-01T00:00:00|First President Day|День Первого Президента|FirstPresidentDayKZ|True|
+2036|2036-10-25T00:00:00|2036-10-25T00:00:00|Republic Day|День Республики|RepublicDayKZ|True|
 2036|2036-12-16T00:00:00|2036-12-16T00:00:00|Independence Day|День Независимости Казахстана|IndependenceDayKZ|True|
-2036|2036-12-17T00:00:00|2036-12-17T00:00:00|Independence Day Holiday|День Независимости Казахстана|IndependenceDaySecondKZ|True|
 2037|2037-01-01T00:00:00|2037-01-01T00:00:00|New Year|Новый год|NewYear|True|
 2037|2037-01-02T00:00:00|2037-01-02T00:00:00|Day After New Year|Второй день нового года|DayAfterNewYear|True|
 2037|2037-01-07T00:00:00|2037-01-07T00:00:00|Christmas (Orthodox)|Рождество Христово|Christmas|True|
 2037|2037-03-08T00:00:00|2037-03-08T00:00:00|International Women's Day|Международный женский день|WomensDay|True|
+2037|2037-03-15T00:00:00|2037-03-15T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2037|2037-03-21T00:00:00|2037-03-21T00:00:00|Nauryz|Наурыз мейрамы|NauryzKZ1|True|
 2037|2037-03-22T00:00:00|2037-03-22T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ2|True|
 2037|2037-03-23T00:00:00|2037-03-23T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ3|True|
@@ -761,15 +746,14 @@
 2037|2037-05-07T00:00:00|2037-05-07T00:00:00|Defender of the Fatherland Day|День Защитника Отечества|DefenderDayKZ|True|
 2037|2037-05-09T00:00:00|2037-05-09T00:00:00|Victory Day|День Победы|VictoryDayKZ|True|
 2037|2037-07-06T00:00:00|2037-07-06T00:00:00|Capital Day|День столицы|CapitalDayKZ|True|
-2037|2037-08-30T00:00:00|2037-08-30T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2037|2037-09-01T00:00:00|2037-09-01T00:00:00|Kurban Ait|Курбан Айт|KurbanAitKZ|True|
-2037|2037-12-01T00:00:00|2037-12-01T00:00:00|First President Day|День Первого Президента|FirstPresidentDayKZ|True|
+2037|2037-10-25T00:00:00|2037-10-25T00:00:00|Republic Day|День Республики|RepublicDayKZ|True|
 2037|2037-12-16T00:00:00|2037-12-16T00:00:00|Independence Day|День Независимости Казахстана|IndependenceDayKZ|True|
-2037|2037-12-17T00:00:00|2037-12-17T00:00:00|Independence Day Holiday|День Независимости Казахстана|IndependenceDaySecondKZ|True|
 2038|2038-01-01T00:00:00|2038-01-01T00:00:00|New Year|Новый год|NewYear|True|
 2038|2038-01-02T00:00:00|2038-01-02T00:00:00|Day After New Year|Второй день нового года|DayAfterNewYear|True|
 2038|2038-01-07T00:00:00|2038-01-07T00:00:00|Christmas (Orthodox)|Рождество Христово|Christmas|True|
 2038|2038-03-08T00:00:00|2038-03-08T00:00:00|International Women's Day|Международный женский день|WomensDay|True|
+2038|2038-03-15T00:00:00|2038-03-15T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2038|2038-03-21T00:00:00|2038-03-21T00:00:00|Nauryz|Наурыз мейрамы|NauryzKZ1|True|
 2038|2038-03-22T00:00:00|2038-03-22T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ2|True|
 2038|2038-03-23T00:00:00|2038-03-23T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ3|True|
@@ -777,15 +761,14 @@
 2038|2038-05-07T00:00:00|2038-05-07T00:00:00|Defender of the Fatherland Day|День Защитника Отечества|DefenderDayKZ|True|
 2038|2038-05-09T00:00:00|2038-05-09T00:00:00|Victory Day|День Победы|VictoryDayKZ|True|
 2038|2038-07-06T00:00:00|2038-07-06T00:00:00|Capital Day|День столицы|CapitalDayKZ|True|
-2038|2038-08-30T00:00:00|2038-08-30T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2038|2038-09-01T00:00:00|2038-09-01T00:00:00|Kurban Ait|Курбан Айт|KurbanAitKZ|True|
-2038|2038-12-01T00:00:00|2038-12-01T00:00:00|First President Day|День Первого Президента|FirstPresidentDayKZ|True|
+2038|2038-10-25T00:00:00|2038-10-25T00:00:00|Republic Day|День Республики|RepublicDayKZ|True|
 2038|2038-12-16T00:00:00|2038-12-16T00:00:00|Independence Day|День Независимости Казахстана|IndependenceDayKZ|True|
-2038|2038-12-17T00:00:00|2038-12-17T00:00:00|Independence Day Holiday|День Независимости Казахстана|IndependenceDaySecondKZ|True|
 2039|2039-01-01T00:00:00|2039-01-01T00:00:00|New Year|Новый год|NewYear|True|
 2039|2039-01-02T00:00:00|2039-01-02T00:00:00|Day After New Year|Второй день нового года|DayAfterNewYear|True|
 2039|2039-01-07T00:00:00|2039-01-07T00:00:00|Christmas (Orthodox)|Рождество Христово|Christmas|True|
 2039|2039-03-08T00:00:00|2039-03-08T00:00:00|International Women's Day|Международный женский день|WomensDay|True|
+2039|2039-03-15T00:00:00|2039-03-15T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2039|2039-03-21T00:00:00|2039-03-21T00:00:00|Nauryz|Наурыз мейрамы|NauryzKZ1|True|
 2039|2039-03-22T00:00:00|2039-03-22T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ2|True|
 2039|2039-03-23T00:00:00|2039-03-23T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ3|True|
@@ -793,15 +776,14 @@
 2039|2039-05-07T00:00:00|2039-05-07T00:00:00|Defender of the Fatherland Day|День Защитника Отечества|DefenderDayKZ|True|
 2039|2039-05-09T00:00:00|2039-05-09T00:00:00|Victory Day|День Победы|VictoryDayKZ|True|
 2039|2039-07-06T00:00:00|2039-07-06T00:00:00|Capital Day|День столицы|CapitalDayKZ|True|
-2039|2039-08-30T00:00:00|2039-08-30T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2039|2039-09-01T00:00:00|2039-09-01T00:00:00|Kurban Ait|Курбан Айт|KurbanAitKZ|True|
-2039|2039-12-01T00:00:00|2039-12-01T00:00:00|First President Day|День Первого Президента|FirstPresidentDayKZ|True|
+2039|2039-10-25T00:00:00|2039-10-25T00:00:00|Republic Day|День Республики|RepublicDayKZ|True|
 2039|2039-12-16T00:00:00|2039-12-16T00:00:00|Independence Day|День Независимости Казахстана|IndependenceDayKZ|True|
-2039|2039-12-17T00:00:00|2039-12-17T00:00:00|Independence Day Holiday|День Независимости Казахстана|IndependenceDaySecondKZ|True|
 2040|2040-01-01T00:00:00|2040-01-01T00:00:00|New Year|Новый год|NewYear|True|
 2040|2040-01-02T00:00:00|2040-01-02T00:00:00|Day After New Year|Второй день нового года|DayAfterNewYear|True|
 2040|2040-01-07T00:00:00|2040-01-07T00:00:00|Christmas (Orthodox)|Рождество Христово|Christmas|True|
 2040|2040-03-08T00:00:00|2040-03-08T00:00:00|International Women's Day|Международный женский день|WomensDay|True|
+2040|2040-03-15T00:00:00|2040-03-15T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2040|2040-03-21T00:00:00|2040-03-21T00:00:00|Nauryz|Наурыз мейрамы|NauryzKZ1|True|
 2040|2040-03-22T00:00:00|2040-03-22T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ2|True|
 2040|2040-03-23T00:00:00|2040-03-23T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ3|True|
@@ -809,15 +791,14 @@
 2040|2040-05-07T00:00:00|2040-05-07T00:00:00|Defender of the Fatherland Day|День Защитника Отечества|DefenderDayKZ|True|
 2040|2040-05-09T00:00:00|2040-05-09T00:00:00|Victory Day|День Победы|VictoryDayKZ|True|
 2040|2040-07-06T00:00:00|2040-07-06T00:00:00|Capital Day|День столицы|CapitalDayKZ|True|
-2040|2040-08-30T00:00:00|2040-08-30T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2040|2040-09-01T00:00:00|2040-09-01T00:00:00|Kurban Ait|Курбан Айт|KurbanAitKZ|True|
-2040|2040-12-01T00:00:00|2040-12-01T00:00:00|First President Day|День Первого Президента|FirstPresidentDayKZ|True|
+2040|2040-10-25T00:00:00|2040-10-25T00:00:00|Republic Day|День Республики|RepublicDayKZ|True|
 2040|2040-12-16T00:00:00|2040-12-16T00:00:00|Independence Day|День Независимости Казахстана|IndependenceDayKZ|True|
-2040|2040-12-17T00:00:00|2040-12-17T00:00:00|Independence Day Holiday|День Независимости Казахстана|IndependenceDaySecondKZ|True|
 2041|2041-01-01T00:00:00|2041-01-01T00:00:00|New Year|Новый год|NewYear|True|
 2041|2041-01-02T00:00:00|2041-01-02T00:00:00|Day After New Year|Второй день нового года|DayAfterNewYear|True|
 2041|2041-01-07T00:00:00|2041-01-07T00:00:00|Christmas (Orthodox)|Рождество Христово|Christmas|True|
 2041|2041-03-08T00:00:00|2041-03-08T00:00:00|International Women's Day|Международный женский день|WomensDay|True|
+2041|2041-03-15T00:00:00|2041-03-15T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2041|2041-03-21T00:00:00|2041-03-21T00:00:00|Nauryz|Наурыз мейрамы|NauryzKZ1|True|
 2041|2041-03-22T00:00:00|2041-03-22T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ2|True|
 2041|2041-03-23T00:00:00|2041-03-23T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ3|True|
@@ -825,15 +806,14 @@
 2041|2041-05-07T00:00:00|2041-05-07T00:00:00|Defender of the Fatherland Day|День Защитника Отечества|DefenderDayKZ|True|
 2041|2041-05-09T00:00:00|2041-05-09T00:00:00|Victory Day|День Победы|VictoryDayKZ|True|
 2041|2041-07-06T00:00:00|2041-07-06T00:00:00|Capital Day|День столицы|CapitalDayKZ|True|
-2041|2041-08-30T00:00:00|2041-08-30T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2041|2041-09-01T00:00:00|2041-09-01T00:00:00|Kurban Ait|Курбан Айт|KurbanAitKZ|True|
-2041|2041-12-01T00:00:00|2041-12-01T00:00:00|First President Day|День Первого Президента|FirstPresidentDayKZ|True|
+2041|2041-10-25T00:00:00|2041-10-25T00:00:00|Republic Day|День Республики|RepublicDayKZ|True|
 2041|2041-12-16T00:00:00|2041-12-16T00:00:00|Independence Day|День Независимости Казахстана|IndependenceDayKZ|True|
-2041|2041-12-17T00:00:00|2041-12-17T00:00:00|Independence Day Holiday|День Независимости Казахстана|IndependenceDaySecondKZ|True|
 2042|2042-01-01T00:00:00|2042-01-01T00:00:00|New Year|Новый год|NewYear|True|
 2042|2042-01-02T00:00:00|2042-01-02T00:00:00|Day After New Year|Второй день нового года|DayAfterNewYear|True|
 2042|2042-01-07T00:00:00|2042-01-07T00:00:00|Christmas (Orthodox)|Рождество Христово|Christmas|True|
 2042|2042-03-08T00:00:00|2042-03-08T00:00:00|International Women's Day|Международный женский день|WomensDay|True|
+2042|2042-03-15T00:00:00|2042-03-15T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2042|2042-03-21T00:00:00|2042-03-21T00:00:00|Nauryz|Наурыз мейрамы|NauryzKZ1|True|
 2042|2042-03-22T00:00:00|2042-03-22T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ2|True|
 2042|2042-03-23T00:00:00|2042-03-23T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ3|True|
@@ -841,15 +821,14 @@
 2042|2042-05-07T00:00:00|2042-05-07T00:00:00|Defender of the Fatherland Day|День Защитника Отечества|DefenderDayKZ|True|
 2042|2042-05-09T00:00:00|2042-05-09T00:00:00|Victory Day|День Победы|VictoryDayKZ|True|
 2042|2042-07-06T00:00:00|2042-07-06T00:00:00|Capital Day|День столицы|CapitalDayKZ|True|
-2042|2042-08-30T00:00:00|2042-08-30T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2042|2042-09-01T00:00:00|2042-09-01T00:00:00|Kurban Ait|Курбан Айт|KurbanAitKZ|True|
-2042|2042-12-01T00:00:00|2042-12-01T00:00:00|First President Day|День Первого Президента|FirstPresidentDayKZ|True|
+2042|2042-10-25T00:00:00|2042-10-25T00:00:00|Republic Day|День Республики|RepublicDayKZ|True|
 2042|2042-12-16T00:00:00|2042-12-16T00:00:00|Independence Day|День Независимости Казахстана|IndependenceDayKZ|True|
-2042|2042-12-17T00:00:00|2042-12-17T00:00:00|Independence Day Holiday|День Независимости Казахстана|IndependenceDaySecondKZ|True|
 2043|2043-01-01T00:00:00|2043-01-01T00:00:00|New Year|Новый год|NewYear|True|
 2043|2043-01-02T00:00:00|2043-01-02T00:00:00|Day After New Year|Второй день нового года|DayAfterNewYear|True|
 2043|2043-01-07T00:00:00|2043-01-07T00:00:00|Christmas (Orthodox)|Рождество Христово|Christmas|True|
 2043|2043-03-08T00:00:00|2043-03-08T00:00:00|International Women's Day|Международный женский день|WomensDay|True|
+2043|2043-03-15T00:00:00|2043-03-15T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2043|2043-03-21T00:00:00|2043-03-21T00:00:00|Nauryz|Наурыз мейрамы|NauryzKZ1|True|
 2043|2043-03-22T00:00:00|2043-03-22T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ2|True|
 2043|2043-03-23T00:00:00|2043-03-23T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ3|True|
@@ -857,15 +836,14 @@
 2043|2043-05-07T00:00:00|2043-05-07T00:00:00|Defender of the Fatherland Day|День Защитника Отечества|DefenderDayKZ|True|
 2043|2043-05-09T00:00:00|2043-05-09T00:00:00|Victory Day|День Победы|VictoryDayKZ|True|
 2043|2043-07-06T00:00:00|2043-07-06T00:00:00|Capital Day|День столицы|CapitalDayKZ|True|
-2043|2043-08-30T00:00:00|2043-08-30T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2043|2043-09-01T00:00:00|2043-09-01T00:00:00|Kurban Ait|Курбан Айт|KurbanAitKZ|True|
-2043|2043-12-01T00:00:00|2043-12-01T00:00:00|First President Day|День Первого Президента|FirstPresidentDayKZ|True|
+2043|2043-10-25T00:00:00|2043-10-25T00:00:00|Republic Day|День Республики|RepublicDayKZ|True|
 2043|2043-12-16T00:00:00|2043-12-16T00:00:00|Independence Day|День Независимости Казахстана|IndependenceDayKZ|True|
-2043|2043-12-17T00:00:00|2043-12-17T00:00:00|Independence Day Holiday|День Независимости Казахстана|IndependenceDaySecondKZ|True|
 2044|2044-01-01T00:00:00|2044-01-01T00:00:00|New Year|Новый год|NewYear|True|
 2044|2044-01-02T00:00:00|2044-01-02T00:00:00|Day After New Year|Второй день нового года|DayAfterNewYear|True|
 2044|2044-01-07T00:00:00|2044-01-07T00:00:00|Christmas (Orthodox)|Рождество Христово|Christmas|True|
 2044|2044-03-08T00:00:00|2044-03-08T00:00:00|International Women's Day|Международный женский день|WomensDay|True|
+2044|2044-03-15T00:00:00|2044-03-15T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2044|2044-03-21T00:00:00|2044-03-21T00:00:00|Nauryz|Наурыз мейрамы|NauryzKZ1|True|
 2044|2044-03-22T00:00:00|2044-03-22T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ2|True|
 2044|2044-03-23T00:00:00|2044-03-23T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ3|True|
@@ -873,15 +851,14 @@
 2044|2044-05-07T00:00:00|2044-05-07T00:00:00|Defender of the Fatherland Day|День Защитника Отечества|DefenderDayKZ|True|
 2044|2044-05-09T00:00:00|2044-05-09T00:00:00|Victory Day|День Победы|VictoryDayKZ|True|
 2044|2044-07-06T00:00:00|2044-07-06T00:00:00|Capital Day|День столицы|CapitalDayKZ|True|
-2044|2044-08-30T00:00:00|2044-08-30T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2044|2044-09-01T00:00:00|2044-09-01T00:00:00|Kurban Ait|Курбан Айт|KurbanAitKZ|True|
-2044|2044-12-01T00:00:00|2044-12-01T00:00:00|First President Day|День Первого Президента|FirstPresidentDayKZ|True|
+2044|2044-10-25T00:00:00|2044-10-25T00:00:00|Republic Day|День Республики|RepublicDayKZ|True|
 2044|2044-12-16T00:00:00|2044-12-16T00:00:00|Independence Day|День Независимости Казахстана|IndependenceDayKZ|True|
-2044|2044-12-17T00:00:00|2044-12-17T00:00:00|Independence Day Holiday|День Независимости Казахстана|IndependenceDaySecondKZ|True|
 2045|2045-01-01T00:00:00|2045-01-01T00:00:00|New Year|Новый год|NewYear|True|
 2045|2045-01-02T00:00:00|2045-01-02T00:00:00|Day After New Year|Второй день нового года|DayAfterNewYear|True|
 2045|2045-01-07T00:00:00|2045-01-07T00:00:00|Christmas (Orthodox)|Рождество Христово|Christmas|True|
 2045|2045-03-08T00:00:00|2045-03-08T00:00:00|International Women's Day|Международный женский день|WomensDay|True|
+2045|2045-03-15T00:00:00|2045-03-15T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2045|2045-03-21T00:00:00|2045-03-21T00:00:00|Nauryz|Наурыз мейрамы|NauryzKZ1|True|
 2045|2045-03-22T00:00:00|2045-03-22T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ2|True|
 2045|2045-03-23T00:00:00|2045-03-23T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ3|True|
@@ -889,15 +866,14 @@
 2045|2045-05-07T00:00:00|2045-05-07T00:00:00|Defender of the Fatherland Day|День Защитника Отечества|DefenderDayKZ|True|
 2045|2045-05-09T00:00:00|2045-05-09T00:00:00|Victory Day|День Победы|VictoryDayKZ|True|
 2045|2045-07-06T00:00:00|2045-07-06T00:00:00|Capital Day|День столицы|CapitalDayKZ|True|
-2045|2045-08-30T00:00:00|2045-08-30T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2045|2045-09-01T00:00:00|2045-09-01T00:00:00|Kurban Ait|Курбан Айт|KurbanAitKZ|True|
-2045|2045-12-01T00:00:00|2045-12-01T00:00:00|First President Day|День Первого Президента|FirstPresidentDayKZ|True|
+2045|2045-10-25T00:00:00|2045-10-25T00:00:00|Republic Day|День Республики|RepublicDayKZ|True|
 2045|2045-12-16T00:00:00|2045-12-16T00:00:00|Independence Day|День Независимости Казахстана|IndependenceDayKZ|True|
-2045|2045-12-17T00:00:00|2045-12-17T00:00:00|Independence Day Holiday|День Независимости Казахстана|IndependenceDaySecondKZ|True|
 2046|2046-01-01T00:00:00|2046-01-01T00:00:00|New Year|Новый год|NewYear|True|
 2046|2046-01-02T00:00:00|2046-01-02T00:00:00|Day After New Year|Второй день нового года|DayAfterNewYear|True|
 2046|2046-01-07T00:00:00|2046-01-07T00:00:00|Christmas (Orthodox)|Рождество Христово|Christmas|True|
 2046|2046-03-08T00:00:00|2046-03-08T00:00:00|International Women's Day|Международный женский день|WomensDay|True|
+2046|2046-03-15T00:00:00|2046-03-15T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2046|2046-03-21T00:00:00|2046-03-21T00:00:00|Nauryz|Наурыз мейрамы|NauryzKZ1|True|
 2046|2046-03-22T00:00:00|2046-03-22T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ2|True|
 2046|2046-03-23T00:00:00|2046-03-23T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ3|True|
@@ -905,15 +881,14 @@
 2046|2046-05-07T00:00:00|2046-05-07T00:00:00|Defender of the Fatherland Day|День Защитника Отечества|DefenderDayKZ|True|
 2046|2046-05-09T00:00:00|2046-05-09T00:00:00|Victory Day|День Победы|VictoryDayKZ|True|
 2046|2046-07-06T00:00:00|2046-07-06T00:00:00|Capital Day|День столицы|CapitalDayKZ|True|
-2046|2046-08-30T00:00:00|2046-08-30T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2046|2046-09-01T00:00:00|2046-09-01T00:00:00|Kurban Ait|Курбан Айт|KurbanAitKZ|True|
-2046|2046-12-01T00:00:00|2046-12-01T00:00:00|First President Day|День Первого Президента|FirstPresidentDayKZ|True|
+2046|2046-10-25T00:00:00|2046-10-25T00:00:00|Republic Day|День Республики|RepublicDayKZ|True|
 2046|2046-12-16T00:00:00|2046-12-16T00:00:00|Independence Day|День Независимости Казахстана|IndependenceDayKZ|True|
-2046|2046-12-17T00:00:00|2046-12-17T00:00:00|Independence Day Holiday|День Независимости Казахстана|IndependenceDaySecondKZ|True|
 2047|2047-01-01T00:00:00|2047-01-01T00:00:00|New Year|Новый год|NewYear|True|
 2047|2047-01-02T00:00:00|2047-01-02T00:00:00|Day After New Year|Второй день нового года|DayAfterNewYear|True|
 2047|2047-01-07T00:00:00|2047-01-07T00:00:00|Christmas (Orthodox)|Рождество Христово|Christmas|True|
 2047|2047-03-08T00:00:00|2047-03-08T00:00:00|International Women's Day|Международный женский день|WomensDay|True|
+2047|2047-03-15T00:00:00|2047-03-15T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2047|2047-03-21T00:00:00|2047-03-21T00:00:00|Nauryz|Наурыз мейрамы|NauryzKZ1|True|
 2047|2047-03-22T00:00:00|2047-03-22T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ2|True|
 2047|2047-03-23T00:00:00|2047-03-23T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ3|True|
@@ -921,15 +896,14 @@
 2047|2047-05-07T00:00:00|2047-05-07T00:00:00|Defender of the Fatherland Day|День Защитника Отечества|DefenderDayKZ|True|
 2047|2047-05-09T00:00:00|2047-05-09T00:00:00|Victory Day|День Победы|VictoryDayKZ|True|
 2047|2047-07-06T00:00:00|2047-07-06T00:00:00|Capital Day|День столицы|CapitalDayKZ|True|
-2047|2047-08-30T00:00:00|2047-08-30T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2047|2047-09-01T00:00:00|2047-09-01T00:00:00|Kurban Ait|Курбан Айт|KurbanAitKZ|True|
-2047|2047-12-01T00:00:00|2047-12-01T00:00:00|First President Day|День Первого Президента|FirstPresidentDayKZ|True|
+2047|2047-10-25T00:00:00|2047-10-25T00:00:00|Republic Day|День Республики|RepublicDayKZ|True|
 2047|2047-12-16T00:00:00|2047-12-16T00:00:00|Independence Day|День Независимости Казахстана|IndependenceDayKZ|True|
-2047|2047-12-17T00:00:00|2047-12-17T00:00:00|Independence Day Holiday|День Независимости Казахстана|IndependenceDaySecondKZ|True|
 2048|2048-01-01T00:00:00|2048-01-01T00:00:00|New Year|Новый год|NewYear|True|
 2048|2048-01-02T00:00:00|2048-01-02T00:00:00|Day After New Year|Второй день нового года|DayAfterNewYear|True|
 2048|2048-01-07T00:00:00|2048-01-07T00:00:00|Christmas (Orthodox)|Рождество Христово|Christmas|True|
 2048|2048-03-08T00:00:00|2048-03-08T00:00:00|International Women's Day|Международный женский день|WomensDay|True|
+2048|2048-03-15T00:00:00|2048-03-15T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2048|2048-03-21T00:00:00|2048-03-21T00:00:00|Nauryz|Наурыз мейрамы|NauryzKZ1|True|
 2048|2048-03-22T00:00:00|2048-03-22T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ2|True|
 2048|2048-03-23T00:00:00|2048-03-23T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ3|True|
@@ -937,15 +911,14 @@
 2048|2048-05-07T00:00:00|2048-05-07T00:00:00|Defender of the Fatherland Day|День Защитника Отечества|DefenderDayKZ|True|
 2048|2048-05-09T00:00:00|2048-05-09T00:00:00|Victory Day|День Победы|VictoryDayKZ|True|
 2048|2048-07-06T00:00:00|2048-07-06T00:00:00|Capital Day|День столицы|CapitalDayKZ|True|
-2048|2048-08-30T00:00:00|2048-08-30T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2048|2048-09-01T00:00:00|2048-09-01T00:00:00|Kurban Ait|Курбан Айт|KurbanAitKZ|True|
-2048|2048-12-01T00:00:00|2048-12-01T00:00:00|First President Day|День Первого Президента|FirstPresidentDayKZ|True|
+2048|2048-10-25T00:00:00|2048-10-25T00:00:00|Republic Day|День Республики|RepublicDayKZ|True|
 2048|2048-12-16T00:00:00|2048-12-16T00:00:00|Independence Day|День Независимости Казахстана|IndependenceDayKZ|True|
-2048|2048-12-17T00:00:00|2048-12-17T00:00:00|Independence Day Holiday|День Независимости Казахстана|IndependenceDaySecondKZ|True|
 2049|2049-01-01T00:00:00|2049-01-01T00:00:00|New Year|Новый год|NewYear|True|
 2049|2049-01-02T00:00:00|2049-01-02T00:00:00|Day After New Year|Второй день нового года|DayAfterNewYear|True|
 2049|2049-01-07T00:00:00|2049-01-07T00:00:00|Christmas (Orthodox)|Рождество Христово|Christmas|True|
 2049|2049-03-08T00:00:00|2049-03-08T00:00:00|International Women's Day|Международный женский день|WomensDay|True|
+2049|2049-03-15T00:00:00|2049-03-15T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2049|2049-03-21T00:00:00|2049-03-21T00:00:00|Nauryz|Наурыз мейрамы|NauryzKZ1|True|
 2049|2049-03-22T00:00:00|2049-03-22T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ2|True|
 2049|2049-03-23T00:00:00|2049-03-23T00:00:00|Nauryz Holiday|Наурыз мейрамы|NauryzKZ3|True|
@@ -953,8 +926,6 @@
 2049|2049-05-07T00:00:00|2049-05-07T00:00:00|Defender of the Fatherland Day|День Защитника Отечества|DefenderDayKZ|True|
 2049|2049-05-09T00:00:00|2049-05-09T00:00:00|Victory Day|День Победы|VictoryDayKZ|True|
 2049|2049-07-06T00:00:00|2049-07-06T00:00:00|Capital Day|День столицы|CapitalDayKZ|True|
-2049|2049-08-30T00:00:00|2049-08-30T00:00:00|Constitution Day|День Конституции|ConstitutionDayKZ|True|
 2049|2049-09-01T00:00:00|2049-09-01T00:00:00|Kurban Ait|Курбан Айт|KurbanAitKZ|True|
-2049|2049-12-01T00:00:00|2049-12-01T00:00:00|First President Day|День Первого Президента|FirstPresidentDayKZ|True|
+2049|2049-10-25T00:00:00|2049-10-25T00:00:00|Republic Day|День Республики|RepublicDayKZ|True|
 2049|2049-12-16T00:00:00|2049-12-16T00:00:00|Independence Day|День Независимости Казахстана|IndependenceDayKZ|True|
-2049|2049-12-17T00:00:00|2049-12-17T00:00:00|Independence Day Holiday|День Независимости Казахстана|IndependenceDaySecondKZ|True|
