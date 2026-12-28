@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using PublicHoliday.HolidayDefinitions;
 using PublicHoliday.HolidayDefinitions.Base;
 
@@ -85,15 +86,31 @@ namespace PublicHoliday.HolidayDefinitions.CountrySpecific.Kazakhstan
     }
 
     /// <summary>
-    /// Kurban Ait (Eid al-Adha).
-    /// TODO (pre-existing inaccuracy carried forward verbatim): hardcoded to 1 September rather
-    /// than the actual Islamic-calendar date; should eventually use
-    /// <see cref="Islamic.EidAlAdha"/>. Do not silently change - it alters published behavior.
+    /// Kurban Ait (Eid al-Adha), the first day only. It is the Umm al-Qura date except in 2015 and
+    /// 2016, when it was celebrated a day later. Future dates are estimates and can be a day off.
     /// </summary>
-    public class KurbanAitDay : FixedDateHoliday
+    public class KurbanAitDay : Islamic.IslamicHolidayDefinition
     {
+        private static readonly Dictionary<DateTime, DateTime> Announced = new Dictionary<DateTime, DateTime>
+        {
+            { new DateTime(2015, 9, 23), new DateTime(2015, 9, 24) },
+            { new DateTime(2016, 9, 11), new DateTime(2016, 9, 12) },
+        };
+
         /// <summary>Creates the definition.</summary>
-        public KurbanAitDay() : base(HolidayKeys.KurbanAitKZ, "Kurban Ait", 9, 1) { }
+        public KurbanAitDay() : base(HolidayKeys.KurbanAitKZ, "Kurban Ait", 12, 10, 1) { }
+
+        /// <summary>The first Kurban Ait in the given year (2006 has a second one, on 31 December).</summary>
+        public static DateTime FirstInYear(int year)
+        {
+            return new KurbanAitDay().GetDates(year).First();
+        }
+
+        /// <inheritdoc />
+        protected override IEnumerable<DateTime> GetDates(int year)
+        {
+            return base.GetDates(year).Select(d => Announced.TryGetValue(d, out var announced) ? announced : d);
+        }
     }
 
     /// <summary>First President Day - 1 December.</summary>
