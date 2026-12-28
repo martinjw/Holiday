@@ -259,6 +259,7 @@ DutchPublicHoliday|nl-NL|LiberationDayNL|Bevrijdingsdag|Liberation Day
 DutchPublicHoliday|nl-NL|NewYear|Nieuwjaar|New Year
 DutchPublicHoliday|nl-NL|PentecostMonday|Pinkstermaandag|Whit Monday
 DutchPublicHoliday|nl-NL|SaintStephensDay|Tweede Kerstdag|St Stephen's Day
+DutchPublicHoliday|nl-NL|WhitSunday|Eerste Pinksterdag|Whit Sunday
 EcbTargetClosingDay|en-US|Christmas|Christmas Day|Christmas
 EcbTargetClosingDay|en-US|EasterMonday|Easter Monday|Easter Monday
 EcbTargetClosingDay|en-US|GoodFriday|Good Friday|Good Friday

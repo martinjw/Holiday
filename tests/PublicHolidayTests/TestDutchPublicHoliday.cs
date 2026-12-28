@@ -102,5 +102,28 @@ namespace PublicHolidayTests
             Assert.IsTrue(namesWith.ContainsKey(easter));
             Assert.HasCount(namesWithout.Count + 1, namesWith);
         }
+
+        [TestMethod]
+        [DataRow(2024, 5, 19)]
+        [DataRow(2025, 6, 8)]
+        [DataRow(2026, 5, 24)]
+        public void TestIncludePentecostSunday(int year, int month, int day)
+        {
+            var whitSunday = new DateTime(year, month, day);
+            Assert.AreEqual(whitSunday, DutchPublicHoliday.PentecostSunday(year));
+
+            // default does not include Whit Sunday
+            var dutch = new DutchPublicHoliday();
+            var namesWithout = dutch.PublicHolidayNames(year);
+            Assert.IsFalse(namesWithout.ContainsKey(whitSunday));
+            Assert.IsFalse(dutch.IsPublicHoliday(whitSunday));
+
+            // changing the option on the same instance must not return cached results
+            dutch.IncludePentecostSunday = true;
+            var namesWith = dutch.PublicHolidayNames(year);
+            Assert.HasCount(namesWithout.Count + 1, namesWith);
+            Assert.AreEqual("Eerste Pinksterdag", namesWith[whitSunday].Single());
+            Assert.IsTrue(dutch.IsPublicHoliday(whitSunday));
+        }
     }
 }
