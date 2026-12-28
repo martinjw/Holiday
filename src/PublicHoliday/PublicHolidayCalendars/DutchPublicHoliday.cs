@@ -15,6 +15,7 @@ namespace PublicHoliday
 	/// </summary>
 	/// <remarks>
 	/// Easter Sunday is a public holiday in the Netherlands, but it is always Sunday (not a normal working day). To include it in <c>PublicHolidays</c> set <see cref="IncludeEasterSunday"/> to true.
+	/// The same applies to Whit Sunday (Pentecost): set <see cref="IncludePentecostSunday"/> to true.
 	/// </remarks>
 	public class DutchPublicHoliday : PublicHolidayBase
 	{
@@ -143,6 +144,27 @@ namespace PublicHoliday
 		
 
 		/// <summary>
+		/// Whit Sunday - Pentecost Sunday 7th Sunday after Easter - Eerste pinksterdag
+		/// </summary>
+		public static DateTime PentecostSunday(int year)
+		{
+			return EasterCalculator.WhitSunday(EasterCalculator.GetEaster(year));
+		}
+
+		/// <summary>
+		/// Include Whit Sunday (Pentecost) as a public holiday.
+		/// </summary>
+		/// <value>
+		/// Set to <c>true</c> to see Whit Sunday in <c>PublicHolidays</c> and <c>PublicHolidayNames</c>.
+		/// </value>
+		public bool IncludePentecostSunday
+		{
+			get { return _includePentecostSunday; }
+			set { _includePentecostSunday = value; ClearHolidayCache(); }
+		}
+		private bool _includePentecostSunday;
+
+		/// <summary>
 		/// Whit Monday - Pentecost Monday 7th Monday after Easter - Pinkstermaandag
 		/// </summary>
 		public static DateTime PentecostMonday(int year)
@@ -194,6 +216,8 @@ namespace PublicHoliday
 			yield return new Local.KingsDay();
 			yield return new Local.LiberationDay(_liberationDayOnlyAtLustrum);
 			yield return new Christian.Ascension();
+			if (IncludePentecostSunday)
+				yield return new Christian.WhitSunday();
 			yield return new Christian.WhitMonday();
 			yield return new Christian.Christmas();
 			yield return new Christian.SaintStephensDay();
